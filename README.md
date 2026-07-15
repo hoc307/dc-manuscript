@@ -1,2 +1,1 @@
-# mpox
-Mpox vaccination behavioral intention
+# maunscript R coding desgination
