@@ -1,0 +1,21 @@
+study_arm_label,year,country,country_grp,age_num,hiv_status_cat,comparison_group,target_class,intervention_class,technique_class,modality,delivery,intervention_weeks,followup_weeks_mod,number_session,number_session_grp,nih_grp,rob_grp
+Banbury 2024,2024,UK,Non-USA (UK/Hong Kong),25,HIV- or unknown only,Delay control,chemsex-specific,Behavioral-psychosocial,Mindfulness/ACT,Group/Dyadic,Digital-mHealth,8,12,4,<=8 sessions,Fair,High risk of bias
+Colfax 2011,2011,USA,USA,40.5,Mixed,Non-active control,meth-specific,Pharmacological,Pharmacotherapy,Individual,Face-to-face,12,12,12,>8 sessions,Good,Low risk/some concerns
+Santos 2016,2016,USA,USA,43,Mixed,Non-active control,meth-specific,Pharmacological,Pharmacotherapy,Individual,Face-to-face,8,8,4,<=8 sessions,Fair,Low risk/some concerns
+Menza 2010,2010,USA,USA,39,Mixed,Non-active control,meth-specific,Behavioral-psychosocial,Contingency management,Individual,Face-to-face,12,24,24,>8 sessions,Fair,Low risk/some concerns
+Shoptaw 2008,2008,USA,USA,37,Mixed,Active control,meth-specific,Behavioral-psychosocial,CBT,Group/Dyadic,Face-to-face,16,52,48,>8 sessions,Fair,Low risk/some concerns
+Parsons 2018,2018,USA,USA,40.8,HIV+ only,Non-active control,meth-specific,Behavioral-psychosocial,Multi: MI+CBT,Individual,Face-to-face,NA,52,8,<=8 sessions,Fair,Low risk/some concerns
+Carrico 2018,2018,USA,USA,43.2,HIV+ only,Non-active control,meth-specific,Behavioral-psychosocial,Mindfulness/ACT,Individual,Face-to-face,12,NA,5,<=8 sessions,Fair,Low risk/some concerns
+Carrico 2015,2015,USA,USA,45.5,HIV+ only,Non-active control,meth-specific,Behavioral-psychosocial,Expressive writing intervention,Individual,Face-to-face,4,12,7,<=8 sessions,Fair,High risk of bias
+Mausbach 2007,2007,USA,USA,37,HIV+ only,Non-active control,meth-specific,Behavioral-psychosocial,MI,Individual,Face-to-face,14,52,8,<=8 sessions,Good,Low risk/some concerns
+Mimiaga 2019 (1),2019,USA,USA,39.8,HIV- or unknown only,Active control,meth-specific,Behavioral-psychosocial,Behavioural activation,Individual,Face-to-face,12,26,13,>8 sessions,Fair,Low risk/some concerns
+Mimiaga 2019 (2),2019,USA,USA,37.36,HIV- or unknown only,Non-active control,general-substance,Behavioral-psychosocial,Harm reduction,Group/Dyadic,Face-to-face,4,12,4,<=8 sessions,Fair,High risk of bias
+Schnall 2022,2022,USA,USA,16.2,HIV- or unknown only,Delay control,general-substance,Behavioral-psychosocial,Psychoeducation/skills building,Individual,Digital-mHealth,12,52,21,>8 sessions,Good,Low risk/some concerns
+Reback 2019a,2019,USA,USA,41.5,Mixed,Non-active control,meth-specific,Behavioral-psychosocial,Psychoeducation/skills building,Individual,Digital-mHealth,8,39,NA,NA,Fair,Low risk/some concerns
+Reback 2019b,2019,USA,USA,41.5,Mixed,Non-active control,meth-specific,Behavioral-psychosocial,Psychoeducation/skills building,Individual,Digital-mHealth,8,39,NA,NA,Fair,Low risk/some concerns
+Starks 2022,2022,USA,USA,28.62,Mixed,Non-active control,general-substance,Behavioral-psychosocial,MI,Group/Dyadic,Face-to-face,4,26,3,<=8 sessions,Good,Low risk/some concerns
+Choi 2023,2023,Hong Kong,Non-USA (UK/Hong Kong),27.34,HIV- or unknown only,Active control,chemsex-specific,Behavioral-psychosocial,Harm reduction,Individual,Digital-mHealth,12,12,1,<=8 sessions,Good,Low risk/some concerns
+Coffin 2020,2020,USA,USA,43.3,Mixed,Non-active control,meth-specific,Pharmacological,Pharmacotherapy,Individual,Face-to-face,24,36,24,>8 sessions,Good,Low risk/some concerns
+Reback 2010,2010,USA,USA,36.4,Mixed,Non-active control,meth-specific,Behavioral-psychosocial,Contingency management,Individual,Face-to-face,24,52,NA,NA,Fair,Low risk/some concerns
+Coffin 2018,2018,USA,USA,43.2,Mixed,Non-active control,meth-specific,Pharmacological,Pharmacotherapy,Individual,Face-to-face,12,12,12,>8 sessions,Good,Low risk/some concerns
+Santos 2014,2014,USA,USA,33.6,HIV- or unknown only,Non-active control,general-substance,Behavioral-psychosocial,CBT,Individual,Face-to-face,NA,24,2,<=8 sessions,Fair,Low risk/some concerns

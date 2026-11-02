@@ -1,0 +1,72 @@
+effect_id,mod_key,outcome_domain,timepoint,reason
+1,Choi 2023,Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+4,Banbury 2023,Substance,Baseline (W0),Baseline row (fu_weeks==0): not a treatment contrast
+7,Colfax 2011,Substance,Week 0,Baseline row (fu_weeks==0): not a treatment contrast
+9,Colfax 2011,CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+13,Colfax 2011,Partners,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+18,Coffin 2018 (XR-NTX),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+19,Coffin 2018 (XR-NTX),Substance,Week 0,Baseline row (fu_weeks==0): not a treatment contrast
+21,Coffin 2018 (XR-NTX),CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+25,Coffin 2018 (XR-NTX),Partners,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+29,Coffin 2020 (mirtazapine),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+39,Santos 2016 (targeted NTX),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+42,Santos 2016 (targeted NTX),CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+45,Santos 2016 (targeted NTX),Partners,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+48,Santos 2014 (PCC),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+51,Santos 2014 (PCC),CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+54,Menza 2010,Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+57,Menza 2010,CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+60,Menza 2010,Partners,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+63,Shoptaw 2008 (GCBT vs GSST),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+67,Shoptaw 2008 (GCBT vs GSST),Partners,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+71,Shoptaw 2008 (GCBT vs GSST),CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+75,Parsons 2018,Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+80,Parsons 2018,CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+85,Carrico 2018 (pos affect),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+87,Carrico 2015 (EW),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+90,Carrico 2015 (EW),Partners,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+92,Carrico 2015 (EW),Partners,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+94,Mausbach 2007 (EDGE),CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+98,Mimiaga 2019-2 (BA),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+101,Mimiaga 2019-2 (BA),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+104,Mimiaga 2019-2 (BA),CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+107,Mimiaga 2019-2 (BA),CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+110,Mimiaga 2019-1 (group),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+112,Mimiaga 2019-1 (group),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+114,Mimiaga 2019-1 (group),CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+116,Mimiaga 2019-1 (group),Partners,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+118,Schnall 2022,CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+128,Reback 2019 (TS2),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+131,Reback 2019 (TS2),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+141,Reback 2014 (GCBT),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+142,Reback 2014 (GCBT),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+143,Reback 2014 (GCBT),Partners,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+144,Reback 2014 (GCBT),Partners,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+145,Starks 2022,Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+148,Starks 2022,CAS,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+151,Reback 2010 (CM),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+155,Reback 2010 (CM),Substance,Baseline,Baseline row (fu_weeks==0): not a treatment contrast
+20,Coffin 2018 (XR-NTX),Substance,Week 12,Duplicate/non-primary model estimate; superseded by effect_id 17 (extractor-designated primary IRR)
+22,Coffin 2018 (XR-NTX),CAS,4-week visit,"Missing SD, no fallback ratio/effect statistic reported"
+23,Coffin 2018 (XR-NTX),CAS,8-week visit,"Missing SD, no fallback ratio/effect statistic reported"
+26,Coffin 2018 (XR-NTX),Partners,4-week visit,"Missing SD, no fallback ratio/effect statistic reported"
+27,Coffin 2018 (XR-NTX),Partners,8-week visit,"Missing SD, no fallback ratio/effect statistic reported"
+49,Santos 2014 (PCC),Substance,3-month,"Missing SD, no fallback ratio/effect statistic reported"
+52,Santos 2014 (PCC),CAS,3-month,"Missing SD, no fallback ratio/effect statistic reported"
+68,Shoptaw 2008 (GCBT vs GSST),Partners,Week 16,Empty row: no raw data and no reported_effect
+69,Shoptaw 2008 (GCBT vs GSST),Partners,Week 26,Empty row: no raw data and no reported_effect
+70,Shoptaw 2008 (GCBT vs GSST),Partners,Week 52,"Omnibus time-effect F-test only ('time effect only, not group effect'); no treatment contrast"
+72,Shoptaw 2008 (GCBT vs GSST),CAS,Week 16,Empty row: no raw data and no reported_effect
+73,Shoptaw 2008 (GCBT vs GSST),CAS,Week 26,Empty row: no raw data and no reported_effect
+74,Shoptaw 2008 (GCBT vs GSST),CAS,Week 52,"Omnibus time-effect F-test only ('time effect only, not group effect'); no treatment contrast"
+81,Parsons 2018,CAS,3-month,Empty row: no raw data and no reported_effect
+82,Parsons 2018,CAS,6-month,Empty row: no raw data and no reported_effect
+83,Parsons 2018,CAS,9-month,Empty row: no raw data and no reported_effect
+84,Parsons 2018,CAS,12-month,Narrative description only; no extractable point estimate/CI
+134,Reback 2019 (TS2),CAS,9-month,Within-arm coefficient reported with no SE/CI; cannot form a variance estimate
+135,Reback 2019 (TS2),CAS,9-month,Within-arm coefficient reported with no SE/CI; cannot form a variance estimate
+136,Reback 2019 (TS2),CAS,9-month,All-arms-combined time coefficient explicitly marked 'not a treatment contrast'
+137,Reback 2014 (GCBT),Substance,End-tx,Reback 2014 (GCBT): not an RCT (cross-study non-randomized cohort comparison per extraction note)
+138,Reback 2014 (GCBT),Substance,End-tx,Reback 2014 (GCBT): not an RCT (cross-study non-randomized cohort comparison per extraction note)
+139,Reback 2014 (GCBT),Partners,26-week,Reback 2014 (GCBT): not an RCT (cross-study non-randomized cohort comparison per extraction note)
+140,Reback 2014 (GCBT),Partners,26-week,Reback 2014 (GCBT): not an RCT (cross-study non-randomized cohort comparison per extraction note)

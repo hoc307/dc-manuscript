@@ -1,0 +1,218 @@
+stage,study_or_item,effect_id,field,value_in_data_or_ms,value_in_source,source_locator,status,severity,note
+4_R_MS,counts,,effect_estimates_87,87 mentioned in MS?,87,R_outputs_v2 + MS/Supplement text extract,match,,computed effects=87
+4_R_MS,counts,,comparison_level_78,78,78,R_outputs_v2 + MS/Supplement text extract,match,,analysis_sets rows=78
+4_R_MS,counts,,pooled_comparisons_20,20,20,R_outputs_v2 + MS/Supplement text extract,match,,study_arm_keys=20
+4_R_MS,counts,,28 studies,found,expected in MS,R_outputs_v2 + MS/Supplement text extract,match,,count token presence in MS text
+4_R_MS,counts,,20 pooled,found,expected in MS,R_outputs_v2 + MS/Supplement text extract,match,,count token presence in MS text
+4_R_MS,counts,,87 effect,found,expected in MS,R_outputs_v2 + MS/Supplement text extract,match,,count token presence in MS text
+4_R_MS,counts,,78 comparison,found,expected in MS,R_outputs_v2 + MS/Supplement text extract,match,,count token presence in MS text
+4_R_MS,Substance/chemsex use - efficacy (earliest follow-up),,g,in MS/Sup text,-0.167,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - efficacy (earliest follow-up),,ci_lower,in MS/Sup text,-0.355,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - efficacy (earliest follow-up),,ci_upper,in MS/Sup text,0.02,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - efficacy (earliest follow-up),,p_value,in MS/Sup text,0.0771,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - efficacy (earliest follow-up),,I2_pct,in MS/Sup text,59.5,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - efficacy (earliest follow-up),,k,in MS/Sup text,19,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - efficacy (earliest follow-up),,tau2,in MS/Sup text,0.075,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - efficacy (earliest follow-up),,PI_lower,in MS/Sup text,-0.769,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - efficacy (earliest follow-up),,PI_upper,in MS/Sup text,0.434,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - durability (longest follow-up),,g,in MS/Sup text,-0.19,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - durability (longest follow-up),,ci_lower,in MS/Sup text,-0.397,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - durability (longest follow-up),,ci_upper,in MS/Sup text,0.018,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - durability (longest follow-up),,p_value,in MS/Sup text,0.071,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - durability (longest follow-up),,I2_pct,in MS/Sup text,67.7,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - durability (longest follow-up),,k,in MS/Sup text,19,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - durability (longest follow-up),,tau2,in MS/Sup text,0.119,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - durability (longest follow-up),,PI_lower,in MS/Sup text,-0.942,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Substance/chemsex use - durability (longest follow-up),,PI_upper,in MS/Sup text,0.563,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - efficacy (earliest follow-up),,g,in MS/Sup text,-0.035,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - efficacy (earliest follow-up),,ci_lower,in MS/Sup text,-0.179,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - efficacy (earliest follow-up),,ci_upper,in MS/Sup text,0.11,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - efficacy (earliest follow-up),,p_value,in MS/Sup text,0.606,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - efficacy (earliest follow-up),,I2_pct,in MS/Sup text,26.2,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - efficacy (earliest follow-up),,k,in MS/Sup text,12,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - efficacy (earliest follow-up),,tau2,in MS/Sup text,0.003,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - efficacy (earliest follow-up),,PI_lower,in MS/Sup text,-0.213,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - efficacy (earliest follow-up),,PI_upper,in MS/Sup text,0.144,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - durability (longest follow-up),,g,in MS/Sup text,-0.17,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - durability (longest follow-up),,ci_lower,in MS/Sup text,-0.407,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - durability (longest follow-up),,ci_upper,in MS/Sup text,0.066,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - durability (longest follow-up),,p_value,in MS/Sup text,0.141,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - durability (longest follow-up),,I2_pct,in MS/Sup text,49.2,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - durability (longest follow-up),,k,in MS/Sup text,12,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - durability (longest follow-up),,tau2,in MS/Sup text,0.052,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - durability (longest follow-up),,PI_lower,in MS/Sup text,-0.718,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Condomless anal sex (CAS) - durability (longest follow-up),,PI_upper,in MS/Sup text,0.377,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - efficacy (earliest follow-up),,g,in MS/Sup text,-0.083,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - efficacy (earliest follow-up),,ci_lower,in MS/Sup text,-0.258,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - efficacy (earliest follow-up),,ci_upper,in MS/Sup text,0.092,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - efficacy (earliest follow-up),,p_value,in MS/Sup text,0.297,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - efficacy (earliest follow-up),,I2_pct,in MS/Sup text,26.2,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - efficacy (earliest follow-up),,k,in MS/Sup text,8,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - efficacy (earliest follow-up),,tau2,in MS/Sup text,0.003,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - efficacy (earliest follow-up),,PI_lower,in MS/Sup text,-0.279,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - efficacy (earliest follow-up),,PI_upper,in MS/Sup text,0.113,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - durability (longest follow-up),,g,in MS/Sup text,-0.075,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - durability (longest follow-up),,ci_lower,in MS/Sup text,-0.208,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - durability (longest follow-up),,ci_upper,in MS/Sup text,0.059,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - durability (longest follow-up),,p_value,in MS/Sup text,0.228,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - durability (longest follow-up),,I2_pct,in MS/Sup text,0,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - durability (longest follow-up),,k,in MS/Sup text,8,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - durability (longest follow-up),,tau2,in MS/Sup text,0,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - durability (longest follow-up),,PI_lower,in MS/Sup text,-0.23,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,Number of sexual partners - durability (longest follow-up),,PI_upper,in MS/Sup text,0.081,R_outputs_v2 + MS/Supplement text extract,match,,primary pool field vs MS/Sup text search
+4_R_MS,multilevel:Substance/chemsex use,,k_effects,not found,44,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,k_studies,not found,19,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,g,found,-0.193,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,ci_lower,found,-0.363,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,ci_upper,found,-0.022,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,p_value,found,0.0265,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,cr2_ci_lower,found,-0.376,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,cr2_ci_upper,found,-0.01,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,cr2_df,not found,17.2,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,cr2_p,found,0.04,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,sigma2_between,found,0.1085,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,sigma2_within,found,0,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,I2_total_pct,not found,72.7,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,I2_between_pct,not found,72.7,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,PI_lower,found,-0.912,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Substance/chemsex use,,PI_upper,found,0.526,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,k_effects,not found,26,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,k_studies,not found,12,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,g,found,-0.174,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,ci_lower,found,-0.371,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,ci_upper,found,0.023,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,p_value,found,0.0842,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,cr2_ci_lower,found,-0.4,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,cr2_ci_upper,found,0.052,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,cr2_df,found,9.2,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,cr2_p,found,0.117,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,sigma2_between,found,0.0756,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,sigma2_within,found,0,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,I2_total_pct,not found,73.7,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,I2_between_pct,not found,73.7,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,PI_lower,found,-0.826,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Condomless anal sex (CAS),,PI_upper,found,0.478,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,k_effects,not found,17,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,k_studies,not found,8,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,g,found,-0.118,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,ci_lower,found,-0.244,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,ci_upper,found,0.009,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,p_value,found,0.0682,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,cr2_ci_lower,found,-0.288,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,cr2_ci_upper,found,0.052,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,cr2_df,not found,4.6,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,cr2_p,found,0.132,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,sigma2_between,found,0.0117,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,sigma2_within,found,0,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,I2_total_pct,not found,27,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,I2_between_pct,not found,27,R_outputs_v2 + MS/Supplement text extract,unverifiable,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,PI_lower,found,-0.426,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,multilevel:Number of sexual partners,,PI_upper,found,0.191,R_outputs_v2 + MS/Supplement text extract,match,,multilevel omnibus
+4_R_MS,pubbias:Substance_efficacy,,k,not found,19,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,pubbias:Substance_efficacy,,egger_t,found,-2.114,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Substance_efficacy,,egger_p,found,0.0496,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Substance_efficacy,,trimfill_k0,found,6,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Substance_efficacy,,trimfill_g,found,-0.006,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Substance_efficacy,,trimfill_ci_lower,found,-0.229,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Substance_efficacy,,trimfill_ci_upper,found,0.217,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Substance_durability,,k,not found,19,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,pubbias:Substance_durability,,egger_t,found,-1.635,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Substance_durability,,egger_p,found,0.12,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Substance_durability,,trimfill_k0,found,5,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Substance_durability,,trimfill_g,found,-0.026,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Substance_durability,,trimfill_ci_lower,found,-0.255,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Substance_durability,,trimfill_ci_upper,found,0.203,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:CAS_efficacy,,k,not found,12,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,pubbias:CAS_efficacy,,egger_t,found,-0.83,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:CAS_efficacy,,egger_p,found,0.426,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:CAS_efficacy,,trimfill_k0,not found,2,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,pubbias:CAS_efficacy,,trimfill_g,found,0.005,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:CAS_efficacy,,trimfill_ci_lower,found,-0.18,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:CAS_efficacy,,trimfill_ci_upper,found,0.189,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:CAS_durability,,k,not found,12,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,pubbias:CAS_durability,,egger_t,found,-2.039,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:CAS_durability,,egger_p,found,0.0688,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:CAS_durability,,trimfill_k0,not found,4,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,pubbias:CAS_durability,,trimfill_g,found,-0.007,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:CAS_durability,,trimfill_ci_lower,found,-0.311,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:CAS_durability,,trimfill_ci_upper,found,0.297,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Partners_efficacy,,k,not found,8,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,pubbias:Partners_efficacy,,egger_t,found,-1.522,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Partners_efficacy,,egger_p,found,0.179,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Partners_efficacy,,trimfill_k0,not found,2,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,pubbias:Partners_efficacy,,trimfill_g,found,-0.054,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Partners_efficacy,,trimfill_ci_lower,found,-0.244,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Partners_efficacy,,trimfill_ci_upper,found,0.135,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Partners_durability,,k,not found,8,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,pubbias:Partners_durability,,egger_t,found,-1.039,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Partners_durability,,egger_p,found,0.339,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Partners_durability,,trimfill_k0,not found,2,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,pubbias:Partners_durability,,trimfill_g,found,-0.057,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Partners_durability,,trimfill_ci_lower,found,-0.184,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,pubbias:Partners_durability,,trimfill_ci_upper,found,0.071,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,GRADE_rob,,model,not found,Substance_efficacy,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,k,not found,19,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,pct_weight_some_concerns_or_high,not found,82.1,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,model,not found,Substance_durability,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,k,not found,19,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,pct_weight_some_concerns_or_high,not found,83.3,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,model,not found,CAS_efficacy,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,k,not found,12,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,pct_weight_some_concerns_or_high,not found,79.7,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,model,not found,CAS_durability,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,k,not found,12,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,pct_weight_some_concerns_or_high,not found,71.5,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,model,not found,Partners_efficacy,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,k,not found,8,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,pct_weight_some_concerns_or_high,not found,39.8,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,model,not found,Partners_durability,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,k,not found,8,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,GRADE_rob,,pct_weight_some_concerns_or_high,not found,45.4,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,analysis,not found,Excluding Schnall 2022 (adolescent sample),R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,k,not found,18,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,g,found,-0.179,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_lower,found,-0.38,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_upper,found,0.021,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,p_value,found,0.0763,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,I2_pct,not found,61.7,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,analysis,not found,Excluding Schnall 2022 (adolescent sample),R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,k,not found,18,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,g,found,-0.216,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_lower,found,-0.43,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_upper,found,-0.002,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,p_value,found,0.0484,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,I2_pct,not found,68.2,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,analysis,not found,Excluding Schnall 2022 (adolescent sample),R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,k,found,11,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,g,found,-0.048,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_lower,found,-0.262,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_upper,found,0.166,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,p_value,found,0.627,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,I2_pct,not found,30.7,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,analysis,not found,Excluding Schnall 2022 (adolescent sample),R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,k,found,11,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,g,found,-0.222,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_lower,found,-0.491,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_upper,found,0.047,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,p_value,found,0.0961,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,I2_pct,not found,46.1,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,analysis,not found,Excluding Schnall 2022 (adolescent sample),R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,k,not found,7,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,g,found,-0.133,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_lower,found,-0.33,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_upper,found,0.064,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,p_value,found,0.15,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,I2_pct,not found,18.9,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,analysis,not found,Excluding Schnall 2022 (adolescent sample),R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,k,not found,7,R_outputs_v2 + MS/Supplement text extract,unverifiable,,
+4_R_MS,Schnall_excl,,g,found,-0.14,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_lower,found,-0.262,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,ci_upper,found,-0.017,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,p_value,found,0.0318,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Schnall_excl,,I2_pct,found,0,R_outputs_v2 + MS/Supplement text extract,match,,
+4_R_MS,Substance/chemsex use - efficacy (earliest follow-up),,direction_sign,g<0 favors intervention,-0.167,R_outputs_v2 + MS/Supplement text extract,match,,sign convention documented; MS wording checked separately
+4_R_MS,Substance/chemsex use - durability (longest follow-up),,direction_sign,g<0 favors intervention,-0.19,R_outputs_v2 + MS/Supplement text extract,match,,sign convention documented; MS wording checked separately
+4_R_MS,Condomless anal sex (CAS) - efficacy (earliest follow-up),,direction_sign,g<0 favors intervention,-0.035,R_outputs_v2 + MS/Supplement text extract,match,,sign convention documented; MS wording checked separately
+4_R_MS,Condomless anal sex (CAS) - durability (longest follow-up),,direction_sign,g<0 favors intervention,-0.17,R_outputs_v2 + MS/Supplement text extract,match,,sign convention documented; MS wording checked separately
+4_R_MS,Number of sexual partners - efficacy (earliest follow-up),,direction_sign,g<0 favors intervention,-0.083,R_outputs_v2 + MS/Supplement text extract,match,,sign convention documented; MS wording checked separately
+4_R_MS,Number of sexual partners - durability (longest follow-up),,direction_sign,g<0 favors intervention,-0.075,R_outputs_v2 + MS/Supplement text extract,match,,sign convention documented; MS wording checked separately

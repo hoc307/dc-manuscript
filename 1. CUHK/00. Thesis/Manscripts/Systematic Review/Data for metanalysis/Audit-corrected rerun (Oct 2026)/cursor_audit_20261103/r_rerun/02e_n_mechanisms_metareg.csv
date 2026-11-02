@@ -1,0 +1,7 @@
+model,k,slope,ci_lower,ci_upper,p
+Substance_efficacy,19,0.029,-0.207,0.265,0.799
+Substance_durability,19,0,-0.258,0.258,0.998
+CAS_efficacy,12,0.039,-0.192,0.269,0.717
+CAS_durability,12,0.101,-0.215,0.418,0.492
+Partners_efficacy,8,0.093,-0.111,0.298,0.306
+Partners_durability,8,0.107,-0.019,0.233,0.0827

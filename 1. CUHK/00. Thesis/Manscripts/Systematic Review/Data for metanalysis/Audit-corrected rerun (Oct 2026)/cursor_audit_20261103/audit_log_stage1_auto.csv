@@ -1,0 +1,1064 @@
+stage,study_or_item,effect_id,field,value_in_data_or_ms,value_in_source,source_locator,status,severity,note
+1_PDF_data,Choi 2023,1,event_int,27.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,1,n_total_int,158.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,1,event_ctrl,24.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,1,n_total_ctrl,158.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,1,n_int,158.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,1,n_ctrl,158.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,1,fu_weeks,0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,fu_weeks token found
+1_PDF_data,Choi 2023,2,event_int,7.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,2,n_total_int,136.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,2,event_ctrl,24.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,2,n_total_ctrl,139.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,2,n_int,136.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,2,n_ctrl,139.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,2,reported_effect,OR 0.23 (0.10–0.53),3/3 tokens found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,3/3 numeric tokens from reported_effect found in PDF
+1_PDF_data,Choi 2023,2,fu_weeks,12,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,fu_weeks token found
+1_PDF_data,Choi 2023,3,event_int,6.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,3,n_total_int,7.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,3,event_ctrl,22.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,3,n_total_ctrl,24.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,3,n_int,7.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,3,n_ctrl,24.0,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,value string found in PDF text extract
+1_PDF_data,Choi 2023,3,reported_effect,group x time OR 2.76 (0.23-32.83) p=.41 (subgroup who had chemsex at follow-up: n=31),5/5 tokens found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,5/5 numeric tokens from reported_effect found in PDF
+1_PDF_data,Choi 2023,3,fu_weeks,12,found,choi_et_al_2023.txt (DOI 10.2196/42902),match,,fu_weeks token found
+1_PDF_data,Banbury 2024,4,n_int,15.0,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,4,mean_int,41.53,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,4,sd_se_int,4.9,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,4,n_ctrl,14.0,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,4,mean_ctrl,51.13,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,4,sd_se_ctrl,7.78,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,4,fu_weeks,0,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,fu_weeks token found
+1_PDF_data,Banbury 2024,5,n_int,15.0,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,5,mean_int,32.4,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,5,sd_se_int,7.44,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,5,n_ctrl,14.0,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,5,mean_ctrl,42.07,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,5,sd_se_ctrl,5.56,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,5,fu_weeks,8,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,fu_weeks token found
+1_PDF_data,Banbury 2024,6,n_int,15.0,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,6,mean_int,31.2,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,6,sd_se_int,7.74,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,6,n_ctrl,14.0,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,6,mean_ctrl,38.08,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,6,sd_se_ctrl,4.54,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,value string found in PDF text extract
+1_PDF_data,Banbury 2024,6,fu_weeks,12,found,Banbury_et_al_2023.txt (DOI 10.1002/capr.12728),match,,fu_weeks token found
+1_PDF_data,Colfax 2011,7,event_int,22.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,7,n_total_int,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,7,event_ctrl,20.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,7,n_total_ctrl,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,7,n_int,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,7,n_ctrl,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,7,fu_weeks,0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,fu_weeks token found
+1_PDF_data,Colfax 2011,8,event_int,12.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,8,n_total_int,27.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,8,event_ctrl,17.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,8,n_total_ctrl,27.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,8,n_int,27.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,8,n_ctrl,27.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,8,reported_effect,RR 0.57 (0.35–0.93),3/3 tokens found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,3/3 numeric tokens from reported_effect found in PDF
+1_PDF_data,Colfax 2011,8,fu_weeks,12,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,fu_weeks token found
+1_PDF_data,Colfax 2011,9,n_int,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,9,mean_int,3.7,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,9,sd_se_int,8.1,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,9,n_ctrl,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,9,mean_ctrl,3.4,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,9,sd_se_ctrl,8.1,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,9,fu_weeks,0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,fu_weeks token found
+1_PDF_data,Colfax 2011,10,n_int,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,10,mean_int,2.1,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,10,sd_se_int,6.5,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,10,n_ctrl,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,10,mean_ctrl,9.3,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,10,sd_se_ctrl,42.3,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,10,fu_weeks,4,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,fu_weeks token found
+1_PDF_data,Colfax 2011,11,n_int,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,11,mean_int,1.7,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,11,sd_se_int,5.5,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,11,n_ctrl,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,11,mean_ctrl,3.4,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,11,sd_se_ctrl,11.6,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,11,fu_weeks,8,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,fu_weeks token found
+1_PDF_data,Colfax 2011,12,n_int,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,12,mean_int,1.2,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,12,sd_se_int,3.8,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,12,n_ctrl,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,12,mean_ctrl,4.5,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,12,sd_se_ctrl,15.3,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,12,reported_effect,RR 0.34 (0.17–0.70),3/3 tokens found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,3/3 numeric tokens from reported_effect found in PDF
+1_PDF_data,Colfax 2011,12,fu_weeks,12,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,fu_weeks token found
+1_PDF_data,Colfax 2011,13,n_int,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,13,mean_int,11.6,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,13,sd_se_int,19.5,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,13,n_ctrl,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,13,mean_ctrl,9.3,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,13,sd_se_ctrl,12.8,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,13,fu_weeks,0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,fu_weeks token found
+1_PDF_data,Colfax 2011,14,n_int,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,14,mean_int,4.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,14,sd_se_int,6.6,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,14,n_ctrl,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,14,mean_ctrl,13.2,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,14,sd_se_ctrl,44.9,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,14,fu_weeks,4,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,fu_weeks token found
+1_PDF_data,Colfax 2011,15,n_int,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,15,mean_int,3.6,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,15,sd_se_int,6.2,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,15,n_ctrl,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,15,mean_ctrl,5.9,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,15,sd_se_ctrl,12.1,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,15,fu_weeks,8,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,fu_weeks token found
+1_PDF_data,Colfax 2011,16,n_int,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,16,mean_int,3.1,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,16,sd_se_int,5.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,16,n_ctrl,30.0,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,16,mean_ctrl,24.8,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,16,sd_se_ctrl,94.4,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,value string found in PDF text extract
+1_PDF_data,Colfax 2011,16,reported_effect,RR 0.20 (0.04–0.93),3/3 tokens found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,3/3 numeric tokens from reported_effect found in PDF
+1_PDF_data,Colfax 2011,16,fu_weeks,12,found,Colfax_2011.txt (DOI 10.1001/archgenpsychiatry.2011.124),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,17,n_int,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,17,n_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,17,reported_effect,IRR 0.95 (0.76-1.20),3/3 tokens found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,3/3 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2018,17,fu_weeks,12,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,18,event_int,38.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,18,n_total_int,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,18,event_ctrl,37.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,18,n_total_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,18,n_int,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,18,n_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,18,fu_weeks,0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,19,event_int,38.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,19,n_total_int,49.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,19,event_ctrl,37.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,19,n_total_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,19,n_int,49.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,19,n_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,19,fu_weeks,0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,20,n_int,47.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,20,mean_int,47.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,20,sd_se_int,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,20,n_ctrl,45.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,20,mean_ctrl,64.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,20,sd_se_ctrl,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,20,reported_effect,IRR 1.10 (0.93-1.30) [no-interaction overall model]; primary weeks2-12 model IRR 0.95 (0.76-1.20),6/8 tokens found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,6/8 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2018,20,fu_weeks,12,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,21,n_int,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,21,mean_int,1.32,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,21,sd_se_int,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,21,n_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,21,mean_ctrl,1.69,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,21,sd_se_ctrl,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,21,fu_weeks,0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,22,n_int,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,22,mean_int,0.76,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,22,sd_se_int,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,22,n_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,22,mean_ctrl,1.31,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,22,sd_se_ctrl,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,22,fu_weeks,4,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,23,n_int,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,23,mean_int,0.39,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,23,sd_se_int,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,23,n_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,23,mean_ctrl,0.69,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,23,sd_se_ctrl,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,23,fu_weeks,8,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,24,n_int,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,24,mean_int,0.96,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,24,sd_se_int,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,24,n_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,24,mean_ctrl,0.87,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,24,sd_se_ctrl,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,24,reported_effect,"RR 1.41 (0.57-3.48), P=0.459",4/4 tokens found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2018,24,fu_weeks,12,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,25,n_int,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,25,mean_int,6.32,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,25,sd_se_int,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,25,n_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,25,mean_ctrl,4.61,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,25,sd_se_ctrl,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,25,fu_weeks,0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,26,n_int,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,26,mean_int,4.88,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,26,sd_se_int,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,26,n_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,26,mean_ctrl,3.75,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,26,sd_se_ctrl,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,26,fu_weeks,4,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,27,n_int,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,27,mean_int,3.28,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,27,sd_se_int,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,27,n_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,27,mean_ctrl,2.71,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,27,sd_se_ctrl,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,27,fu_weeks,8,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2018,28,n_int,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,28,mean_int,3.15,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,28,sd_se_int,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,28,n_ctrl,50.0,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,28,mean_ctrl,2.51,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2018,28,sd_se_ctrl,(blank),(blank or not reported),Coffin_2017.txt (DOI 10.1111/add.13950),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2018,28,reported_effect,"RR 0.76 (0.49-1.18), P=0.219",4/4 tokens found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2018,28,fu_weeks,12,found,Coffin_2017.txt (DOI 10.1111/add.13950),match,,fu_weeks token found
+1_PDF_data,Coffin 2020,29,event_int,51.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,29,n_total_int,60.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,29,event_ctrl,45.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,29,n_total_ctrl,60.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,29,n_int,60.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,29,n_ctrl,60.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,29,fu_weeks,0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,fu_weeks token found
+1_PDF_data,Coffin 2020,30,event_int,25.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,30,n_total_int,38.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,30,event_ctrl,32.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,30,n_total_ctrl,41.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,30,n_int,38.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,30,n_ctrl,41.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,30,reported_effect,"RR 0.67 (0.51-0.87), P=.003",4/4 tokens found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2020,30,fu_weeks,12,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,fu_weeks token found
+1_PDF_data,Coffin 2020,31,event_int,20.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,31,n_total_int,32.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,31,event_ctrl,29.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,31,n_total_ctrl,39.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,31,n_int,32.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,31,n_ctrl,39.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,31,reported_effect,"RR 0.75 (0.56-1.00), P=.05",4/4 tokens found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2020,31,fu_weeks,24,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,fu_weeks token found
+1_PDF_data,Coffin 2020,32,event_int,25.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,32,n_total_int,35.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,32,event_ctrl,37.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,32,n_total_ctrl,42.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,32,n_int,35.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,32,n_ctrl,42.0,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,value string found in PDF text extract
+1_PDF_data,Coffin 2020,32,reported_effect,"RR 0.73 (0.57-0.96), P=.02",4/4 tokens found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2020,32,fu_weeks,36,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,fu_weeks token found
+1_PDF_data,Coffin 2020,33,n_int,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,33,n_ctrl,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,33,reported_effect,"RR 1.00 (0.47-2.13), P>.99",4/4 tokens found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2020,33,fu_weeks,12,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,fu_weeks token found
+1_PDF_data,Coffin 2020,34,n_int,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,34,n_ctrl,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,34,reported_effect,"RR 0.47 (0.23-0.97), P=.04",4/4 tokens found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2020,34,fu_weeks,24,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,fu_weeks token found
+1_PDF_data,Coffin 2020,35,n_int,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,35,n_ctrl,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,35,reported_effect,"RR 1.01 (0.44-2.36), P=.98",4/4 tokens found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2020,35,fu_weeks,36,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,fu_weeks token found
+1_PDF_data,Coffin 2020,36,n_int,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,36,n_ctrl,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,36,reported_effect,"RR 1.00 (0.62-1.62), P=.98",4/4 tokens found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2020,36,fu_weeks,12,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,fu_weeks token found
+1_PDF_data,Coffin 2020,37,n_int,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,37,n_ctrl,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,37,reported_effect,"RR 0.52 (0.27-0.97), P=.04",4/4 tokens found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2020,37,fu_weeks,24,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,fu_weeks token found
+1_PDF_data,Coffin 2020,38,n_int,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,38,n_ctrl,(blank),(blank or not reported),Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,blank in CSV; confirm intentional
+1_PDF_data,Coffin 2020,38,reported_effect,"RR 0.86 (0.44-1.66), P=.65",4/4 tokens found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Coffin 2020,38,fu_weeks,36,found,Coffin_2019.txt (DOI 10.1001/jamapsychiatry.2019.3655),match,,fu_weeks token found
+1_PDF_data,Santos 2016,39,n_int,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,39,mean_int,1.4,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,39,sd_se_int,1.8,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,39,n_ctrl,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,39,mean_ctrl,3.7,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,39,sd_se_ctrl,3.3,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,39,fu_weeks,0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,fu_weeks token found
+1_PDF_data,Santos 2016,40,n_int,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,40,mean_int,1.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,40,sd_se_int,1.4,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,40,n_ctrl,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,40,mean_ctrl,2.7,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,40,sd_se_ctrl,3.1,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,40,fu_weeks,4,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,fu_weeks token found
+1_PDF_data,Santos 2016,41,n_int,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,41,mean_int,1.1,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,41,sd_se_int,2.2,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,41,n_ctrl,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,41,mean_ctrl,2.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,41,sd_se_ctrl,1.7,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,41,reported_effect,"IRR 0.98 (0.70-1.40), P=0.89",4/4 tokens found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Santos 2016,41,fu_weeks,8,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,fu_weeks token found
+1_PDF_data,Santos 2016,42,n_int,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,42,mean_int,0.8,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,42,sd_se_int,1.9,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,42,n_ctrl,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,42,mean_ctrl,1.6,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,42,sd_se_ctrl,4.7,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,42,fu_weeks,0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,fu_weeks token found
+1_PDF_data,Santos 2016,43,n_int,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,43,mean_int,0.1,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,43,sd_se_int,0.3,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,43,n_ctrl,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,43,mean_ctrl,1.3,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,43,sd_se_ctrl,2.9,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,43,fu_weeks,4,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,fu_weeks token found
+1_PDF_data,Santos 2016,44,n_int,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,44,mean_int,0.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,44,sd_se_int,0.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,44,n_ctrl,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,44,mean_ctrl,0.8,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,44,sd_se_ctrl,1.5,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,44,reported_effect,"IRR 0.11 (0.03-0.37), P<0.01",4/4 tokens found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Santos 2016,44,fu_weeks,8,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,fu_weeks token found
+1_PDF_data,Santos 2016,45,n_int,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,45,mean_int,5.6,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,45,sd_se_int,12.6,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,45,n_ctrl,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,45,mean_ctrl,5.9,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,45,sd_se_ctrl,8.8,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,45,fu_weeks,0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,fu_weeks token found
+1_PDF_data,Santos 2016,46,n_int,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,46,mean_int,0.9,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,46,sd_se_int,1.3,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,46,n_ctrl,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,46,mean_ctrl,3.7,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,46,sd_se_ctrl,3.8,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,46,fu_weeks,4,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,fu_weeks token found
+1_PDF_data,Santos 2016,47,n_int,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,47,mean_int,1.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,47,sd_se_int,1.6,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,47,n_ctrl,15.0,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,47,mean_ctrl,1.9,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,47,sd_se_ctrl,1.9,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,value string found in PDF text extract
+1_PDF_data,Santos 2016,47,reported_effect,"IRR 0.69 (0.35-1.36), P=0.28",4/4 tokens found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Santos 2016,47,fu_weeks,8,found,Santos_2016.txt (DOI 10.1097/QAI.0000000000000922),match,,fu_weeks token found
+1_PDF_data,Santos 2014,48,n_int,162.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,48,mean_int,9.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,48,sd_se_int,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,48,n_ctrl,164.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,48,mean_ctrl,10.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,48,sd_se_ctrl,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,48,fu_weeks,0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,fu_weeks token found
+1_PDF_data,Santos 2014,49,n_int,162.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,49,mean_int,9.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,49,sd_se_int,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,49,n_ctrl,164.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,49,mean_ctrl,10.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,49,sd_se_ctrl,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,49,fu_weeks,12,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,fu_weeks token found
+1_PDF_data,Santos 2014,50,n_int,162.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,50,mean_int,5.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,50,sd_se_int,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,50,n_ctrl,164.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,50,mean_ctrl,8.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,50,sd_se_ctrl,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,50,reported_effect,"RR 0.72 (0.36-1.42), P=0.34",4/4 tokens found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Santos 2014,50,fu_weeks,24,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,fu_weeks token found
+1_PDF_data,Santos 2014,51,n_int,162.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,51,mean_int,0.17,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,51,sd_se_int,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,51,n_ctrl,164.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,51,mean_ctrl,0.26,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,51,sd_se_ctrl,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,51,fu_weeks,0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,fu_weeks token found
+1_PDF_data,Santos 2014,52,n_int,162.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,52,mean_int,0.09,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,52,sd_se_int,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,52,n_ctrl,164.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,52,mean_ctrl,0.37,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,52,sd_se_ctrl,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,52,fu_weeks,12,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,fu_weeks token found
+1_PDF_data,Santos 2014,53,n_int,162.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,53,mean_int,0.09,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,53,sd_se_int,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,53,n_ctrl,164.0,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,53,mean_ctrl,0.37,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,value string found in PDF text extract
+1_PDF_data,Santos 2014,53,sd_se_ctrl,(blank),(blank or not reported),Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,blank in CSV; confirm intentional
+1_PDF_data,Santos 2014,53,reported_effect,"RR 0.26 (0.08-0.84), P=0.02",4/4 tokens found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Santos 2014,53,fu_weeks,24,found,Santos_2014-nihms742264.txt (DOI 10.1016/j.drugalcdep.2014.02.015),match,,fu_weeks token found
+1_PDF_data,Menza 2010,54,event_int,28.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,54,n_total_int,70.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,54,event_ctrl,16.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,54,n_total_ctrl,57.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,54,n_int,70.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,54,n_ctrl,57.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,54,fu_weeks,0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,fu_weeks token found
+1_PDF_data,Menza 2010,55,event_int,20.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,55,n_total_int,55.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,55,event_ctrl,13.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,55,n_total_ctrl,45.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,55,n_int,55.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,55,n_ctrl,45.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,55,reported_effect,"Unadjusted RR 1.39 (0.81, 2.38); Adjusted RR 1.09 (0.76, 1.57)",6/6 tokens found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,6/6 numeric tokens from reported_effect found in PDF
+1_PDF_data,Menza 2010,55,fu_weeks,12,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,fu_weeks token found
+1_PDF_data,Menza 2010,56,event_int,29.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,56,n_total_int,58.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,56,event_ctrl,10.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,56,n_total_ctrl,47.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,56,n_int,58.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,56,n_ctrl,47.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,56,reported_effect,"Unadjusted RR 1.77 (1.13, 2.78); Adjusted RR 1.21 (0.95, 1.54)",6/6 tokens found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,6/6 numeric tokens from reported_effect found in PDF
+1_PDF_data,Menza 2010,56,fu_weeks,24,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,fu_weeks token found
+1_PDF_data,Menza 2010,57,event_int,21.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,57,n_total_int,70.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,57,event_ctrl,14.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,57,n_total_ctrl,57.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,57,n_int,70.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,57,n_ctrl,57.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,57,fu_weeks,0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,fu_weeks token found
+1_PDF_data,Menza 2010,58,event_int,8.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,58,n_total_int,56.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,58,event_ctrl,4.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,58,n_total_ctrl,46.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,58,n_int,56.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,58,n_ctrl,46.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,58,reported_effect,"Unadjusted RR 1.13 (0.54, 2.37); Adjusted RR 0.80 (0.47, 1.35)",6/6 tokens found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,6/6 numeric tokens from reported_effect found in PDF
+1_PDF_data,Menza 2010,58,fu_weeks,12,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,fu_weeks token found
+1_PDF_data,Menza 2010,59,event_int,6.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,59,n_total_int,60.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,59,event_ctrl,5.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,59,n_total_ctrl,47.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,59,n_int,60.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,59,n_ctrl,47.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,59,reported_effect,"Unadjusted RR 0.67 (0.24, 1.85); Adjusted RR 0.51 (0.21, 1.25)",6/6 tokens found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,6/6 numeric tokens from reported_effect found in PDF
+1_PDF_data,Menza 2010,59,fu_weeks,24,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,fu_weeks token found
+1_PDF_data,Menza 2010,60,n_int,70.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,60,mean_int,1.7,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,60,sd_se_int,5.5,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,60,n_ctrl,57.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,60,mean_ctrl,0.9,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,60,sd_se_ctrl,2.7,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,60,fu_weeks,0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,fu_weeks token found
+1_PDF_data,Menza 2010,61,n_int,56.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,61,mean_int,0.09,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,61,sd_se_int,0.3,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,61,n_ctrl,46.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,61,mean_ctrl,0.3,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,61,sd_se_ctrl,1.4,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,61,reported_effect,"Unadjusted Rate Ratio 0.46 (0.14, 1.52); Adjusted Rate Ratio 0.58 (0.17, 1.90)",6/6 tokens found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,6/6 numeric tokens from reported_effect found in PDF
+1_PDF_data,Menza 2010,61,fu_weeks,12,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,fu_weeks token found
+1_PDF_data,Menza 2010,62,n_int,60.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,62,mean_int,0.1,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,62,sd_se_int,0.3,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,62,n_ctrl,47.0,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,62,mean_ctrl,0.13,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,62,sd_se_ctrl,0.4,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,value string found in PDF text extract
+1_PDF_data,Menza 2010,62,reported_effect,"Unadjusted Rate Ratio 0.70 (0.25, 1.95); Adjusted Rate Ratio 0.49 (0.18, 1.37)",6/6 tokens found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,6/6 numeric tokens from reported_effect found in PDF
+1_PDF_data,Menza 2010,62,fu_weeks,24,found,Menza_2010_-_Contingency_management_and_MSM.txt (DOI 10.1186/1471-2458-10-774),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,63,n_int,46.0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,63,mean_int,6.3,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,63,sd_se_int,7.7,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,63,n_ctrl,52.0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,63,mean_ctrl,6.8,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,63,sd_se_ctrl,7.9,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,63,fu_weeks,0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,64,n_int,46.0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,64,mean_int,2.2,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,64,sd_se_int,4.1,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,64,n_ctrl,52.0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,64,mean_ctrl,4.6,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,64,sd_se_ctrl,8.0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,64,fu_weeks,16,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,65,n_int,46.0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,65,mean_int,3.6,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,65,sd_se_int,7.0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,65,n_ctrl,52.0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,65,mean_ctrl,4.3,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,65,sd_se_ctrl,7.0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,65,fu_weeks,26,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,66,n_int,46.0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,66,mean_int,2.7,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,66,sd_se_int,5.1,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,66,n_ctrl,52.0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,66,mean_ctrl,6.4,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,66,sd_se_ctrl,9.1,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,value string found in PDF text extract
+1_PDF_data,Shoptaw 2008,66,reported_effect,"GEE model: GCBT statistically superior to GSST reducing days amphetamine use, chi-square = 6.57, df = 1, p < 0.01 (effec",6/6 tokens found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,6/6 numeric tokens from reported_effect found in PDF
+1_PDF_data,Shoptaw 2008,66,fu_weeks,52,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,67,n_int,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,67,n_ctrl,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,67,fu_weeks,0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,68,n_int,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,68,n_ctrl,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,68,fu_weeks,16,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,69,n_int,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,69,n_ctrl,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,69,fu_weeks,26,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,70,n_int,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,70,n_ctrl,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,70,reported_effect,"F(3,458) = 5.44, p < 0.05; significant pairs (Baseline,16),(Baseline,26),(Baseline,52) -- time effect only, not group ef",6/7 tokens found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,6/7 numeric tokens from reported_effect found in PDF
+1_PDF_data,Shoptaw 2008,70,fu_weeks,52,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,71,n_int,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,71,n_ctrl,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,71,fu_weeks,0,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,72,n_int,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,72,n_ctrl,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,72,fu_weeks,16,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,73,n_int,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,73,n_ctrl,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,73,fu_weeks,26,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Shoptaw 2008,74,n_int,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,74,n_ctrl,(blank),(blank or not reported),Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,blank in CSV; confirm intentional
+1_PDF_data,Shoptaw 2008,74,reported_effect,"F(3,477) = 2.70, p < 0.05; significant pair (Baseline,16) -- time effect only, not group effect",5/5 tokens found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,5/5 numeric tokens from reported_effect found in PDF
+1_PDF_data,Shoptaw 2008,74,fu_weeks,52,found,Shoptaw_2008_18329226_.txt (DOI 10.1016/j.jsat.2007.11.004),match,,fu_weeks token found
+1_PDF_data,Parsons 2018,75,n_int,105.0,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,75,mean_int,5.54,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,75,sd_se_int,5.91,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,75,n_ctrl,105.0,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,75,mean_ctrl,5.97,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,75,sd_se_ctrl,5.48,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,75,fu_weeks,0,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,fu_weeks token found
+1_PDF_data,Parsons 2018,76,n_int,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,76,mean_int,2.0,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,76,sd_se_int,4.03,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,76,n_ctrl,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,76,mean_ctrl,1.43,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,76,sd_se_ctrl,2.41,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,76,fu_weeks,12,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,fu_weeks token found
+1_PDF_data,Parsons 2018,77,n_int,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,77,mean_int,2.25,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,77,sd_se_int,4.57,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,77,n_ctrl,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,77,mean_ctrl,1.68,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,77,sd_se_ctrl,3.85,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,77,fu_weeks,24,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,fu_weeks token found
+1_PDF_data,Parsons 2018,78,n_int,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,78,mean_int,2.81,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,78,sd_se_int,6.01,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,78,n_ctrl,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,78,mean_ctrl,1.94,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,78,sd_se_ctrl,4.03,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,78,fu_weeks,36,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,fu_weeks token found
+1_PDF_data,Parsons 2018,79,n_int,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,79,mean_int,2.21,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,79,sd_se_int,4.49,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,79,n_ctrl,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,79,mean_ctrl,1.93,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,79,sd_se_ctrl,3.18,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,79,reported_effect,"Latent growth curve model (Table 3, n=187): treatment condition not a significant predictor of intercept (B=0.04, SE=0.3",6/8 tokens found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,6/8 numeric tokens from reported_effect found in PDF
+1_PDF_data,Parsons 2018,79,fu_weeks,48,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,fu_weeks token found
+1_PDF_data,Parsons 2018,80,n_int,105.0,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,80,n_ctrl,105.0,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,value string found in PDF text extract
+1_PDF_data,Parsons 2018,80,fu_weeks,0,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,fu_weeks token found
+1_PDF_data,Parsons 2018,81,n_int,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,81,n_ctrl,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,81,fu_weeks,12,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,fu_weeks token found
+1_PDF_data,Parsons 2018,82,n_int,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,82,n_ctrl,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,82,fu_weeks,24,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,fu_weeks token found
+1_PDF_data,Parsons 2018,83,n_int,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,83,n_ctrl,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,83,fu_weeks,36,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,fu_weeks token found
+1_PDF_data,Parsons 2018,84,n_int,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,84,n_ctrl,(blank),(blank or not reported),Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,blank in CSV; confirm intentional
+1_PDF_data,Parsons 2018,84,reported_effect,"Table 7 LGC (n=187): treatment condition intercept B=0.50 (SE 0.76), slope B=0.05 (SE 0.25), both n.s.; only IMB global-",6/6 tokens found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,6/6 numeric tokens from reported_effect found in PDF
+1_PDF_data,Parsons 2018,84,fu_weeks,48,found,Parsons_2018.txt (DOI 10.1007/s10461-018-2086-5),match,,fu_weeks token found
+1_PDF_data,Carrico 2018,85,n_int,55.0,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,85,mean_int,4.16,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,85,sd_se_int,0.24,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,85,n_ctrl,55.0,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,85,mean_ctrl,4.09,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,85,sd_se_ctrl,0.24,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,85,fu_weeks,0,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,fu_weeks token found
+1_PDF_data,Carrico 2018,86,n_int,55.0,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,86,mean_int,2.26,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,86,sd_se_int,0.31,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,86,n_ctrl,55.0,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,86,mean_ctrl,3.22,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,86,sd_se_ctrl,0.32,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2018,86,reported_effect,"Cohen's d -0.46 (-0.86, -0.05)",3/3 tokens found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,3/3 numeric tokens from reported_effect found in PDF
+1_PDF_data,Carrico 2018,86,fu_weeks,12,found,Carrico_2018.txt (DOI 10.1016/j.drugalcdep.2018.07.029),match,,fu_weeks token found
+1_PDF_data,Carrico 2015,87,n_int,12.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,87,mean_int,5.3,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,87,sd_se_int,4.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,87,n_ctrl,11.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,87,mean_ctrl,7.6,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,87,sd_se_ctrl,8.4,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,87,fu_weeks,0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,fu_weeks token found
+1_PDF_data,Carrico 2015,88,n_int,12.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,88,mean_int,2.9,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,88,sd_se_int,4.6,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,88,n_ctrl,10.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,88,mean_ctrl,9.1,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,88,sd_se_ctrl,10.8,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,88,reported_effect,"Cohen's d -0.75 (RAP baseline to 1-month change, B=-2.42, p<.05)",4/4 tokens found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Carrico 2015,88,fu_weeks,4,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,fu_weeks token found
+1_PDF_data,Carrico 2015,89,n_int,12.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,89,mean_int,5.3,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,89,sd_se_int,10.2,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,89,n_ctrl,10.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,89,mean_ctrl,7.4,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,89,sd_se_ctrl,9.7,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,89,fu_weeks,12,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,fu_weeks token found
+1_PDF_data,Carrico 2015,90,n_int,12.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,90,mean_int,2.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,90,sd_se_int,2.7,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,90,n_ctrl,11.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,90,mean_ctrl,1.2,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,90,sd_se_ctrl,2.9,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,90,fu_weeks,0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,fu_weeks token found
+1_PDF_data,Carrico 2015,91,n_int,12.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,91,mean_int,0.5,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,91,sd_se_int,1.2,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,91,n_ctrl,10.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,91,mean_ctrl,0.5,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,91,sd_se_ctrl,1.6,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,91,fu_weeks,12,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,fu_weeks token found
+1_PDF_data,Carrico 2015,92,n_int,12.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,92,mean_int,1.8,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,92,sd_se_int,2.6,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,92,n_ctrl,11.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,92,mean_ctrl,1.2,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,92,sd_se_ctrl,2.9,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,92,fu_weeks,0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,fu_weeks token found
+1_PDF_data,Carrico 2015,93,n_int,12.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,93,mean_int,0.2,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,93,sd_se_int,0.6,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,93,n_ctrl,10.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,93,mean_ctrl,0.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,93,sd_se_ctrl,0.0,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,value string found in PDF text extract
+1_PDF_data,Carrico 2015,93,reported_effect,"p<.05 for RAP baseline-to-3-month decrease (B=-1.67, p<.05); mean higher than attention-control per text",4/4 tokens found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Carrico 2015,93,fu_weeks,12,found,Carrico_2015.txt (DOI 10.1037/adb0000031),match,,fu_weeks token found
+1_PDF_data,Mausbach 2007,94,n_int,170.0,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,94,mean_int,3.25,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,94,sd_se_int,0.11,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,94,n_ctrl,171.0,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,94,mean_ctrl,3.25,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,94,sd_se_ctrl,0.11,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,94,fu_weeks,0,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,fu_weeks token found
+1_PDF_data,Mausbach 2007,95,n_int,170.0,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,95,mean_int,2.88,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,95,sd_se_int,0.1,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,95,n_ctrl,171.0,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,95,mean_ctrl,2.74,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,95,sd_se_ctrl,0.1,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,95,fu_weeks,16,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,fu_weeks token found
+1_PDF_data,Mausbach 2007,96,n_int,170.0,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,96,mean_int,2.64,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,96,sd_se_int,0.1,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,96,n_ctrl,171.0,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,96,mean_ctrl,2.52,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,96,sd_se_ctrl,0.11,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,96,fu_weeks,32,not found as weeks token,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),unverifiable,,fu_weeks may be months in PDF; checked manually per study
+1_PDF_data,Mausbach 2007,97,n_int,170.0,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,97,mean_int,2.52,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,97,sd_se_int,0.11,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,97,n_ctrl,171.0,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,97,mean_ctrl,2.59,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,97,sd_se_ctrl,0.11,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,value string found in PDF text extract
+1_PDF_data,Mausbach 2007,97,reported_effect,"time-squared x group interaction t=-2.17, p=.03 (text, Results section 3.3)",3/3 tokens found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,3/3 numeric tokens from reported_effect found in PDF
+1_PDF_data,Mausbach 2007,97,fu_weeks,48,found,Mausbach_2007-nihms20570.txt (DOI 10.1016/j.drugalcdep.2006.08.026),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,98,n_int,21.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,98,mean_int,5.6,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,98,sd_se_int,6.7,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,98,n_ctrl,20.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,98,mean_ctrl,5.9,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,98,sd_se_ctrl,7.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,98,fu_weeks,0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,99,n_int,19.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,99,mean_int,3.1,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,99,sd_se_int,5.6,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,99,n_ctrl,17.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,99,mean_ctrl,4.5,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,99,sd_se_ctrl,6.5,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,99,fu_weeks,12,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,100,n_int,21.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,100,mean_int,2.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,100,sd_se_int,4.1,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,100,n_ctrl,19.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,100,mean_ctrl,2.3,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,100,sd_se_ctrl,3.9,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,100,fu_weeks,24,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,101,n_int,21.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,101,mean_int,24.7,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,101,sd_se_int,20.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,101,n_ctrl,20.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,101,mean_ctrl,22.1,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,101,sd_se_ctrl,17.8,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,101,fu_weeks,0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,102,n_int,21.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,102,mean_int,40.6,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,102,sd_se_int,1.5,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,102,n_ctrl,20.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,102,mean_ctrl,38.5,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,102,sd_se_ctrl,1.5,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,102,reported_effect,"β 0.05 (95% CI -0.05, 0.16), χ2=1.01, p=0.315",6/7 tokens found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,6/7 numeric tokens from reported_effect found in PDF
+1_PDF_data,Mimiaga 2019,102,fu_weeks,12,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,103,n_int,21.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,103,mean_int,50.1,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,103,sd_se_int,1.5,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,103,n_ctrl,19.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,103,mean_ctrl,39.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,103,sd_se_ctrl,1.4,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,103,reported_effect,"β 0.25 (95% CI 0.16, 0.34), χ2=27.58, p<0.0001",6/7 tokens found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,6/7 numeric tokens from reported_effect found in PDF
+1_PDF_data,Mimiaga 2019,103,fu_weeks,24,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,104,n_int,21.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,104,mean_int,5.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,104,sd_se_int,7.7,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,104,n_ctrl,20.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,104,mean_ctrl,9.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,104,sd_se_ctrl,11.2,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,104,fu_weeks,0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,105,n_int,21.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,105,mean_int,3.2,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,105,sd_se_int,0.4,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,105,n_ctrl,20.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,105,mean_ctrl,4.5,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,105,sd_se_ctrl,0.5,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,105,reported_effect,"β -0.36 (95% CI -0.69, -0.02), χ2=4.43, p=0.035",6/7 tokens found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,6/7 numeric tokens from reported_effect found in PDF
+1_PDF_data,Mimiaga 2019,105,fu_weeks,12,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,106,n_int,21.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,106,mean_int,1.1,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,106,sd_se_int,0.2,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,106,n_ctrl,19.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,106,mean_ctrl,2.8,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,106,sd_se_ctrl,0.4,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,106,reported_effect,"β -0.95 (95% CI -1.44, -0.46), χ2=15.62, p<0.0001",6/7 tokens found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,6/7 numeric tokens from reported_effect found in PDF
+1_PDF_data,Mimiaga 2019,106,fu_weeks,24,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,107,n_int,21.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,107,mean_int,4.5,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,107,sd_se_int,7.3,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,107,n_ctrl,20.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,107,mean_ctrl,8.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,107,sd_se_ctrl,11.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,107,fu_weeks,0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,108,n_int,21.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,108,mean_int,2.7,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,108,sd_se_int,0.4,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,108,n_ctrl,20.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,108,mean_ctrl,3.6,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,108,sd_se_ctrl,0.5,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,108,reported_effect,"β -0.31 (95% CI -0.68, 0.06), χ2=2.65, p=0.104",6/7 tokens found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,6/7 numeric tokens from reported_effect found in PDF
+1_PDF_data,Mimiaga 2019,108,fu_weeks,12,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,109,n_int,21.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,109,mean_int,1.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,109,sd_se_int,0.2,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,109,n_ctrl,19.0,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,109,mean_ctrl,2.5,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,109,sd_se_ctrl,0.4,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,109,reported_effect,"β -0.87 (95% CI -1.38, -0.36), χ2=12.00, p=0.0005",6/7 tokens found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,6/7 numeric tokens from reported_effect found in PDF
+1_PDF_data,Mimiaga 2019,109,fu_weeks,24,found,Mimiaga_2019-AIDS_Care.txt (DOI 10.1080/09540121.2019.1595518),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,110,event_int,5.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,110,n_total_int,8.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,110,event_ctrl,4.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,110,n_total_ctrl,6.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,110,n_int,8.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,110,n_ctrl,6.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,110,fu_weeks,0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,111,event_int,3.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,111,n_total_int,8.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,111,event_ctrl,4.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,111,n_total_ctrl,6.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,111,n_int,8.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,111,n_ctrl,6.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,111,reported_effect,"χ2=0.22, p=.64, Cramer's V=0.13",4/4 tokens found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Mimiaga 2019,111,fu_weeks,12,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,112,n_int,8.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,112,mean_int,3.25,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,112,sd_se_int,4.31,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,112,n_ctrl,6.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,112,mean_ctrl,4.33,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,112,sd_se_ctrl,2.67,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,112,fu_weeks,0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,113,n_int,8.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,113,mean_int,4.17,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,113,sd_se_int,2.92,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,113,n_ctrl,6.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,113,mean_ctrl,3.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,113,sd_se_ctrl,3.46,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,113,reported_effect,"mean change int -0.25 (95% CL -1.19, 0.69), ctrl -0.17 (2.54, 2.21); t=0.07, p=.94, Cohen's d=0.03",6/10 tokens found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,6/10 numeric tokens from reported_effect found in PDF
+1_PDF_data,Mimiaga 2019,113,fu_weeks,12,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,114,n_int,8.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,114,mean_int,4.25,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,114,sd_se_int,8.58,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,114,n_ctrl,6.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,114,mean_ctrl,1.17,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,114,sd_se_ctrl,1.27,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,114,fu_weeks,0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,115,n_int,8.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,115,mean_int,0.63,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,115,sd_se_int,1.15,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,115,n_ctrl,6.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,115,mean_ctrl,0.33,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,115,sd_se_ctrl,0.78,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,115,reported_effect,"mean change int -3.62 (95% CL -7.72, 0.47), ctrl -0.83 (-1.43, -0.24); t=1.44, p=.17, Cohen's d=0.56",6/10 tokens found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,6/10 numeric tokens from reported_effect found in PDF
+1_PDF_data,Mimiaga 2019,115,fu_weeks,12,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,116,n_int,8.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,116,mean_int,2.69,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,116,sd_se_int,1.46,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,116,n_ctrl,6.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,116,mean_ctrl,2.17,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,116,sd_se_ctrl,0.83,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,116,fu_weeks,0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,fu_weeks token found
+1_PDF_data,Mimiaga 2019,117,n_int,8.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,117,mean_int,1.88,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,117,sd_se_int,1.34,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,117,n_ctrl,6.0,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,117,mean_ctrl,2.58,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,117,sd_se_ctrl,2.7,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,value string found in PDF text extract
+1_PDF_data,Mimiaga 2019,117,reported_effect,"mean change int -0.81 (95% CL -1.15, -0.48), ctrl 0.42 (-1.34, 2.18); t=1.51, p=.16, Cohen's d=0.59",6/10 tokens found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,6/10 numeric tokens from reported_effect found in PDF
+1_PDF_data,Mimiaga 2019,117,fu_weeks,12,found,Mimiaga_2019.txt (DOI 10.1007/s10508-018-1326-0),match,,fu_weeks token found
+1_PDF_data,Schnall 2022,118,n_int,382.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,118,mean_int,1.42,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,118,sd_se_int,0.23,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,118,n_ctrl,381.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,118,mean_ctrl,1.07,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,118,sd_se_ctrl,0.15,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,118,fu_weeks,0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,fu_weeks token found
+1_PDF_data,Schnall 2022,119,n_int,320.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,119,mean_int,0.88,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,119,sd_se_int,0.16,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,119,n_ctrl,339.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,119,mean_ctrl,1.1,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,119,sd_se_ctrl,0.17,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,119,reported_effect,IRR 0.56 (95% CI 0.32-0.99),4/4 tokens found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Schnall 2022,119,fu_weeks,12,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,fu_weeks token found
+1_PDF_data,Schnall 2022,120,n_int,304.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,120,mean_int,0.94,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,120,sd_se_int,0.17,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,120,n_ctrl,332.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,120,mean_ctrl,1.11,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,120,sd_se_ctrl,0.17,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,120,reported_effect,IRR 0.61 (95% CI 0.34-1.08),4/4 tokens found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Schnall 2022,120,fu_weeks,24,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,fu_weeks token found
+1_PDF_data,Schnall 2022,121,n_int,306.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,121,mean_int,1.39,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,121,sd_se_int,0.24,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,121,n_ctrl,318.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,121,mean_ctrl,1.22,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,121,sd_se_ctrl,0.2,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,121,reported_effect,IRR 0.83 (95% CI 0.47-1.47),4/4 tokens found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Schnall 2022,121,fu_weeks,36,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,fu_weeks token found
+1_PDF_data,Schnall 2022,122,n_int,320.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,122,n_ctrl,339.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,122,reported_effect,IRR 0.91 (95% CI 0.41-1.99),4/4 tokens found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Schnall 2022,122,fu_weeks,12,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,fu_weeks token found
+1_PDF_data,Schnall 2022,123,n_int,304.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,123,n_ctrl,332.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,123,reported_effect,IRR 0.64 (95% CI 0.28-1.46),4/4 tokens found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Schnall 2022,123,fu_weeks,24,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,fu_weeks token found
+1_PDF_data,Schnall 2022,124,n_int,306.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,124,n_ctrl,318.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,124,reported_effect,IRR 1.51 (95% CI 0.71-3.22),4/4 tokens found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Schnall 2022,124,fu_weeks,36,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,fu_weeks token found
+1_PDF_data,Schnall 2022,125,n_int,320.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,125,n_ctrl,339.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,125,reported_effect,IRR 1.16 (95% CI 0.74-1.81),4/4 tokens found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Schnall 2022,125,fu_weeks,12,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,fu_weeks token found
+1_PDF_data,Schnall 2022,126,n_int,304.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,126,n_ctrl,332.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,126,reported_effect,IRR 0.99 (95% CI 0.63-1.54),4/4 tokens found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Schnall 2022,126,fu_weeks,24,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,fu_weeks token found
+1_PDF_data,Schnall 2022,127,n_int,306.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,127,n_ctrl,318.0,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,value string found in PDF text extract
+1_PDF_data,Schnall 2022,127,reported_effect,IRR 1.20 (95% CI 0.76-1.87),4/4 tokens found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,4/4 numeric tokens from reported_effect found in PDF
+1_PDF_data,Schnall 2022,127,fu_weeks,36,found,Schnall_et_al_2022.txt (DOI 10.1001/jamanetworkopen.2022.31853),match,,fu_weeks token found
+1_PDF_data,Reback 2019,128,n_int,94.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,128,mean_int,11.1,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,128,sd_se_int,9.5,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,128,n_ctrl,93.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,128,mean_ctrl,10.3,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,128,sd_se_ctrl,9.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,128,fu_weeks,0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,fu_weeks token found
+1_PDF_data,Reback 2019,129,n_int,75.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,129,mean_int,7.5,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,129,sd_se_int,8.1,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,129,n_ctrl,79.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,129,mean_ctrl,6.7,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,129,sd_se_ctrl,8.1,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,129,fu_weeks,8,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,fu_weeks token found
+1_PDF_data,Reback 2019,130,n_int,86.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,130,mean_int,7.8,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,130,sd_se_int,9.8,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,130,n_ctrl,84.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,130,mean_ctrl,5.7,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,130,sd_se_ctrl,7.9,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,130,fu_weeks,36,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,fu_weeks token found
+1_PDF_data,Reback 2019,131,n_int,99.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,131,mean_int,10.7,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,131,sd_se_int,9.5,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,131,n_ctrl,93.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,131,mean_ctrl,10.3,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,131,sd_se_ctrl,9.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,131,fu_weeks,0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,fu_weeks token found
+1_PDF_data,Reback 2019,132,n_int,83.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,132,mean_int,9.3,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,132,sd_se_int,10.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,132,n_ctrl,79.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,132,mean_ctrl,6.7,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,132,sd_se_ctrl,8.1,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,132,fu_weeks,8,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,fu_weeks token found
+1_PDF_data,Reback 2019,133,n_int,85.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,133,mean_int,7.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,133,sd_se_int,9.9,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,133,n_ctrl,84.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,133,mean_ctrl,5.7,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,133,sd_se_ctrl,7.9,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,133,fu_weeks,36,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,fu_weeks token found
+1_PDF_data,Reback 2019,134,n_int,94.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,134,n_ctrl,93.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,134,reported_effect,TXT-PHE coef = -0.19 (sustained reduction) vs AO coef = +0.12 (significant increase),2/2 tokens found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,2/2 numeric tokens from reported_effect found in PDF
+1_PDF_data,Reback 2019,134,fu_weeks,36,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,fu_weeks token found
+1_PDF_data,Reback 2019,135,n_int,99.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,135,n_ctrl,93.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,135,reported_effect,TXT-Auto coef = -0.16 (sustained reduction) vs AO coef = +0.12 (significant increase),2/2 tokens found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,2/2 numeric tokens from reported_effect found in PDF
+1_PDF_data,Reback 2019,135,fu_weeks,36,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,fu_weeks token found
+1_PDF_data,Reback 2019,136,n_int,286.0,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,value string found in PDF text extract
+1_PDF_data,Reback 2019,136,n_ctrl,(blank),(blank or not reported),Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,blank in CSV; confirm intentional
+1_PDF_data,Reback 2019,136,reported_effect,time coef = -0.06 (all 3 conditions combined),2/2 tokens found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,2/2 numeric tokens from reported_effect found in PDF
+1_PDF_data,Reback 2019,136,fu_weeks,36,found,Rebak_et_al_2019.txt (DOI 10.1007/s10461-018-2225-z),match,,fu_weeks token found
+1_PDF_data,Starks 2022,145,n_int,56.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,145,mean_int,3.36,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,145,sd_se_int,8.46,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,145,n_ctrl,44.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,145,mean_ctrl,0.84,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,145,sd_se_ctrl,2.38,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,145,reported_effect,"B = 1.38 (95% CI 0.02, 2.75), p = .046",5/5 tokens found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,5/5 numeric tokens from reported_effect found in PDF
+1_PDF_data,Starks 2022,145,fu_weeks,0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,fu_weeks token found
+1_PDF_data,Starks 2022,146,n_int,56.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,146,mean_int,3.13,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,146,sd_se_int,8.41,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,146,n_ctrl,44.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,146,mean_ctrl,0.73,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,146,sd_se_ctrl,1.37,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,146,reported_effect,"B = 1.19 (95% CI -0.15, 2.54), p = .081",5/5 tokens found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,5/5 numeric tokens from reported_effect found in PDF
+1_PDF_data,Starks 2022,146,fu_weeks,12,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,fu_weeks token found
+1_PDF_data,Starks 2022,147,n_int,56.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,147,mean_int,1.17,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,147,sd_se_int,3.79,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,147,n_ctrl,44.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,147,mean_ctrl,0.58,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,147,sd_se_ctrl,1.24,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,147,reported_effect,"B = 0.70 (95% CI -0.49, 1.89), p = .251",4/5 tokens found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,4/5 numeric tokens from reported_effect found in PDF
+1_PDF_data,Starks 2022,147,fu_weeks,24,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,fu_weeks token found
+1_PDF_data,Starks 2022,148,n_int,56.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,148,mean_int,1.68,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,148,sd_se_int,2.78,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,148,n_ctrl,44.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,148,mean_ctrl,1.68,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,148,sd_se_ctrl,2.34,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,148,reported_effect,"B = -0.002 (95% CI -0.67, 0.67), p = .995",4/5 tokens found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,4/5 numeric tokens from reported_effect found in PDF
+1_PDF_data,Starks 2022,148,fu_weeks,0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,fu_weeks token found
+1_PDF_data,Starks 2022,149,n_int,56.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,149,mean_int,2.13,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,149,sd_se_int,3.61,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,149,n_ctrl,44.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,149,mean_ctrl,1.49,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,149,sd_se_ctrl,3.7,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,149,reported_effect,"B = 0.36 (95% CI -0.65, 1.37), p = .364",4/5 tokens found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,4/5 numeric tokens from reported_effect found in PDF
+1_PDF_data,Starks 2022,149,fu_weeks,12,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,fu_weeks token found
+1_PDF_data,Starks 2022,150,n_int,56.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,150,mean_int,0.88,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,150,sd_se_int,1.66,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,150,n_ctrl,44.0,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,150,mean_ctrl,1.05,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,150,sd_se_ctrl,1.82,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,value string found in PDF text extract
+1_PDF_data,Starks 2022,150,reported_effect,"B = -0.18 (95% CI -1.15, 0.78), p = .628",4/5 tokens found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,4/5 numeric tokens from reported_effect found in PDF
+1_PDF_data,Starks 2022,150,fu_weeks,24,found,Starks_et_al_2022.txt (DOI 10.1007/s10461-021-03384-9),match,,fu_weeks token found
+1_PDF_data,Reback 2010,151,event_int,47.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,151,n_total_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,151,event_ctrl,45.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,151,n_total_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,151,n_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,151,n_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,151,fu_weeks,0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,fu_weeks token found
+1_PDF_data,Reback 2010,152,event_int,33.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,152,n_total_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,152,event_ctrl,33.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,152,n_total_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,152,n_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,152,n_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,152,fu_weeks,30,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,fu_weeks token found
+1_PDF_data,Reback 2010,153,event_int,36.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,153,n_total_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,153,event_ctrl,26.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,153,n_total_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,153,n_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,153,n_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,153,fu_weeks,39,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,fu_weeks token found
+1_PDF_data,Reback 2010,154,event_int,44.0,not found in text extract,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),unverifiable,minor,"exact value not found in pdftotext extract (may be figure-only, OCR, or formatting); needs visual/table check"
+1_PDF_data,Reback 2010,154,n_total_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,154,event_ctrl,32.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,154,n_total_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,154,n_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,154,n_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,154,reported_effect,"CM > control, p<.05 (12-mo)",2/2 tokens found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,2/2 numeric tokens from reported_effect found in PDF
+1_PDF_data,Reback 2010,154,fu_weeks,52,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,fu_weeks token found
+1_PDF_data,Reback 2010,155,event_int,33.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,155,n_total_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,155,event_ctrl,35.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,155,n_total_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,155,n_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,155,n_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,155,fu_weeks,0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,fu_weeks token found
+1_PDF_data,Reback 2010,156,event_int,25.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,156,n_total_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,156,event_ctrl,24.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,156,n_total_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,156,n_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,156,n_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,156,fu_weeks,30,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,fu_weeks token found
+1_PDF_data,Reback 2010,157,event_int,30.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,157,n_total_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,157,event_ctrl,18.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,157,n_total_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,157,n_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,157,n_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,157,reported_effect,"CM > control, p<.05 (9-mo)",2/2 tokens found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,2/2 numeric tokens from reported_effect found in PDF
+1_PDF_data,Reback 2010,157,fu_weeks,39,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,fu_weeks token found
+1_PDF_data,Reback 2010,158,event_int,39.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,158,n_total_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,158,event_ctrl,24.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,158,n_total_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,158,n_int,64.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,158,n_ctrl,67.0,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,value string found in PDF text extract
+1_PDF_data,Reback 2010,158,reported_effect,"CM > control, p<.05 (12-mo)",2/2 tokens found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,2/2 numeric tokens from reported_effect found in PDF
+1_PDF_data,Reback 2010,158,fu_weeks,52,found,Reback_2010-nihms218162.txt (DOI 10.1016/j.jsat.2010.06.007),match,,fu_weeks token found
+1_PDF_data,Choi 2023,,year,2023,found,choi_et_al_2023.txt,match,,study-level field
+1_PDF_data,Choi 2023,,country,Hong Kong,found,choi_et_al_2023.txt,match,,study-level field
+1_PDF_data,Choi 2023,,sample_size_total,316 (158 int / 158 ctrl),found,choi_et_al_2023.txt,match,,total N token search
+1_PDF_data,Banbury 2024,,year,2024,found,Banbury_et_al_2023.txt,match,,study-level field
+1_PDF_data,Banbury 2024,,country,UK,found,Banbury_et_al_2023.txt,match,,study-level field
+1_PDF_data,Banbury 2024,,sample_size_total,29 (15 int / 14 ctrl),found,Banbury_et_al_2023.txt,match,,total N token search
+1_PDF_data,Colfax 2011,,year,2011,found,Colfax_2011.txt,match,,study-level field
+1_PDF_data,Colfax 2011,,country,USA,found,Colfax_2011.txt,match,,study-level field
+1_PDF_data,Colfax 2011,,sample_size_total,60 (30 int / 30 ctrl),found,Colfax_2011.txt,match,,total N token search
+1_PDF_data,Coffin 2018,,year,2018,found,Coffin_2017.txt,match,,study-level field
+1_PDF_data,Coffin 2018,,country,USA,found,Coffin_2017.txt,match,,study-level field
+1_PDF_data,Coffin 2018,,sample_size_total,100 (50 int / 50 ctrl),found,Coffin_2017.txt,match,,total N token search
+1_PDF_data,Coffin 2020,,year,2020,found,Coffin_2019.txt,match,,study-level field
+1_PDF_data,Coffin 2020,,country,USA,found,Coffin_2019.txt,match,,study-level field
+1_PDF_data,Coffin 2020,,sample_size_total,120 (60 int / 60 ctrl),found,Coffin_2019.txt,match,,total N token search
+1_PDF_data,Santos 2016,,year,2016,found,Santos_2016.txt,match,,study-level field
+1_PDF_data,Santos 2016,,country,USA,found,Santos_2016.txt,match,,study-level field
+1_PDF_data,Santos 2016,,sample_size_total,30 (15 int / 15 ctrl),found,Santos_2016.txt,match,,total N token search
+1_PDF_data,Santos 2014,,year,2014,found,Santos_2014-nihms742264.txt,match,,study-level field
+1_PDF_data,Santos 2014,,country,USA,found,Santos_2014-nihms742264.txt,match,,study-level field
+1_PDF_data,Santos 2014,,sample_size_total,326 (162 int / 164 ctrl),found,Santos_2014-nihms742264.txt,match,,total N token search
+1_PDF_data,Menza 2010,,year,2010,found,Menza_2010_-_Contingency_management_and_MSM.txt,match,,study-level field
+1_PDF_data,Menza 2010,,country,USA,found,Menza_2010_-_Contingency_management_and_MSM.txt,match,,study-level field
+1_PDF_data,Menza 2010,,sample_size_total,127 (70 int / 57 ctrl),found,Menza_2010_-_Contingency_management_and_MSM.txt,match,,total N token search
+1_PDF_data,Shoptaw 2008,,year,2008,found,Shoptaw_2008_18329226_.txt,match,,study-level field
+1_PDF_data,Shoptaw 2008,,country,USA,found,Shoptaw_2008_18329226_.txt,match,,study-level field
+1_PDF_data,Shoptaw 2008,,sample_size_total,128 (64 int / 64 ctrl),found,Shoptaw_2008_18329226_.txt,match,,total N token search
+1_PDF_data,Parsons 2018,,year,2018,found,Parsons_2018.txt,match,,study-level field
+1_PDF_data,Parsons 2018,,country,USA,found,Parsons_2018.txt,match,,study-level field
+1_PDF_data,Parsons 2018,,sample_size_total,210 (105 int / 105 ctrl),found,Parsons_2018.txt,match,,total N token search
+1_PDF_data,Carrico 2018,,year,2018,found,Carrico_2018.txt,match,,study-level field
+1_PDF_data,Carrico 2018,,country,USA,found,Carrico_2018.txt,match,,study-level field
+1_PDF_data,Carrico 2018,,sample_size_total,110 (55 int / 55 ctrl),found,Carrico_2018.txt,match,,total N token search
+1_PDF_data,Carrico 2015,,year,2015,found,Carrico_2015.txt,match,,study-level field
+1_PDF_data,Carrico 2015,,country,USA,not found,Carrico_2015.txt,mismatch,major,study-level field
+1_PDF_data,Carrico 2015,,sample_size_total,23 (12 int / 11 ctrl),found,Carrico_2015.txt,match,,total N token search
+1_PDF_data,Mausbach 2007,,year,2007,found,Mausbach_2007-nihms20570.txt,match,,study-level field
+1_PDF_data,Mausbach 2007,,country,USA,found,Mausbach_2007-nihms20570.txt,match,,study-level field
+1_PDF_data,Mausbach 2007,,sample_size_total,341 (170 int / 171 ctrl),not found,Mausbach_2007-nihms20570.txt,unverifiable,minor,total N token search
+1_PDF_data,Mimiaga 2019,,year,2019,found,Mimiaga_2019-AIDS_Care.txt,match,,study-level field
+1_PDF_data,Mimiaga 2019,,country,USA,found,Mimiaga_2019-AIDS_Care.txt,match,,study-level field
+1_PDF_data,Mimiaga 2019,,sample_size_total,41 (21 int / 20 ctrl),found,Mimiaga_2019-AIDS_Care.txt,match,,total N token search
+1_PDF_data,Mimiaga 2019,,year,2019,found,Mimiaga_2019.txt,match,,study-level field
+1_PDF_data,Mimiaga 2019,,country,USA,found,Mimiaga_2019.txt,match,,study-level field
+1_PDF_data,Mimiaga 2019,,sample_size_total,14 (8 int / 6 ctrl),found,Mimiaga_2019.txt,match,,total N token search
+1_PDF_data,Schnall 2022,,year,2022,found,Schnall_et_al_2022.txt,match,,study-level field
+1_PDF_data,Schnall 2022,,country,USA,found,Schnall_et_al_2022.txt,match,,study-level field
+1_PDF_data,Schnall 2022,,sample_size_total,763 (382 int / 381 ctrl),found,Schnall_et_al_2022.txt,match,,total N token search
+1_PDF_data,Reback 2019,,year,2019,found,Rebak_et_al_2019.txt,match,,study-level field
+1_PDF_data,Reback 2019,,country,USA,found,Rebak_et_al_2019.txt,match,,study-level field
+1_PDF_data,Reback 2019,,sample_size_total,286 (193 int / 93 ctrl),found,Rebak_et_al_2019.txt,match,,total N token search
+1_PDF_data,Reback 2014,,year,2014,found,Reback_2014.txt,match,,study-level field
+1_PDF_data,Reback 2014,,country,USA,found,Reback_2014.txt,match,,study-level field
+1_PDF_data,Reback 2014,,sample_size_total,211 (171 int / 40 ctrl),not found,Reback_2014.txt,unverifiable,minor,total N token search
+1_PDF_data,Starks 2022,,year,2022,found,Starks_et_al_2022.txt,match,,study-level field
+1_PDF_data,Starks 2022,,country,USA,found,Starks_et_al_2022.txt,match,,study-level field
+1_PDF_data,Starks 2022,,sample_size_total,100 (56 int / 44 ctrl),found,Starks_et_al_2022.txt,match,,total N token search
+1_PDF_data,Reback 2010,,year,2010,found,Reback_2010-nihms218162.txt,match,,study-level field
+1_PDF_data,Reback 2010,,country,USA,found,Reback_2010-nihms218162.txt,match,,study-level field
+1_PDF_data,Reback 2010,,sample_size_total,131 (64 int / 67 ctrl),found,Reback_2010-nihms218162.txt,match,,total N token search

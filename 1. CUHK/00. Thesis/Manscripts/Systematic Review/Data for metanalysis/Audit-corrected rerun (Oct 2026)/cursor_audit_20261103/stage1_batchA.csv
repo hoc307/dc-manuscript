@@ -1,0 +1,221 @@
+stage,study_or_item,effect_id,field,value_in_data_or_ms,value_in_source,source_locator,status,severity,note
+1_PDF_data,Choi 2023,,year,2023,2023,choi_et_al_2023.txt p1 (JMIR Public Health Surveill 2023),match,,
+1_PDF_data,Choi 2023,,country,Hong Kong,Hong Kong,choi_et_al_2023.txt Abstract/Methods p1-3,match,,
+1_PDF_data,Choi 2023,,design,Active Control,control received brief sexual-violence education (active comparator),choi_et_al_2023.txt Methods ~L183-186,match,,"Active educational control, not waitlist"
+1_PDF_data,Choi 2023,,sample_size,316 (158 int / 158 ctrl),316; 158/158,choi_et_al_2023.txt Abstract; Results ~L257-258; Table 1,match,,
+1_PDF_data,Choi 2023,,hiv_status,100% HIV-negative (self-reported; HIV-positive at baseline excluded from analysis…),NR in Table 1; eligibility did not require HIV-neg; footnote j: HIV+ at baseline excluded from HIV-testing outcome analysis only,choi_et_al_2023.txt eligibility ~L179-182; Table 1 (no serostatus); footnote j ~L500,mismatch,major,Overstates sample as 100% HIV-neg. Footnote j implies some HIV+ enrolled and were excluded only from HIV-testing analysis. Fix: replace with NR/mixed note per footnote j; reconsider hiv_status_cat.
+1_PDF_data,Choi 2023,,comparison,Active Control,sexual violence brief content (active control),choi_et_al_2023.txt Methods ~L183-186,match,,
+1_PDF_data,Choi 2023,,changelog_effect3,n_int/n_total_int 7; group x time OR…,Table 2 FU CAS chemsex 6/7 (85.7%); n=31 subgroup; OR 2.76 (0.23-32.83) p=.41,choi_et_al_2023.txt Table 2 p8-9 + footnote l,match,,Changelog corrections verified correct; not re-reported as errors
+1_PDF_data,Choi 2023,1,n_int/n_ctrl,158/158,158/158,choi_et_al_2023.txt Table 1/2 baseline,match,,
+1_PDF_data,Choi 2023,1,event_int/n_total_int,27/158,27 (17.1%) of 158,choi_et_al_2023.txt Table 2 p8; Table 1,match,,
+1_PDF_data,Choi 2023,1,event_ctrl/n_total_ctrl,24/158,24 (15.2%) of 158,choi_et_al_2023.txt Table 2 p8; Table 1,match,,
+1_PDF_data,Choi 2023,1,timepoint/fu_weeks,Baseline/0,baseline,choi_et_al_2023.txt Table 2,match,,
+1_PDF_data,Choi 2023,1,measure_direction,Engaged in chemsex (event),higher = more chemsex/risk,choi_et_al_2023.txt Outcomes,match,,
+1_PDF_data,Choi 2023,1,sd_is_se,(blank),N/A binary,,match,,
+1_PDF_data,Choi 2023,2,n_int/n_ctrl,136/139,158-22=136; 158-19=139 completers,"choi_et_al_2023.txt Results ~L258-260; Table 2 % imply 7/136≈5.1%, 24/139≈17.3%",match,,
+1_PDF_data,Choi 2023,2,event_int/n_total_int,7/136,7 (5.1%),choi_et_al_2023.txt Table 2 p8,match,,
+1_PDF_data,Choi 2023,2,event_ctrl/n_total_ctrl,24/139,24 (17.3%),choi_et_al_2023.txt Table 2 p8,match,,
+1_PDF_data,Choi 2023,2,reported_effect,OR 0.23 (0.10–0.53),time-by-group interaction OR=0.23 (0.10-0.53) P=.001,choi_et_al_2023.txt Abstract; Table 2 p8,match,,Number matches; label omits time-by-group (minor wording only)
+1_PDF_data,Choi 2023,2,timepoint/fu_weeks,3-month/12,3-month follow-up,choi_et_al_2023.txt Methods/Table 2,match,,
+1_PDF_data,Choi 2023,2,measure_direction,Engaged in chemsex,higher = more risk,choi_et_al_2023.txt,match,,
+1_PDF_data,Choi 2023,3,n_int/n_total_int,7/7,intervention FU denominator for chemsex-engagers 7 (6/7=85.7%),choi_et_al_2023.txt Table 2 p9; footnote l,match,,Changelog fix from 27→7 verified
+1_PDF_data,Choi 2023,3,n_ctrl/n_total_ctrl,24/24,control FU chemsex-engagers 24 (22/24=91.7%),choi_et_al_2023.txt Table 2 p9,match,,
+1_PDF_data,Choi 2023,3,event_int/event_ctrl,6/22,6 (85.7%); 22 (91.7%),choi_et_al_2023.txt Table 2 p9,match,,
+1_PDF_data,Choi 2023,3,reported_effect,group x time OR 2.76 (0.23-32.83) p=.41 (subgroup…n=31),group×time OR 2.76 (0.23-32.83) P=.41; n=31 chemsex at FU,choi_et_al_2023.txt Table 2 p9; footnote l; Discussion,match,,Known decision: CAS conditional on chemsex at FU — not an error
+1_PDF_data,Choi 2023,3,timepoint/fu_weeks,3-month/12,follow-up,choi_et_al_2023.txt Table 2,match,,
+1_PDF_data,Choi 2023,3,measure_direction,Condomless sex during chemsex,higher = more risk,choi_et_al_2023.txt,match,,
+1_PDF_data,Banbury 2024,,year,2024,Couns Psychother Res. 2024;24:994–1005 (accepted 2023),Banbury_et_al_2023.txt p1 L65,match,,Changelog study_label→Banbury 2024 verified
+1_PDF_data,Banbury 2024,,country,UK,UK,Banbury_et_al_2023.txt author affiliation N7 8DB UK,match,,
+1_PDF_data,Banbury 2024,,design,Waitlist/Delayed,randomised waitlist (delayed) control,Banbury_et_al_2023.txt Abstract; Methods,match,,
+1_PDF_data,Banbury 2024,,sample_size,29 (15 int / 14 ctrl),"29 MSM; Group1 n=15, Group2 n=14 (Fig1 allocated 16/15)",Banbury_et_al_2023.txt Abstract; Methods L182-184; Table 3; Fig1,match,,Analyzed n in Table 3 used; Fig1 allocated counts differ by 1/arm
+1_PDF_data,Banbury 2024,,hiv_status,NR (no HIV serostatus…),no participant HIV serostatus reported,Banbury_et_al_2023.txt (HIV mentioned only in background lit),match,,
+1_PDF_data,Banbury 2024,,comparison,Waitlist/Delayed,waitlist/delayed control Group 2,Banbury_et_al_2023.txt,match,,
+1_PDF_data,Banbury 2024,4,n_int/n_ctrl,15/14,15/14,Banbury_et_al_2023.txt Table 3,match,,
+1_PDF_data,Banbury 2024,4,mean_int/mean_ctrl,41.53/51.13,41.53/51.13,Banbury_et_al_2023.txt Table 3 Chemsex,match,,
+1_PDF_data,Banbury 2024,4,sd_se_int,4.9,4.90,Banbury_et_al_2023.txt Table 3 Week 0 Group1 SD,rounding,,Trailing zero dropped; numerically equal
+1_PDF_data,Banbury 2024,4,sd_is_se,(blank),Table reports SD (Mean/SD),Banbury_et_al_2023.txt Table 3,match,,Not SE
+1_PDF_data,Banbury 2024,4,timepoint/fu_weeks,Baseline (W0)/0,Baseline (W0),Banbury_et_al_2023.txt Table 3,match,,
+1_PDF_data,Banbury 2024,4,measure_direction,Chemsex scale 19–76,higher score = higher chemsex engagement,Banbury_et_al_2023.txt ~L366-372,match,,
+1_PDF_data,Banbury 2024,4,reported_effect,(blank),no between-group effect estimate in Table 3,Banbury_et_al_2023.txt,match,,Means/SD only
+1_PDF_data,Banbury 2024,5,n_int/n_ctrl,15/14,15/14,Banbury_et_al_2023.txt Table 3,match,,
+1_PDF_data,Banbury 2024,5,mean_int/mean_ctrl,32.4/42.07,32.4/42.07,Banbury_et_al_2023.txt Table 3 Chemsex,match,,
+1_PDF_data,Banbury 2024,5,sd_se_int/sd_se_ctrl,7.44/5.56,7.44/5.56,Banbury_et_al_2023.txt Table 3,match,,
+1_PDF_data,Banbury 2024,5,sd_is_se,(blank),Table reports SD (Mean/SD),Banbury_et_al_2023.txt Table 3,match,,Not SE
+1_PDF_data,Banbury 2024,5,timepoint/fu_weeks,Week 8/8,Week 8,Banbury_et_al_2023.txt Table 3,match,,
+1_PDF_data,Banbury 2024,5,measure_direction,Chemsex scale 19–76,higher score = higher chemsex engagement,Banbury_et_al_2023.txt ~L366-372,match,,
+1_PDF_data,Banbury 2024,5,reported_effect,(blank),no between-group effect estimate in Table 3,Banbury_et_al_2023.txt,match,,Means/SD only
+1_PDF_data,Banbury 2024,6,n_int/n_ctrl,15/14,15/14,Banbury_et_al_2023.txt Table 3,match,,
+1_PDF_data,Banbury 2024,6,mean_int/mean_ctrl,31.2/38.08,31.2/38.08,Banbury_et_al_2023.txt Table 3 Chemsex,match,,
+1_PDF_data,Banbury 2024,6,sd_se_int/sd_se_ctrl,7.74/4.54,7.74/4.54,Banbury_et_al_2023.txt Table 3,match,,
+1_PDF_data,Banbury 2024,6,sd_is_se,(blank),Table reports SD (Mean/SD),Banbury_et_al_2023.txt Table 3,match,,Not SE
+1_PDF_data,Banbury 2024,6,timepoint/fu_weeks,Week 12/12,Week 12,Banbury_et_al_2023.txt Table 3,match,,
+1_PDF_data,Banbury 2024,6,measure_direction,Chemsex scale 19–76,higher score = higher chemsex engagement,Banbury_et_al_2023.txt ~L366-372,match,,
+1_PDF_data,Banbury 2024,6,reported_effect,(blank),no between-group effect estimate in Table 3,Banbury_et_al_2023.txt,match,,Means/SD only
+1_PDF_data,Colfax 2011,,year,2011,Arch Gen Psychiatry 2011,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,,country,USA,San Francisco / USA,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,,design,Placebo,mirtazapine vs placebo,Colfax_2011.txt Abstract/Methods,match,,
+1_PDF_data,Colfax 2011,,sample_size,60 (30 int / 30 ctrl),n=60; 30/30,Colfax_2011.txt Abstract; Fig1; Table 1,match,,
+1_PDF_data,Colfax 2011,,hiv_status,"mixed; 53% HIV+ (32/60), 16/30 each arm",HIV+ 16 (53%) each arm; total 32 (53%),Colfax_2011.txt Table 1 ~L348-349,match,,
+1_PDF_data,Colfax 2011,,comparison,Placebo,placebo,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,,changelog_effect7,n_int/n_ctrl 30/30 at baseline urine,22/30 and 20/30 baseline,Colfax_2011.txt Abstract; Results ~L279-287,match,,Changelog 27→30 verified
+1_PDF_data,Colfax 2011,7,event_int/n_total_int,22/30,22 of 30 (73%),Colfax_2011.txt Abstract; Results ~L284-285,match,,
+1_PDF_data,Colfax 2011,7,event_ctrl/n_total_ctrl,20/30,20 of 30 (67%),Colfax_2011.txt Abstract; Results,match,,
+1_PDF_data,Colfax 2011,7,n_int/n_ctrl,30/30,30/30 baseline,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,7,timepoint/fu_weeks,Week 0/0,baseline,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,7,measure_direction,Meth-positive urine,higher = more use/risk,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,8,event_int/n_total_int,12/27,12 of 27 (44%),Colfax_2011.txt Abstract; Results ~L285-286,match,,
+1_PDF_data,Colfax 2011,8,event_ctrl/n_total_ctrl,17/27,17 of 27 (63%),Colfax_2011.txt Abstract; Results ~L286-287,match,,
+1_PDF_data,Colfax 2011,8,reported_effect,RR 0.57 (0.35–0.93),RR 0.57; 95% CI 0.35-0.93; P=.02,Colfax_2011.txt Abstract; primary ITT ~L248-249,match,,Sensitivity omit-2 pts uses 0.34-0.93; primary CI is 0.35-0.93
+1_PDF_data,Colfax 2011,8,timepoint/fu_weeks,Week 12/12,final/week 12,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,9,means_SD_int/ctrl,3.7(8.1) / 3.4(8.1),Mirtazapine 3.7 (8.1); Placebo 3.4 (8.1),Colfax_2011.txt Table 2 UAS serodiscordant ~L398-401,match,,
+1_PDF_data,Colfax 2011,9,n_int/n_ctrl,30/30,visit-specific n not shown; randomized n=30,Colfax_2011.txt Table 2; sexual surveys 227/240 completed,match,,ITT N used; visit ns not tabulated
+1_PDF_data,Colfax 2011,9,sd_is_se,(blank),Mean (SD),Colfax_2011.txt Table 2 header,match,,
+1_PDF_data,Colfax 2011,9,timepoint/fu_weeks,Baseline/0,Baseline,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,9,measure_direction,UAS w/ serodiscordant,higher = more risk,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,10,means_SD_int/ctrl,2.1(6.5) / 9.3(42.3),Mirtazapine 2.1 (6.5); Placebo 9.3 (42.3),Colfax_2011.txt Table 2 UAS serodiscordant ~L398-401,match,,
+1_PDF_data,Colfax 2011,10,n_int/n_ctrl,30/30,visit-specific n not shown; randomized n=30,Colfax_2011.txt Table 2; sexual surveys 227/240 completed,match,,ITT N used; visit ns not tabulated
+1_PDF_data,Colfax 2011,10,sd_is_se,(blank),Mean (SD),Colfax_2011.txt Table 2 header,match,,
+1_PDF_data,Colfax 2011,10,timepoint/fu_weeks,Week 4/4,Week 4,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,10,measure_direction,UAS w/ serodiscordant,higher = more risk,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,11,means_SD_int/ctrl,1.7(5.5) / 3.4(11.6),Mirtazapine 1.7 (5.5); Placebo 3.4 (11.6),Colfax_2011.txt Table 2 UAS serodiscordant ~L398-401,match,,
+1_PDF_data,Colfax 2011,11,n_int/n_ctrl,30/30,visit-specific n not shown; randomized n=30,Colfax_2011.txt Table 2; sexual surveys 227/240 completed,match,,ITT N used; visit ns not tabulated
+1_PDF_data,Colfax 2011,11,sd_is_se,(blank),Mean (SD),Colfax_2011.txt Table 2 header,match,,
+1_PDF_data,Colfax 2011,11,timepoint/fu_weeks,Week 8/8,Week 8,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,11,measure_direction,UAS w/ serodiscordant,higher = more risk,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,12,means_SD_int/ctrl,1.2(3.8) / 4.5(15.3),Mirtazapine 1.2 (3.8); Placebo 4.5 (15.3),Colfax_2011.txt Table 2 UAS serodiscordant ~L398-401,match,,
+1_PDF_data,Colfax 2011,12,n_int/n_ctrl,30/30,visit-specific n not shown; randomized n=30,Colfax_2011.txt Table 2; sexual surveys 227/240 completed,match,,ITT N used; visit ns not tabulated
+1_PDF_data,Colfax 2011,12,sd_is_se,(blank),Mean (SD),Colfax_2011.txt Table 2 header,match,,
+1_PDF_data,Colfax 2011,12,timepoint/fu_weeks,Week 12/12,Week 12,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,12,reported_effect,RR 0.34 (0.17–0.70),RR 0.34 (0.17-0.70) P=.003,Colfax_2011.txt Table 2,match,,RR is model estimate; row also stores means/SD
+1_PDF_data,Colfax 2011,12,measure_direction,UAS w/ serodiscordant,higher = more risk,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,13,means_SD_int/ctrl,11.6(19.5) / 9.3(12.8),Mirtazapine 11.6 (19.5); Placebo 9.3 (12.8),Colfax_2011.txt Table 2 No. of male partners ~L390-393,match,,
+1_PDF_data,Colfax 2011,13,n_int/n_ctrl,30/30,randomized n; visit n not shown,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,13,sd_is_se,(blank),Mean (SD),Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,13,timepoint/fu_weeks,Baseline/0,Baseline,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,13,measure_direction,No. male partners,higher = more partners/risk,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,14,means_SD_int/ctrl,4.0(6.6) / 13.2(44.9),Mirtazapine 4.0 (6.6); Placebo 13.2 (44.9),Colfax_2011.txt Table 2 No. of male partners ~L390-393,match,,
+1_PDF_data,Colfax 2011,14,n_int/n_ctrl,30/30,randomized n; visit n not shown,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,14,sd_is_se,(blank),Mean (SD),Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,14,timepoint/fu_weeks,Week 4/4,Week 4,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,14,measure_direction,No. male partners,higher = more partners/risk,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,15,means_SD_int/ctrl,3.6(6.2) / 5.9(12.1),Mirtazapine 3.6 (6.2); Placebo 5.9 (12.1),Colfax_2011.txt Table 2 No. of male partners ~L390-393,match,,
+1_PDF_data,Colfax 2011,15,n_int/n_ctrl,30/30,randomized n; visit n not shown,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,15,sd_is_se,(blank),Mean (SD),Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,15,timepoint/fu_weeks,Week 8/8,Week 8,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,15,measure_direction,No. male partners,higher = more partners/risk,Colfax_2011.txt,match,,
+1_PDF_data,Colfax 2011,16,means_SD_int/ctrl,3.1(5.0) / 24.8(94.4),Mirtazapine 3.1 (5.0); Placebo 24.8 (94.4),Colfax_2011.txt Table 2 No. of male partners ~L390-393,match,,
+1_PDF_data,Colfax 2011,16,n_int/n_ctrl,30/30,randomized n; visit n not shown,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,16,sd_is_se,(blank),Mean (SD),Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,16,timepoint/fu_weeks,Week 12/12,Week 12,Colfax_2011.txt Table 2,match,,
+1_PDF_data,Colfax 2011,16,reported_effect,RR 0.20 (0.04–0.93),RR 0.20 (0.04-0.93) P=.04,Colfax_2011.txt Table 2,match,,"Known decision: effect 16 uses means/SD for pooling, not the RR — not an error"
+1_PDF_data,Colfax 2011,16,measure_direction,No. male partners,higher = more partners/risk,Colfax_2011.txt,match,,
+1_PDF_data,Coffin 2018,,year,2018,Addiction 2018;113:268-278 (epub 2017),Coffin_2017.txt; Crossref published-print 2018-02,match,,
+1_PDF_data,Coffin 2018,,country,USA,"San Francisco, USA",Coffin_2017.txt Abstract,match,,
+1_PDF_data,Coffin 2018,,design,Placebo,XRNTX vs placebo,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,,sample_size,100 (50 int / 50 ctrl),100; 50/50,Coffin_2017.txt Abstract,match,,
+1_PDF_data,Coffin 2018,,hiv_status,74% HIV+ (74/100),HIV-positive 37 (74%) each arm; 74 (74%) overall,Coffin_2017.txt Table 1 ~L306,match,,
+1_PDF_data,Coffin 2018,,comparison,Placebo,placebo,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,,changelog_effect19,event_int/ctrl 38/37,Week 0 49(78%)→38; 50(74%)→37,Coffin_2017.txt Text ~L240-241; Table 2 Week 0,match,,Changelog corrections verified
+1_PDF_data,Coffin 2018,17,reported_effect,IRR 0.95 (0.76-1.20),IRR=0.95 (0.76-1.20) weeks 2-12,Coffin_2017.txt Abstract; Results ~L349,match,,
+1_PDF_data,Coffin 2018,17,n_int/n_ctrl,50/50,randomized 50/50,Coffin_2017.txt,match,,Model-level row; no cell events
+1_PDF_data,Coffin 2018,17,timepoint/fu_weeks,Weeks 2-12 (overall model)/12,primary 2-12 weeks,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,17,measure_direction,Meth-positive urine,higher = more use/risk,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,18,event_int/n_total_int,38/50,38 (76%) XRNTX of 50 at baseline,Coffin_2017.txt Results ~L240-241,match,,
+1_PDF_data,Coffin 2018,18,event_ctrl/n_total_ctrl,37/50,37 (74%) placebo,Coffin_2017.txt Results ~L240-241,match,,
+1_PDF_data,Coffin 2018,18,timepoint/fu_weeks,Baseline/0,baseline,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,19,n_int/event_int,49/38,Week 0 XRNTX 49 (78%) → 38 events,Coffin_2017.txt Table 2 Week 0 OCR,match,,
+1_PDF_data,Coffin 2018,19,n_ctrl/event_ctrl,50/37,Week 0 Placebo 50 (74%) → 37,Coffin_2017.txt Table 2 Week 0,match,,
+1_PDF_data,Coffin 2018,19,timepoint/fu_weeks,Week 0/0,Week 0,Coffin_2017.txt Table 2,match,,"Near-duplicate of effect 18 (baseline vs Week 0 denominators 50 vs 49); both Yes(pooled)—judgment call for double-counting risk, not a PDF value error"
+1_PDF_data,Coffin 2018,20,n_int/n_ctrl,47/45,"Table 2 Week 12 n≈47 XRNTX, 45 placebo",Coffin_2017.txt Table 2 OCR week 12,match,,
+1_PDF_data,Coffin 2018,20,mean_int,47.0,Abstract/Results: XRNTX positivity declined to 70%; Table 2 OCR shows 47 (47%),Coffin_2017.txt Abstract; Results ~L343-344 vs Table 2 OCR L339-340,mismatch,major,"Observed XRNTX week-12 % in CSV (47) conflicts with Abstract/Results narrative (70%). Placebo 64% matches both. Prefer narrative 70% unless clean Table 2 confirms 47%. Exact fix: mean_int 47→70 (keep n_int=47, mean_ctrl=64, n_ctrl=45)."
+1_PDF_data,Coffin 2018,20,mean_ctrl,64.0,64% placebo at month 3 / week 12,Coffin_2017.txt Abstract; Results; Table 2,match,,
+1_PDF_data,Coffin 2018,20,reported_effect,IRR 1.10 …; primary … IRR 0.95…,no-interaction IRR 1.10 (0.93-1.30); primary interaction model IRR 0.95 (0.76-1.20),Coffin_2017.txt Results ~L355-359,match,,
+1_PDF_data,Coffin 2018,20,timepoint/fu_weeks,Week 12/12,week 12 / month 3,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,20,sd_is_se,(blank),percentages stored in mean_* fields,,match,,Not SD/SE
+1_PDF_data,Coffin 2018,21,mean_int/mean_ctrl,1.32/1.69,XRNTX 1.32; Placebo 1.69,Coffin_2017.txt Table 3 UAS serodiscordant ~L481-482,match,,No SDs in source
+1_PDF_data,Coffin 2018,21,n_int/n_ctrl,50/50,randomized N; visit n not in Table 3,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,21,sd_se,(blank),means only (no SD),Coffin_2017.txt Table 3,match,,metric mean(no SD) appropriate
+1_PDF_data,Coffin 2018,21,timepoint/fu_weeks,Baseline/0,Baseline,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,21,measure_direction,UAS w/ serodiscordant,higher = more risk,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,22,mean_int/mean_ctrl,0.76/1.31,XRNTX 0.76; Placebo 1.31,Coffin_2017.txt Table 3 UAS serodiscordant ~L481-482,match,,No SDs in source
+1_PDF_data,Coffin 2018,22,n_int/n_ctrl,50/50,randomized N; visit n not in Table 3,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,22,sd_se,(blank),means only (no SD),Coffin_2017.txt Table 3,match,,metric mean(no SD) appropriate
+1_PDF_data,Coffin 2018,22,timepoint/fu_weeks,4-week visit/4,4-week visit,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,22,measure_direction,UAS w/ serodiscordant,higher = more risk,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,23,mean_int/mean_ctrl,0.39/0.69,XRNTX 0.39; Placebo 0.69,Coffin_2017.txt Table 3 UAS serodiscordant ~L481-482,match,,No SDs in source
+1_PDF_data,Coffin 2018,23,n_int/n_ctrl,50/50,randomized N; visit n not in Table 3,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,23,sd_se,(blank),means only (no SD),Coffin_2017.txt Table 3,match,,metric mean(no SD) appropriate
+1_PDF_data,Coffin 2018,23,timepoint/fu_weeks,8-week visit/8,8-week visit,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,23,measure_direction,UAS w/ serodiscordant,higher = more risk,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,24,mean_int/mean_ctrl,0.96/0.87,XRNTX 0.96; Placebo 0.87,Coffin_2017.txt Table 3 UAS serodiscordant ~L481-482,match,,No SDs in source
+1_PDF_data,Coffin 2018,24,n_int/n_ctrl,50/50,randomized N; visit n not in Table 3,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,24,sd_se,(blank),means only (no SD),Coffin_2017.txt Table 3,match,,metric mean(no SD) appropriate
+1_PDF_data,Coffin 2018,24,timepoint/fu_weeks,12-week visit/12,12-week visit,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,24,reported_effect,"RR 1.41 (0.57-3.48), P=0.459",1.41 (0.57–3.48) P=0.459,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,24,measure_direction,UAS w/ serodiscordant,higher = more risk,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,25,mean_int/mean_ctrl,6.32/4.61,XRNTX 6.32; Placebo 4.61,Coffin_2017.txt Table 3 male partners ~L475-476,match,,
+1_PDF_data,Coffin 2018,25,n_int/n_ctrl,50/50,randomized N,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,25,timepoint/fu_weeks,Baseline/0,Baseline,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,25,measure_direction,No. male partners,higher = more risk,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,26,mean_int/mean_ctrl,4.88/3.75,XRNTX 4.88; Placebo 3.75,Coffin_2017.txt Table 3 male partners ~L475-476,match,,
+1_PDF_data,Coffin 2018,26,n_int/n_ctrl,50/50,randomized N,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,26,timepoint/fu_weeks,4-week visit/4,4-week visit,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,26,measure_direction,No. male partners,higher = more risk,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,27,mean_int/mean_ctrl,3.28/2.71,XRNTX 3.28; Placebo 2.71,Coffin_2017.txt Table 3 male partners ~L475-476,match,,
+1_PDF_data,Coffin 2018,27,n_int/n_ctrl,50/50,randomized N,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,27,timepoint/fu_weeks,8-week visit/8,8-week visit,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,27,measure_direction,No. male partners,higher = more risk,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2018,28,mean_int/mean_ctrl,3.15/2.51,XRNTX 3.15; Placebo 2.51,Coffin_2017.txt Table 3 male partners ~L475-476,match,,
+1_PDF_data,Coffin 2018,28,n_int/n_ctrl,50/50,randomized N,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,28,timepoint/fu_weeks,12-week visit/12,12-week visit,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,28,reported_effect,"RR 0.76 (0.49-1.18), P=0.219",0.76 (0.49–1.18) P=0.219,Coffin_2017.txt Table 3,match,,
+1_PDF_data,Coffin 2018,28,measure_direction,No. male partners,higher = more risk,Coffin_2017.txt,match,,
+1_PDF_data,Coffin 2020,,year,2020,JAMA Psychiatry 2020;77(3):246-255 (online 2019),Coffin_2019.txt p1 L71,match,,
+1_PDF_data,Coffin 2020,,country,USA,San Francisco clinic,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,,design,Placebo,mirtazapine vs placebo,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,,sample_size,120 (60 int / 60 ctrl),120; 60/60,Coffin_2019.txt Abstract; Fig/Table 1,match,,
+1_PDF_data,Coffin 2020,,hiv_status,51.7% HIV-positive (62/120; …15.8% detectable VL),Positive 31 (51.7%) each arm; 62 (51.7%); detectable VL 19 (15.8%),Coffin_2019.txt Table 1 ~L332-334,match,,
+1_PDF_data,Coffin 2020,,comparison,Placebo,placebo,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,29,event_int/n_total_int,51/60,51 [85%] of 60,Coffin_2019.txt Results ~L362-363,match,,
+1_PDF_data,Coffin 2020,29,event_ctrl/n_total_ctrl,45/60,45 [75%] of 60,Coffin_2019.txt Results ~L362-363,match,,
+1_PDF_data,Coffin 2020,29,timepoint/fu_weeks,Baseline/0,Baseline,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,29,measure_direction,Meth-positive urine,higher = more use/risk,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,30,event_int/n_total_int,25/38,25 of 38 (66%),Coffin_2019.txt Results ~L364-366; Table 2 RR,match,,
+1_PDF_data,Coffin 2020,30,event_ctrl/n_total_ctrl,32/41,32 of 41 (78%),Coffin_2019.txt Results ~L364-366; Table 2 RR,match,,
+1_PDF_data,Coffin 2020,30,timepoint/fu_weeks,Week 12/12,Week 12,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,30,reported_effect,"RR 0.67 (0.51-0.87), P=.003",RR 0.67 (0.51-0.87); P=.003,Coffin_2019.txt Abstract; Table 2,match,,
+1_PDF_data,Coffin 2020,30,measure_direction,Meth-positive urine,higher = more use/risk,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,31,event_int/n_total_int,20/32,20 of 32 (63%),Coffin_2019.txt Results ~L366-367; Table 2,match,,
+1_PDF_data,Coffin 2020,31,event_ctrl/n_total_ctrl,29/39,29 of 39 (74%),Coffin_2019.txt Results ~L366-367; Table 2,match,,
+1_PDF_data,Coffin 2020,31,timepoint/fu_weeks,Week 24/24,Week 24,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,31,reported_effect,"RR 0.75 (0.56-1.00), P=.05",RR 0.75 (0.56-1.00); P=.05,Coffin_2019.txt Abstract; Table 2,match,,
+1_PDF_data,Coffin 2020,31,measure_direction,Meth-positive urine,higher = more use/risk,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,32,event_int/n_total_int,25/35,25 of 35 (71%),Coffin_2019.txt Results ~L368-369; Table 2,match,,
+1_PDF_data,Coffin 2020,32,event_ctrl/n_total_ctrl,37/42,37 of 42 (88%),Coffin_2019.txt Results ~L368-369; Table 2,match,,
+1_PDF_data,Coffin 2020,32,timepoint/fu_weeks,Week 36/36,Week 36,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,32,reported_effect,"RR 0.73 (0.57-0.96), P=.02",RR 0.73 (0.57-0.96); P=.02,Coffin_2019.txt Abstract; Table 2,match,,
+1_PDF_data,Coffin 2020,32,measure_direction,Meth-positive urine,higher = more use/risk,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,33,reported_effect,"RR 1.00 (0.47-2.13), P>.99","RR 1.00 (0.47-2.13), P>.99",Coffin_2019.txt Table 3 condomless anal sex serodiscordant ~L612-617,match,,
+1_PDF_data,Coffin 2020,33,n_int/n_ctrl/events,(blank),cell means/ns not reported; RR only,Coffin_2019.txt Table 3,unverifiable,,Blank n/events expected; cannot reconstruct 2×2 from RR alone
+1_PDF_data,Coffin 2020,33,timepoint/fu_weeks,Week 12/12,week 12,Coffin_2019.txt Table 3,match,,
+1_PDF_data,Coffin 2020,33,measure_direction,CAS w/ serodiscordant,higher = more risk,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,34,reported_effect,"RR 0.47 (0.23-0.97), P=.04","RR 0.47 (0.23-0.97), P=.04",Coffin_2019.txt Table 3 condomless anal sex serodiscordant ~L612-617,match,,
+1_PDF_data,Coffin 2020,34,n_int/n_ctrl/events,(blank),cell means/ns not reported; RR only,Coffin_2019.txt Table 3,unverifiable,,Blank n/events expected; cannot reconstruct 2×2 from RR alone
+1_PDF_data,Coffin 2020,34,timepoint/fu_weeks,Week 24/24,week 24,Coffin_2019.txt Table 3,match,,
+1_PDF_data,Coffin 2020,34,measure_direction,CAS w/ serodiscordant,higher = more risk,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,35,reported_effect,"RR 1.01 (0.44-2.36), P=.98","RR 1.01 (0.44-2.36), P=.98",Coffin_2019.txt Table 3 condomless anal sex serodiscordant ~L612-617,match,,
+1_PDF_data,Coffin 2020,35,n_int/n_ctrl/events,(blank),cell means/ns not reported; RR only,Coffin_2019.txt Table 3,unverifiable,,Blank n/events expected; cannot reconstruct 2×2 from RR alone
+1_PDF_data,Coffin 2020,35,timepoint/fu_weeks,Week 36/36,week 36,Coffin_2019.txt Table 3,match,,
+1_PDF_data,Coffin 2020,35,measure_direction,CAS w/ serodiscordant,higher = more risk,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,36,reported_effect,"RR 1.00 (0.62-1.62), P=.98","RR 1.00 (0.62-1.62), P=.98",Coffin_2019.txt Table 3 No. of male partners ~L585-590,match,,
+1_PDF_data,Coffin 2020,36,n_int/n_ctrl/events,(blank),cell means/ns not reported; RR only,Coffin_2019.txt Table 3,unverifiable,,Blank n/events expected; cannot reconstruct counts from RR alone
+1_PDF_data,Coffin 2020,36,timepoint/fu_weeks,Week 12/12,week 12,Coffin_2019.txt Table 3,match,,
+1_PDF_data,Coffin 2020,36,measure_direction,No. male partners,higher = more risk,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,37,reported_effect,"RR 0.52 (0.27-0.97), P=.04","RR 0.52 (0.27-0.97), P=.04",Coffin_2019.txt Table 3 No. of male partners ~L585-590,match,,
+1_PDF_data,Coffin 2020,37,n_int/n_ctrl/events,(blank),cell means/ns not reported; RR only,Coffin_2019.txt Table 3,unverifiable,,Blank n/events expected; cannot reconstruct counts from RR alone
+1_PDF_data,Coffin 2020,37,timepoint/fu_weeks,Week 24/24,week 24,Coffin_2019.txt Table 3,match,,
+1_PDF_data,Coffin 2020,37,measure_direction,No. male partners,higher = more risk,Coffin_2019.txt,match,,
+1_PDF_data,Coffin 2020,38,reported_effect,"RR 0.86 (0.44-1.66), P=.65","RR 0.86 (0.44-1.66), P=.65",Coffin_2019.txt Table 3 No. of male partners ~L585-590,match,,
+1_PDF_data,Coffin 2020,38,n_int/n_ctrl/events,(blank),cell means/ns not reported; RR only,Coffin_2019.txt Table 3,unverifiable,,Blank n/events expected; cannot reconstruct counts from RR alone
+1_PDF_data,Coffin 2020,38,timepoint/fu_weeks,Week 36/36,week 36,Coffin_2019.txt Table 3,match,,
+1_PDF_data,Coffin 2020,38,measure_direction,No. male partners,higher = more risk,Coffin_2019.txt,match,,

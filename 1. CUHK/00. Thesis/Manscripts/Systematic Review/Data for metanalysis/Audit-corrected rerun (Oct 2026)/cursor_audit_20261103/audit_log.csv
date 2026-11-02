@@ -1,0 +1,47 @@
+stage,study_or_item,effect_id,field,value_in_data_or_ms,value_in_source,source_locator,status,severity,note
+1_PDF_data,ALL,,pdf_doi_mapping,20 DOI→PDF maps,all PDFs located by DOI/title,cursor_audit_20261103/pdf_study_map.json,match,,Matched by DOI not filename (Coffin 2017.pdf=2018; Coffin 2019.pdf=2020; Rebak=Reback 2019; two Mimiaga PDFs)
+1_PDF_data,Choi 2023,1-3,outcome_numerics,chemsex OR 0.23; CAS 6/7 vs 22/24; OR 2.76,Table 2 match incl. changelog n=7,choi_et_al_2023.txt Table 2 / footnote l,match,,changelog v2 corrections verified
+1_PDF_data,Choi 2023,,hiv_status,100% HIV-negative (...HIV-positive at baseline excluded...),Eligibility not HIV-restricted; Table 1 no serostatus; footnote j excludes HIV+ from HIV-testing analysis only,"choi_et_al_2023.txt ~L179-182, Table 1, L500 footnote j",mismatch,major,Fix: NR/mixed wording. Also revisit hiv_status_cat='HIV- or unknown only' (used in HIV subgroups). Does not change primary pooled g.
+1_PDF_data,Choi 2023,,sample_size/year/country/design,316 (158/158); 2023; Hong Kong; Active Control,match,choi_et_al_2023.txt Abstract/Methods,match,,
+1_PDF_data,Banbury 2024,4-6,means_SD_n,15/14; wk0/8/12 chemsex-scale means/SDs,Table match; study_label 2024 correct,Banbury_et_al_2023.txt (DOI capr.12728; issue year 2024),match,,
+1_PDF_data,Banbury 2024,4,sd_se_int,4.9,4.90,Banbury Table,rounding,minor,trailing zero only
+1_PDF_data,Colfax 2011,7-16,core_numerics,urine RR 0.57; partners means; n baseline 30/30,Abstract/Table 2 match; changelog n=30 verified,Colfax_2011.txt,match,,Known decision: effect 16 uses means/SD not RR
+1_PDF_data,Coffin 2018,17-19,IRR_events,IRR 0.95; events 38/49 vs 37/50,Abstract/Results match; changelog events verified,Coffin_2017.txt (DOI add.13950),match,,
+1_PDF_data,Coffin 2018,20,mean_int,47.0,70% (Abstract/Results: 78→70% XRNTX; 74→64% placebo),Coffin_2017.txt Abstract L31-32; Results L344-345,mismatch,major,mean_int copied from completer n=47. Fix 47→70; mean_ctrl=64 OK. effect_id 20 EXCLUDED from pooling (duplicate of eid 17) so primary g unchanged.
+1_PDF_data,Coffin 2020,29-32,urine_events_RR,25/35 vs 37/42 etc; RRs,Results/Table match,Coffin_2019.txt (DOI jamapsychiatry.2019.3655),match,,
+1_PDF_data,Coffin 2020,33-38,n_events_blank,(blank n/events); reported_effect RRs present,Table 3 RRs match; arm n not reconstructible from RR alone,Coffin_2019.txt Table 3,unverifiable,,expected blanks for ratio_text pathway
+1_PDF_data,Santos 2016,39-47,outcome_numerics,means/IRRs for meth/binge/CAS,Table 2 match,Santos_2016.txt,match,,
+1_PDF_data,Santos 2016,,hiv_status,"Naltrexone 33.3% (5/15), Placebo 46.7% (7/15)","Table 1 columns Placebo|Naltrexone: HIV+ Placebo 5 (33.3%), Naltrexone 7 (46.7%)",Santos_2016.txt Table 1 L294-309,mismatch,major,"Arm labels swapped. Fix: Placebo 33.3% (5/15), Naltrexone 46.7% (7/15). Overall 40% OK. hiv_status_cat=Mixed unchanged. No effect on yi."
+1_PDF_data,Santos 2014,,pooled_row_numerics,see CSV,N=326; meth %; UAI-with-meth; RRs match,Santos_2014-nihms742264.txt,match,,
+1_PDF_data,Menza 2010,,pooled_row_numerics,see CSV,CM vs referral numerics match,Menza_2010_-_Contingency_management_and_MSM.txt,match,,
+1_PDF_data,Shoptaw 2008,,pooled_row_numerics,see CSV,Table 3 GCBT vs GSST means/SDs match (incl. wk16 2.2/4.6),Shoptaw_2008_18329226_.txt,match,,
+1_PDF_data,Parsons 2018,,pooled_row_numerics,see CSV,LGC reported_effect corrected in changelog; n=105 imputation known decision,Parsons_2018.txt,match,,
+1_PDF_data,Carrico 2018,86,means_SE,2.26 (0.31) vs 3.22 (0.32); n=55/55; sd_is_se=SE,Table 3 match,Carrico_2018.txt Table 3,match,,
+1_PDF_data,Carrico 2015,,country,USA,UCSF / San Francisco (institution),Carrico_2015.txt affiliations,match,,USA not literal string; inferred from UCSF — OK
+1_PDF_data,Carrico 2015,,pooled_row_numerics,EW means/SDs,match,Carrico_2015.txt,match,,
+1_PDF_data,Mausbach 2007,,sample_size,341 (170/171),170+171 randomized (known decision vs 340 enrolled),Mausbach_2007-nihms20570.txt,match,,Known decision
+1_PDF_data,Mausbach 2007,96,means_SE,EDGE 2.64 (0.10) vs D&E 2.52 (0.11),Table 2 match,Mausbach_2007-nihms20570.txt Table 2,match,,
+1_PDF_data,Mimiaga 2019-2 (BA),98-109,means_SE_DOI,AIDS Care DOI; model SEs at FU,Mimiaga_2019-AIDS_Care.txt Table 2/4 match,DOI 10.1080/09540121.2019.1595518,match,,
+1_PDF_data,Mimiaga 2019-2 (BA),"103,106,109",n_ctrl,19,Table 3: 6-mo control completers=19; Table 4 models n=41 (21/20 randomized),Mimiaga_2019-AIDS_Care.txt Table 3 L470; Table 4 L508-520,match,,Judgment: CSV uses completer n=19 at 6 mo (Table 3). ITT n=20 would change |Δyi|≈0.015. See Judgment section.
+1_PDF_data,Mimiaga 2019-1 (group),110-117,means_events_DOI,Archives DOI; AUDIT/UAS/partners/drug-at-sex,Mimiaga_2019.txt match; known model-based SE decision N/A here,DOI 10.1007/s10508-018-1326-0,match,,
+1_PDF_data,Schnall 2022,,sample_size,763 (382 int / 381 ctrl),Abstract/Fig1 randomized arms; changelog verified,Schnall_et_al_2022.txt,match,,
+1_PDF_data,Schnall 2022,118-127,IRR_reported_effect,Table 2 IRRs,match,Schnall_et_al_2022.txt Table 2,match,,
+1_PDF_data,Schnall 2022,,outcomes_assessed,omits 'Sexual partners' phrasing for eids 125-127 domain,partners outcomes present in Table 2,Schnall_et_al_2022.txt,mismatch,minor,Optional: add Sexual partners to outcomes_assessed text
+1_PDF_data,Reback 2019,128-133,arm_n_means,PHE 94/75/86; Auto 99/83/85; AO 93/79/84; means,Table 2 match; full AO n_ctrl in CSV (R halves) known decision,Rebak_et_al_2019.txt Table 2,match,,
+1_PDF_data,Reback 2019,134-136,CAI_coefficients,within-arm / combined coefficients,excluded from ES computation (no usable SE/not contrast),R 00_effect_level_exclusions.csv,match,,correctly excluded
+1_PDF_data,Reback 2010,151-158,JPI_events,events from JPI×N; N=64/67,Table 3 JPI proportions × N match; higher=better sign flip in R known,Reback_2010-nihms218162.txt Table 3,match,,
+1_PDF_data,Starks 2022,145-150,means_B,Table 2 means/SDs and B CIs; n=56/44,match; completer n at FU overall only,Starks_et_al_2022.txt Table 2,match,,
+1_PDF_data,Starks 2022,,fu_completer_n,randomized 56/44 used at all TP,overall completers 82/79; arm-specific completer n not tabulated,Starks_et_al_2022.txt,unverifiable,,arm completer n not in PDF; ITT n convention
+1_PDF_data,Reback 2014,,in_meta_analysis,No (narrative...non-randomised...),cross-study non-randomized cohort comparison,Reback_2014.txt; known decision,match,,
+1_PDF_data,Reback 2014,,sample_size,211 (171 int / 40 ctrl),"arms n=171, n=40, n=46 present; 171+40=211 for one contrast",Reback_2014.txt Table L189,match,,Judgment: alternate contrast uses n=46 (171+46=217). Narrative-only.
+1_PDF_data,Reback 2014,,age,38.5,38.5 (n=40 arm); 39.9 (n=171 arm),Reback_2014.txt L191,mismatch,minor,Prefer clarifying which arm's age; 38.5 matches n=40 column
+1_PDF_data,changelog_v2,,all_listed_corrections,Choi n; Colfax n; Coffin events; Schnall sample; Parsons text; Banbury label,verified against PDFs,20261102_changelog_v2.csv,match,,
+2_data_ES,ALL_87,,yi_vi,00_effect_rows_computed.csv,Python recompute (scripts/stage2_recompute_effects.py),stage2_effect_comparison.csv,match,,"87/87 within tolerance; max|Δyi|=8.5e-5, max|Δvi|=3.2e-6"
+3_ES_pool,six_primary_models,,g_CI_p_tau2_I2_k_PI,01_pooled_results_summary.csv,Python REML+HKSJ (stage3_recompute_pools.py),stage3_pool_comparison.csv,match,,0 mismatches
+3_ES_pool,R_rerun,,all_csv_outputs,R_outputs_v2/*.csv,r_rerun/ identical,Rscript ... corrected → cursor_audit_20261103/r_rerun/,match,,All 17 analysis CSVs byte-identical to R_outputs_v2
+4_R_MS,counts,,28_20_87_78,28 studies; 20 comparisons; 87 effects; 78 comparison-level,"MS text + R: arms=20, effects=87, analysis_sets=78",MS_Nov02c_clean.txt; 00_*.csv,match,,
+4_R_MS,Table2_primary,,six_models,g/CI/p/I² as in Results/Abstract,01_pooled_results_summary.csv,MS Results + Abstract,match,,e.g. Substance earliest g=−0.17 (−0.36 to 0.02) p=0.077 I²=59.5%
+4_R_MS,Table1_g,,comparison_g_values,all analysis-set g to 2dp,found in MS/Supplement,00_analysis_sets_per_comparison.csv,match,,
+4_R_MS,multilevel,,substance_CR2,"g=−0.19, CR2 p=0.040",01b g=-0.193 cr2_p=0.04,MS Results three-level,match,,
+4_R_MS,pubbias,,Egger_trimfill,Egger p=0.050; trim-fill −0.01; CAS dur t=−2.04 p=0.069,04_publication_bias_results.csv,MS Results/GRADE,match,,
+4_R_MS,direction_words,,favored_reduced,negative g = favors intervention,MS wording consistent with signs,MS Abstract/Results,match,,

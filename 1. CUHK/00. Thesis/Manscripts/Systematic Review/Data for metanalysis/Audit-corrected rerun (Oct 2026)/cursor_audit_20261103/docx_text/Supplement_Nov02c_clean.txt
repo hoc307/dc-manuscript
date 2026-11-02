@@ -1,0 +1,660 @@
+Supplementary Material 
+Do Interventions for Chemsex Target What Sustains It? A Systematic Review and Meta-Analysis of Drug Use and Sexual-Risk Outcomes Among Gay, Bisexual, and Other Men Who Have Sex With Men (PROSPERO CRD42025638802)
+This file contains the search strategy, risk-of-bias/quality appraisal table, and the full quantitative results underlying the main-text meta-analysis: pooled effect-size models, the multilevel sensitivity model, subgroup analysis, meta-regression, publication-bias assessment, the effect-level exclusion log, and study-arm characteristics, together with combined forest, funnel, and influence-diagnostic figures for all six primary models (three outcomes × earliest follow-up/last follow-up frame). Tables S13–S16 (added October 2026) report the cross-check against six published reviews, the theory-of-change coding of each intervention, post hoc theory-coded subgroup analyses and additional sensitivity analyses. All quantitative results reflect the October 2026 audit corrections described in the Supplementary Methods.
+Search Strategy
+Our search encompassed several databases, including APA PsycINFO, APA PsycArticles, PubMed, WOS, Scopus, CINAHL, CENTRAL and Global Health for studies published from inception to 28 June 2026 across all regions and settings, with a restriction to English-language publications. The search terms, detailed in Table S1, were carefully chosen using the PICOS framework to address three key research questions:
+What interventions have been evaluated to reduce chemsex and its associated substance use and sexual risk behaviors among GBMSM?
+Are these interventions effective in reducing chemsex/substance use, condomless anal sex, and number of sexual partners, and are effects maintained at the longest reported follow-up?
+Note. These questions correspond to the objectives registered on PROSPERO (CRD42025638802; registered 27 January 2025) and to the aims stated in the main manuscript. Number of sexual partners was a registered outcome. Analysis at the longest reported follow-up, the theory-of-change coding and the theory-coded subgroup contrasts were added after data analysis, recorded in a PROSPERO amendment dated 30 October 2026, and are reported as post hoc.
+
+Which intervention characteristics, populations, and delivery formats are associated with larger effects?
+Inclusion and Exclusion Criteria
+We defined specific inclusion and exclusion criteria, outlined in Table S2. To maintain high methodological standards, we excluded grey literature such as conference abstracts, government reports, textbooks, unpublished dissertations, and preprints due to their variable quality and lack of rigorous peer review. By focusing solely on peer-reviewed journal articles, the review sought to compile reliable and trustworthy evidence regarding the effectiveness of tailored interventions.
+
+
+
+
+
+
+
+Study and Comparison Accounting
+Table S3. Reconciliation of study counts, designs, and the units contributing to each analysis.
+Note. “Comparison” denotes an independent intervention-versus-control contrast, the unit of analysis in all pooled models. Study counts (n = 28 studies) and comparison counts (n = 20) are therefore not interchangeable.
+Study-Arm Characteristics and Effect-Level Exclusion Log
+Table S4. Characteristics of the 20 independent comparisons contributing to the pooled meta-analysis (19 randomized trials; the three-arm trial contributes two comparisons against a shared control, whose sample size was split between them). Moderator codes reflect the October 2026 corrections (Supplementary Methods).
+
+
+Table S5. Effect-level exclusion log: raw extraction rows excluded prior to pooling, with reasons.
+
+
+
+Risk of Bias and Quality Appraisal
+Table S6. Quality and risk-of-bias assessments for the 20 randomized controlled trials included in the systematic review. Reback & Shoptaw (2014) is a non-randomized cross-cohort comparison and is assessed with ROBINS-I in Table S6c, not with RoB 2.
+Note. D1–D5 = RoB 2 domains (randomization process; deviations from intended interventions; missing outcome data; measurement of the outcome; selection of the reported result). Ratings: Low / Some concerns / High. NIH ratings: Good / Fair / Poor (none rated Poor). Assessments were conducted independently by two reviewers; discrepancies were resolved by consensus.
+Table S6b. Item-level responses on the NIH Quality Assessment Tool for Controlled Intervention Studies. The table lists 21 rows: the 20 randomized controlled trials plus Reback & Shoptaw (2014), which is retained for transparency but is non-randomized and was appraised with ROBINS-I (Table S6c); its NIH row is not counted in the randomized-trial quality distribution.
+
+Table S6b (continued). Item-level NIH Quality Assessment Tool for Controlled Intervention Studies responses.
+Item key (NIH Quality Assessment Tool for Controlled Intervention Studies, official item order): 1 = Was the study described as randomized? 2 = Was the method of randomization adequate? 3 = Was the treatment allocation concealed? 4 = Were study participants and providers blinded to treatment group assignment? 5 = Were the people assessing the outcomes blinded? 6 = Were the groups similar at baseline on important characteristics? 7 = Was the overall drop-out rate from the study at endpoint 20% or lower? 8 = Was the differential drop-out rate at endpoint 15 percentage points or lower? 9 = Was there high adherence to the intervention protocols? 10 = Were other interventions avoided or similar in the groups? 11 = Were outcomes assessed using valid and reliable measures, implemented consistently? 12 = Did the authors report that the sample size was sufficiently large to detect a difference in the main outcome? 13 = Were the outcomes reported or subgroups analyzed prespecified? 14 = Were all randomized participants analyzed in the group to which they were originally assigned (intention-to-treat)? Y = Yes; N = No; CD = Cannot determine; NR = Not reported; NA = Not applicable.
+
+Table S6c. ROBINS-I assessment of non-randomized studies of interventions with a comparison group.
+Note. ROBINS-I (2016 version) was applied to the effect of assignment to intervention. Domain and overall judgements: Low, Moderate, Serious, Critical, or No information. Of the eight non-randomized or uncontrolled studies in the review, only Reback & Shoptaw (2014) includes a between-group comparison and is therefore eligible for ROBINS-I; the remaining seven are single-arm pre–post or uncontrolled designs and are appraised in Table S6d.
+
+Table S6d. NIH Quality Assessment Tool for Before–After (Pre–Post) Studies With No Control Group: item-level ratings for the seven single-arm and uncontrolled studies.
+Item key (NIH Quality Assessment Tool for Before–After [Pre–Post] Studies With No Control Group): 1 = Was the study question or objective clearly stated? 2 = Were eligibility/selection criteria prespecified and clearly described? 3 = Were participants representative of those eligible for the intervention in the population of interest? 4 = Were all eligible participants meeting the prespecified entry criteria enrolled? 5 = Was the sample size sufficiently large to provide confidence in the findings? 6 = Was the intervention clearly described and delivered consistently across the study population? 7 = Were outcome measures prespecified, clearly defined, valid, reliable and assessed consistently? 8 = Were outcome assessors blinded to participants' exposures/interventions? 9 = Was loss to follow-up after baseline 20% or less, and were those lost accounted for? 10 = Did the statistical methods examine change in outcomes from before to after the intervention, with p values for pre-to-post change? 11 = Were outcomes measured multiple times before and multiple times after the intervention (interrupted time-series design)? 12 = If the intervention was delivered at group level, did the analysis account for use of individual-level data to determine group-level effects? Y = Yes; N = No; CD = Cannot determine; NR = Not reported; NA = Not applicable.
+Note. Overall ratings: Good, Fair, or Poor. Item 12 is not applicable because all seven studies delivered the intervention at the individual level. Consistent with the review's prespecified approach, risk-of-bias and quality judgements were used to interpret, rather than to exclude, studies; none of these studies contributed to the pooled meta-analysis.
+Pooled Effect-Size Models
+Table S7. Pooled Hedges' g effect sizes for the six primary models (three outcome domains × earliest/longest available follow-up), with full statistical detail including between-study variance (τ²), heterogeneity (I²), and 95% prediction interval (PI).
+Note. Random-effects models (restricted maximum likelihood τ² estimator; Hartung-Knapp-Sidik-Jonkman adjusted confidence intervals and test). Negative g favors the intervention condition. PI reflects the expected range of true effects in a new, comparable study-arm.
+
+
+
+Subgroup Analysis and Meta-Regression
+Combined subgroup (categorical moderators) and meta-regression (continuous moderators) results are presented by outcome domain in Tables S8–S10. Bold contrast/slope statistics denote p < .05. Levels with fewer than two contributing effect sizes were dropped from a moderator (individual sparse levels only, not the whole moderator); moderators with fewer than two analyzable levels overall are omitted from that outcome's table.
+Table S8. Subgroup analysis and meta-regression — substance/chemsex use outcome.
+
+Table S9. Subgroup analysis and meta-regression — condomless anal sex (CAS) outcome.
+
+Table S10. Subgroup analysis and meta-regression — number of sexual partners outcome.
+
+Publication Bias
+Table S11. Egger's regression test for funnel-plot asymmetry and Duval and Tweedie's trim-and-fill adjusted estimates, for all six primary models.
+Note. Egger's test statistic is the regression t value (k − 2 degrees of freedom). Trim-and-fill imputed studies = number of studies imputed to achieve funnel-plot symmetry (random-effects model, estimator: L0). An imputed count of 0 was not observed in any model; models with few imputed studies (k0 ≤ 3) indicate limited evidence of asymmetry.
+
+Table S12. PRISMA Checklist
+
+From:  Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ 2021;372:n71. doi: 10.1136/bmj.n71. This work is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/ 
+
+
+
+
+
+Cross-Check Against Prior Reviews, Theory-of-Change Coding and Additional Analyses
+Table S13. Cross-check of the included studies against six published reviews of chemsex interventions.
+Note. R1 = Calderón et al. (2026); R2 = Del Pozo-Herce et al. (2024); R3 = Íncera-Fernández et al. (2025); R4 = Lagden (2025); R5 = Rodríguez-González et al. (2025); R6 = Samosir et al. (2026). Overlap with the three most closely related reviews: 11 of Lagden’s 12 trials, 6 of Íncera-Fernández et al.’s 12 studies and 3 of Samosir et al.’s 15 studies are included here; at least 10 of the 28 included studies appear in none of the six reviews. Studies were matched by first author, year and design as described in each review; eligibility of the studies not captured was judged against Table S2 and, where noted, confirmed from the full text.
+Table S14. Theory-of-change coding of the 28 included studies.
+Note. Coded from full texts by one reviewer in October 2026 (post hoc), using a scheme adapted from the Theory Coding Scheme (Michie & Prestwich, 2010). Mechanisms were coded for the components that differed between arms. Explicit: theory applied to intervention design; Named: theory mentioned without being used to select components. Sustaining mechanisms = emotion regulation/coping, partner/peer/network or risk environment, following minority-stress and risk-environment accounts. Mimiaga 2019 (1) = behavioral activation trial; (2) = group pilot, as in Table S4.
+Table S15. Post hoc theory-coded subgroup analyses (mixed-effects subgroup models, common τ², REML with Hartung–Knapp–Sidik–Jonkman adjustment).
+Note. Not pre-specified; codes from Table S14 (single coder). Negative g favors the intervention. Explicit theory remained associated with larger substance-use effects after adjustment for publication year in meta-regression (earliest follow-up b = −0.39, p = 0.046; longest b = −0.44, p = 0.045). Explicit theory use by publication period (substance-use comparisons): 0 of 4 in 2005–2012, 6 of 10 in 2013–2019 and 3 of 5 in 2020–2026. All four comparisons combining explicit theory with a sustaining mechanism (Banbury 2024; Carrico 2015; Carrico 2018; Mimiaga 2019 [1]) targeted emotion regulation and coping. The number of mechanisms targeted was unrelated to effect size in meta-regression for every outcome (substance use earliest slope 0.03, 95% CI −0.21 to 0.27, p = 0.80; longest 0.00, −0.26 to 0.26, p = 0.998; all p ≥ 0.08). Results are hypothesis-generating.
+Table S16. Additional sensitivity analyses for the six primary models.
+Note. Outliers: comparisons whose 95% CI lay wholly outside the pooled 95% CI (the rule used by dmetar::find.outliers), removed and the model refitted. Schnall 2022 enrolled adolescents (mean age 16.2), whereas the registered population was adults. Random-effects models as in Table S7. Leave-one-out estimates are in the analysis outputs deposited with the code.
+Figures
+Figure S1. Forest plots for all six primary models. Columns: substance/chemsex use (A, D; k = 19), condomless anal sex (B, E; k = 12), and number of sexual partners (C, F; k = 8). Top row: earliest follow-up frame (earliest follow-up per study-arm). Bottom row: last follow-up frame (longest follow-up per study-arm). Random-effects models (REML + HKSJ); red bars denote 95% prediction intervals.
+
+
+Figure S2. GOSH (graphical display of study heterogeneity) plots for all six primary models, showing the overall effect estimate and I² across a random sample of 3,000 study-subsets.
+
+
+Figure S3. Baujat plots for all six primary models, showing each study-arm's contribution to overall heterogeneity (x-axis) against its influence on the pooled estimate (y-axis).
+
+
+
+Figure S4. Funnel plots (standard error vs. standardized mean difference) for all six primary models.
+
+
+Figure S5. Funnel plots with Duval and Tweedie's trim-and-fill imputed studies (open circles) for all six primary models.
+
+Supplementary Methods
+
+Risk-of-bias and quality appraisal
+Randomized trials were appraised independently by two reviewers with the NIH Quality Assessment Tool for Controlled Intervention Studies (2021 version) and with RoB 2 (2019 version), applied to the effect of assignment to intervention. The NIH rating characterized overall study quality and served as a pre-specified subgroup moderator; RoB 2 domain judgements informed the risk-of-bias domain of GRADE. Non-randomized controlled studies were appraised with ROBINS-I (2016 version). Single-arm pre–post studies, for which ROBINS-I is not designed, were appraised with the NIH Before–After (Pre–Post) tool. Disagreements were resolved by consensus. Risk-of-bias judgements were used to interpret, not to exclude, studies.
+
+Handling of shared control groups
+One three-arm trial (Reback 2019) contributed two intervention-versus-shared-control comparisons. To avoid double-counting the shared control group, the control arm's sample size and outcome data were divided evenly between the two comparisons, following Cochrane Handbook guidance for multi-arm trials. As a sensitivity check, a three-level random-effects model treating both comparisons as nested within the parent study was fitted; pooled estimates were materially unchanged.
+
+Handling of multiple outcomes and timepoints
+Where a study reported more than one operationalization of the same outcome domain at the selected timepoint, an unweighted composite was formed by averaging the effect size and its sampling variance, preserving one estimate per comparison per model. Two overlapping temporal frames were defined per outcome (earliest and longest reported follow-up). Comparisons with a single follow-up contribute the same observation to both frames; the frames are therefore not independent, were not formally compared, and neither estimates within-study change over time.
+
+Effect-size conversion
+Continuous outcomes used the standardized mean difference with small-sample (Hedges') correction. Dichotomous outcomes from 2×2 tables were converted to a log odds ratio and then to d using the Chinn transformation (d = ln[OR] × √3/π). Author-reported ratio measures (odds ratios, incidence-rate ratios, risk ratios) with 95% confidence intervals had log-scale standard errors back-calculated from the interval width and the same transformation applied; no hazard ratios were included. Because the Chinn transformation is strictly an odds-ratio approximation, its application to incidence-rate and risk ratios assumes a low event rate and may bias those estimates toward the null. The affected comparisons are flagged in Table S4 and were examined in leave-one-out analyses.
+Audit of extracted data and re-analysis (October 2026)
+Before resubmission, every extracted value was searched for in its source report (970 of 978 meaningful values located verbatim; the remainder were test statistics in already-excluded rows or counts derived from reported percentages) and a fixed random sample of 28 rows was checked in context, including tables read from page images where text extraction failed. The check identified two outcomes in which a higher value is favorable — drug-free urine samples (Reback 2010) and longest period without methamphetamine use (Mimiaga 2019 [1], behavioral activation) — that had been coded as if higher were worse; their signs were reversed. The earlier analysis code also pooled both Reback 2019 comparisons against the full shared control arm; the control sample size is now divided between them as stated above. Moderator codes were corrected for Carrico 2018 (HIV-positive sample; 12-week intervention), Starks 2022 (dyadic delivery) and the technique of Reback 2019 and Schnall 2022 (recoded from the name of the underlying theory to psychoeducation/skills building). All tables and figures in this supplement were regenerated from the corrected dataset with the original analysis rules; the corrections changed the substance/chemsex drug use estimates and several subgroup results but not the CAS or number-of-partners pooled estimates. The all-timepoint three-level models are now reported with cluster-robust (CR2) small-sample inference, matching the small-sample standard of the HKSJ-adjusted primary models. Outlier detection (comparisons whose 95% CI lies wholly outside the pooled 95% CI, refitted without them) and leave-one-out diagnostics were re-implemented with metafor in R 4.6.1. The GRADE risk-of-bias weight shares were recomputed from the random-effects weights of the primary models. In November 2026, an independent automated re-extraction check flagged further discrepancies, each verified against the source PDF. The condomless-sex outcome of Choi 2023 had used the baseline chemsex count (27) as the intervention-arm denominator; the follow-up subgroup values (6/7 vs 22/24; Table 2 of that report) were substituted. Two baseline-row errors (Colfax 2011 denominators; Coffin 2018 event counts copied from sample sizes), the Schnall 2022 randomized arm sizes (382/381) and the Parsons 2018 extraction note were also corrected; these did not enter any model. The correction changed the CAS estimates but not those for substance use or number of sexual partners. The corrected dataset (version 2), the change log and the analysis script are deposited with the code repository.
+
+GRADE certainty assessment
+Certainty of evidence was rated independently by two reviewers (D.C., S.C.), with disagreements resolved by discussion. Ratings began at high certainty for randomized evidence and were downgraded one or two levels for: risk of bias (based on RoB 2 domain judgements, downgrading where the majority of the pooled weight came from studies with some concerns or high risk); inconsistency (I² > 50% or a prediction interval spanning benefit and harm); imprecision (95% CI spanning a standardized mean difference of ±0.20, or fewer than 400 participants per comparison); indirectness (downgraded where no pooled comparison evaluated a chemsex-specific intervention); and publication bias (Egger's test and trim-and-fill, interpreted cautiously given fewer than 10 comparisons). Ratings are reported in Table 3 of the main text.
+
+Publication-bias and robustness diagnostics
+Egger's regression test and the trim-and-fill procedure were applied to all six primary models. Because both perform poorly when fewer than 10 studies are pooled and heterogeneity is substantial, these analyses are reported as exploratory and were not used to adjust pooled estimates. GOSH analyses used random subset sampling with a fixed seed, drawing 3,000 subsets per model; metafor reduces this to exact enumeration where the total number of possible subsets is smaller. Distributions were visually stable across repeated seeds, indicating 3,000 draws were adequate. 
+
+
+
+--- TABLE 1 ---
+Table S1. Systematic Review Search Terms	Table S1. Systematic Review Search Terms	Table S1. Systematic Review Search Terms
+No	Key items	Search terms
+1	Chemsex drug use, and/or drug use during sexual behaviors and/or substance use	"chemsex" OR "chem sex" OR “chemsex practice” OR "party and play" OR "PnP" OR "sexualized drug use" OR “chemfun” OR “chemsexual” OR “drug use” OR "substance use" OR | “meth” OR “methamphetamine” OR "risk behavio*"
+2	Chemsex drug use, and/or drug use during sexual behaviors and/or substance use	("crystal" OR "meth*" OR "GHB" OR "GBL" OR "ketamine" OR "mephedrone") AND "sex*"
+3	Chemsex drug use, and/or drug use during sexual behaviors and/or substance use	1 OR 2
+4	MSM	"MSM" OR "men who have sex with men" OR "gay" OR "bisexual men" OR "sexual minority men" OR "homosexual male*" OR “homosexual*”
+5	Intervention	"intervention*" OR “prevention*” OR "program*" OR "treatment*" OR "counsel*" OR "strateg*" OR "approach*" OR "therap*” OR “Risk reduction*” OR “mHealth” OR “mobile health” OR “digital intervention” OR “online intervention” OR “web-based intervention”
+6	Research question	3 AND 4 AND 5
+
+--- TABLE 2 ---
+Table S2. PICO Systematic Review Inclusion and Exclusion Criteria	Table S2. PICO Systematic Review Inclusion and Exclusion Criteria	Table S2. PICO Systematic Review Inclusion and Exclusion Criteria
+	Inclusion	Exclusion
+Population	Studies involving gay, bisexual or other men who have sex with men (any age) and their sexual or intimate partners. The registered protocol specified adults; one pooled trial enrolled adolescents and is examined in a sensitivity analysis (Table S16)	Studies of the general population, or studies without separately extractable data for GBMSM (including transgender and non-binary people meeting the behavioral population definition)
+Intervention	Intervention or program evaluation on the reduction of chemsex substance use or its harm reduction	Studies without any interventional component, such as frameworks, model development, or validation studies
+Comparison	Inactive, active, or wait-list/delayed control; or within-participant baseline for eligible single-arm pre–post studies	None
+Outcomes	Meta-analysis outcomes: chemsex/substance use, condomless anal sex, and number of sexual partners. Review-level outcomes (narrative synthesis only): other chemsex-related harms, self-efficacy, knowledge, motivation, and service-engagement outcomes	Studies without measurable or clearly defined chemsex substance use or sexual health outcomes
+Study design	Randomized controlled trials (RCTs), quasi-experimental studies, single-arm pre-test and post-test only study	Reviews, narratives, commentaries, editorials, protocols, and purely observational studies in which no intervention or program was evaluated. Uncontrolled intervention and program evaluations were eligible for the review and were synthesized narratively
+Language	English language	All other non-English Language
+Publication period	Inception to 28 June 2026	N/A
+Study setting	All countries	N/A
+
+--- TABLE 3 ---
+Stage / unit	n	Detail
+Records screened (title/abstract)	5,701	11,013 identified; 5,312 duplicates removed
+Full texts assessed	221	193 excluded (Figure 1)
+Studies included in the review	28	From 11,013 records: 10,995 from eight databases, 17 from reference lists of prior systematic reviews and 1 from another source (Figure 1)
+— Randomized controlled trials	20	Assessed with NIH Controlled-Intervention tool and RoB 2 (Tables S6, S6b)
+— Non-randomized / uncontrolled studies	8	Assessed with ROBINS-I or NIH Before–After tool (Table S6c). Includes Reback & Shoptaw 2014 (cross-cohort comparison)
+Studies contributing to the meta-analysis	19	Randomized trials with extractable effect data; excludes Shoptaw 2005 (no inert control) and Reback & Shoptaw 2014 (non-randomized)
+Independent comparisons pooled	20	Reback 2019 (three-arm) contributes two intervention-versus-shared-control comparisons; shared control split evenly
+Studies synthesized narratively	9	Shoptaw 2005; Reback & Shoptaw 2014; and 7 single-arm or observational studies
+Comparisons per model — substance/chemsex drug use	19	Not every comparison reported every outcome
+Comparisons per model — condomless anal sex	12	
+Comparisons per model — number of sexual partners	8	
+Selected effect estimates entering the six primary models	78	One estimate per comparison per model (19+19+12+12+8+8); excluded rows and reasons in Table S5
+Effect estimates entering the all-timepoint multilevel models	87	All available follow-up timepoints (44 substance use + 26 CAS + 17 partners); main-text Table 2
+
+--- TABLE 4 ---
+Study-arm	Year	Country	Mean age	HIV status	Comparator	Target specificity	Intervention class	Technique	Modality	Delivery	Intervention (wks)	Longest follow-up (wks)	No. sessions
+Banbury 2024	2024	UK	25	HIV-negative or status not reported	Delay control	chemsex-specific	Behavioral-psychosocial	Mindfulness/ACT	Group/Dyadic	Digital-mHealth	8	12	4
+Colfax 2011	2011	USA	40.5	Mixed	Non-active control	meth-specific	Pharmacological	Pharmacotherapy	Individual	Face-to-face	12	12	12
+Santos 2016	2016	USA	43	Mixed	Non-active control	meth-specific	Pharmacological	Pharmacotherapy	Individual	Face-to-face	8	8	4
+Menza 2010	2010	USA	39	Mixed	Non-active control	meth-specific	Behavioral-psychosocial	Contingency management	Individual	Face-to-face	12	24	24
+Shoptaw 2008	2008	USA	37	Mixed	Active control	meth-specific	Behavioral-psychosocial	CBT	Group/Dyadic	Face-to-face	16	52	48
+Parsons 2018	2018	USA	40.8	HIV+ only	Non-active control	meth-specific	Behavioral-psychosocial	Multi: MI+CBT	Individual	Face-to-face	NA	52	8
+Carrico 2018	2018	USA	43.2	HIV+ only	Non-active control	meth-specific	Behavioral-psychosocial	Mindfulness/ACT	Individual	Face-to-face	12	NA	5
+Carrico 2015	2015	USA	45.5	HIV+ only	Non-active control	meth-specific	Behavioral-psychosocial	Expressive writing intervention	Individual	Face-to-face	4	12	7
+Mausbach 2007	2007	USA	37	HIV+ only	Non-active control	meth-specific	Behavioral-psychosocial	MI	Individual	Face-to-face	14	52	8
+Mimiaga 2019 (1)	2019	USA	39.8	HIV-negative or status not reported	Active control	meth-specific	Behavioral-psychosocial	Behavioral activation	Individual	Face-to-face	12	26	13
+Mimiaga 2019 (2)	2019	USA	37.36	HIV-negative or status not reported	Non-active control	general-substance	Behavioral-psychosocial	Harm reduction	Group/Dyadic	Face-to-face	4	12	4
+Schnall 2022	2022	USA	16.2	HIV-negative or status not reported	Delay control	general-substance	Behavioral-psychosocial	Psychoeducation/skills building	Individual	Digital-mHealth	12	52	21
+Reback 2019a	2019	USA	41.5	Mixed	Non-active control	meth-specific	Behavioral-psychosocial	Psychoeducation/skills building	Individual	Digital-mHealth	8	39	NA
+Reback 2019b	2019	USA	41.5	Mixed	Non-active control	meth-specific	Behavioral-psychosocial	Psychoeducation/skills building	Individual	Digital-mHealth	8	39	NA
+Starks 2022	2022	USA	28.62	Mixed	Non-active control	general-substance	Behavioral-psychosocial	MI	Group/Dyadic	Face-to-face	4	26	3
+Choi 2023	2023	Hong Kong	27.34	HIV-negative or status not reported	Active control	chemsex-specific	Behavioral-psychosocial	Harm reduction	Individual	Digital-mHealth	12	12	1
+Coffin 2020	2020	USA	43.3	Mixed	Non-active control	meth-specific	Pharmacological	Pharmacotherapy	Individual	Face-to-face	24	36	24
+Reback 2010	2010	USA	36.4	Mixed	Non-active control	meth-specific	Behavioral-psychosocial	Contingency management	Individual	Face-to-face	24	52	NA
+Coffin 2018	2018	USA	43.2	Mixed	Non-active control	meth-specific	Pharmacological	Pharmacotherapy	Individual	Face-to-face	12	12	12
+Santos 2014	2014	USA	33.6	HIV-negative or status not reported	Non-active control	general-substance	Behavioral-psychosocial	CBT	Individual	Face-to-face	NA	24	2
+
+--- TABLE 5 ---
+Effect ID	Study-arm	Outcome domain	Timepoint	Reason for exclusion
+1	Choi 2023	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+4	Banbury 2024	Substance	Baseline (W0)	Baseline row (fu_weeks==0): not a treatment contrast
+7	Colfax 2011	Substance	Week 0	Baseline row (fu_weeks==0): not a treatment contrast
+9	Colfax 2011	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+13	Colfax 2011	Partners	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+18	Coffin 2018	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+19	Coffin 2018	Substance	Week 0	Baseline row (fu_weeks==0): not a treatment contrast
+21	Coffin 2018	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+25	Coffin 2018	Partners	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+29	Coffin 2020	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+39	Santos 2016	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+42	Santos 2016	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+45	Santos 2016	Partners	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+48	Santos 2014	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+51	Santos 2014	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+54	Menza 2010	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+57	Menza 2010	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+60	Menza 2010	Partners	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+63	Shoptaw 2008	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+67	Shoptaw 2008	Partners	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+71	Shoptaw 2008	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+75	Parsons 2018	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+80	Parsons 2018	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+85	Carrico 2018	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+87	Carrico 2015	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+90	Carrico 2015	Partners	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+92	Carrico 2015	Partners	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+94	Mausbach 2007	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+98	Mimiaga 2019-2	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+101	Mimiaga 2019-2	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+104	Mimiaga 2019-2	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+107	Mimiaga 2019-2	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+110	Mimiaga 2019-1	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+112	Mimiaga 2019-1	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+114	Mimiaga 2019-1	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+116	Mimiaga 2019-1	Partners	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+118	Schnall 2022	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+128	Reback 2019	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+131	Reback 2019	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+141	Reback 2014	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+142	Reback 2014	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+143	Reback 2014	Partners	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+144	Reback 2014	Partners	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+145	Starks 2022	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+148	Starks 2022	CAS	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+151	Reback 2010	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+155	Reback 2010	Substance	Baseline	Baseline row (fu_weeks==0): not a treatment contrast
+20	Coffin 2018	Substance	Week 12	Duplicate/non-primary model estimate; superseded by effect_id 17 (extractor-designated primary IRR)
+22	Coffin 2018	CAS	4-week visit	Missing SD, no fallback ratio/effect statistic reported
+23	Coffin 2018	CAS	8-week visit	Missing SD, no fallback ratio/effect statistic reported
+26	Coffin 2018	Partners	4-week visit	Missing SD, no fallback ratio/effect statistic reported
+27	Coffin 2018	Partners	8-week visit	Missing SD, no fallback ratio/effect statistic reported
+49	Santos 2014	Substance	3-month	Missing SD, no fallback ratio/effect statistic reported
+52	Santos 2014	CAS	3-month	Missing SD, no fallback ratio/effect statistic reported
+68	Shoptaw 2008	Partners	Week 16	Empty row: no raw data and no reported_effect
+69	Shoptaw 2008	Partners	Week 26	Empty row: no raw data and no reported_effect
+70	Shoptaw 2008	Partners	Week 52	Omnibus time-effect F-test only ('time effect only, not group effect'); no treatment contrast
+72	Shoptaw 2008	CAS	Week 16	Empty row: no raw data and no reported_effect
+73	Shoptaw 2008	CAS	Week 26	Empty row: no raw data and no reported_effect
+74	Shoptaw 2008	CAS	Week 52	Omnibus time-effect F-test only ('time effect only, not group effect'); no treatment contrast
+81	Parsons 2018	CAS	3-month	Empty row: no raw data and no reported_effect
+82	Parsons 2018	CAS	6-month	Empty row: no raw data and no reported_effect
+83	Parsons 2018	CAS	9-month	Empty row: no raw data and no reported_effect
+84	Parsons 2018	CAS	12-month	Narrative description only; no extractable point estimate/CI
+134	Reback 2019	CAS	9-month	Within-arm coefficient reported with no SE/CI; cannot form a variance estimate
+135	Reback 2019	CAS	9-month	Within-arm coefficient reported with no SE/CI; cannot form a variance estimate
+136	Reback 2019	CAS	9-month	All-arms-combined time coefficient explicitly marked 'not a treatment contrast'
+137	Reback 2014	Substance	End-tx	Reback 2014 (GCBT): not an RCT (cross-study non-randomized cohort comparison per extraction note)
+138	Reback 2014	Substance	End-tx	Reback 2014 (GCBT): not an RCT (cross-study non-randomized cohort comparison per extraction note)
+139	Reback 2014	Partners	26-week	Reback 2014 (GCBT): not an RCT (cross-study non-randomized cohort comparison per extraction note)
+140	Reback 2014	Partners	26-week	Reback 2014 (GCBT): not an RCT (cross-study non-randomized cohort comparison per extraction note)
+
+--- TABLE 6 ---
+Study	Year	NIH rating	D1 Randomization	D2 Deviations	D3 Missing data	D4 Outcome measurement	D5 Selective reporting	RoB 2 Overall
+Shoptaw 2005	2005	Fair	Low	Some concerns	Some concerns	Some concerns	Low	Some concerns
+Mausbach 2007	2007	Good	Low	Some concerns	Some concerns	Some concerns	Low	Some concerns
+Shoptaw 2008	2008	Fair	Some concerns	Some concerns	Some concerns	High	Some concerns	Some concerns
+Menza 2010	2010	Fair	Some concerns	Some concerns	Low	High	Some concerns	Some concerns
+Reback 2010	2010	Fair	Some concerns	Some concerns	Some concerns	High	Some concerns	Some concerns
+Colfax 2011	2011	Good	Low	Low	Low	Low	Low	Low
+Santos 2014	2014	Fair	Low	Some concerns	Some concerns	Some concerns	High	Some concerns
+Carrico 2015	2015	Fair	Some concerns	Some concerns	High	High	Some concerns	High
+Santos 2016	2016	Fair	Low	Low	Some concerns	Low	Some concerns	Some concerns
+Carrico 2018	2018	Fair	Low	Some concerns	Some concerns	Some concerns	Some concerns	Some concerns
+Coffin 2018	2018	Good	Low	Low	Low	Low	Low	Low
+Parsons 2018	2018	Fair	Some concerns	Some concerns	Some concerns	Some concerns	Low	Some concerns
+Mimiaga 2019-1	2019	Fair	Some concerns	Some concerns	Low	High	Some concerns	High
+Mimiaga 2019-2	2019	Fair	Some concerns	Some concerns	Low	High	Some concerns	Some concerns
+Reback 2019	2019	Fair	Some concerns	Some concerns	Low	High	Some concerns	Some concerns
+Coffin 2020 (mirtazapine)	2020	Good	Low	Some concerns	Low	Low	Low	Low
+Schnall 2022	2022	Good	Low	Some concerns	Low	Some concerns	Low	Some concerns
+Starks 2022	2022	Good	Low	Some concerns	Low	Some concerns	Low	Some concerns
+Banbury 2024	2024	Fair	High	Some concerns	Some concerns	Some concerns	Some concerns	High
+Choi 2023	2023	Good	Low	Some concerns	Low	Some concerns	Low	Some concerns
+
+--- TABLE 7 ---
+Study	Year	1	2	3	4	5	6	7	8	9	10	11	12	13	14	Overall
+Shoptaw 2005	2005	Y	Y	CD	N	NR	Y	Y	N	Y	NA	Y	N	Y	Y	Fair
+Mausbach 2007	2007	Y	Y	CD	N	NR	Y	CD	Y	Y	Y	Y	Y	Y	Y	Good
+Shoptaw 2008	2008	Y	CD	CD	N	NR	Y	Y	Y	Y	Y	Y	N	Y	Y	Fair
+Menza 2010	2010	Y	CD	CD	N	NR	Y	Y	Y	N	Y	Y	N	Y	Y	Fair
+Reback 2010	2010	Y	CD	CD	N	NR	Y	CD	CD	Y	Y	Y	N	Y	Y	Fair
+Colfax 2011	2011	Y	Y	CD	Y	Y	Y	Y	Y	Y	Y	Y	N	Y	Y	Good
+Reback 2014	2014	Y	NR	NR	N	NR	NR	NR	NR	NR	NR	Y	NR	Y	NR	Fair
+Santos 2014	2014	Y	Y	Y	N	NR	Y	Y	Y	CD	Y	Y	Y	N	Y	Fair
+Carrico 2015	2015	Y	CD	CD	N	NR	CD	N	CD	Y	Y	Y	N	Y	CD	Fair
+Santos 2016	2016	Y	Y	CD	Y	Y	Y	Y	Y	CD	Y	Y	N	Y	Y	Fair
+Carrico 2018	2018	Y	Y	CD	N	NR	Y	Y	Y	Y	Y	Y	N	Y	Y	Fair
+Coffin 2018	2018	Y	Y	Y	Y	Y	Y	Y	Y	Y	Y	Y	N	Y	Y	Good
+Parsons 2018	2018	Y	CD	CD	N	NR	N	N	CD	Y	Y	Y	Y	Y	Y	Fair
+Mimiaga 2019-1	2019	Y	CD	CD	N	NR	Y	Y	Y	NR	Y	Y	N	Y	Y	Fair
+Mimiaga 2019-2	2019	Y	CD	CD	N	NR	CD	Y	NR	NR	Y	Y	N	Y	NR	Fair
+Reback 2019	2019	Y	CD	CD	N	CD	N	Y	Y	CD	Y	Y	NR	Y	Y	Fair
+Coffin 2020	2020	Y	Y	Y	Y	Y	Y	Y	Y	N	Y	Y	Y	Y	Y	Good
+Schnall 2022	2022	Y	Y	Y	N	CD	Y	Y	Y	Y	Y	Y	Y	Y	Y	Good
+Starks 2022	2022	Y	Y	Y	N	Y	Y	Y	Y	Y	Y	Y	N	Y	Y	Good
+Banbury 2024	2024	Y	CD	CD	N	NR	N	Y	Y	NR	CD	Y	N	Y	Y	Fair
+Choi 2023	2023	Y	Y	Y	N	Y	N	Y	Y	CD	Y	Y	Y	Y	Y	Good
+
+--- TABLE 8 ---
+Study	Design	D1 Confounding	D2 Selection of participants	D3 Classification of interventions	D4 Deviations from intended interventions	D5 Missing data	D6 Measurement of outcomes	D7 Selection of reported result	Overall
+Reback & Shoptaw 2014	Non-randomized cross-cohort comparison (modified GCBT+CM vs. previously published GCBT trial cohorts)	Serious	Moderate	Low	Moderate	Moderate	Moderate	Moderate	Serious
+
+--- TABLE 9 ---
+Study	Design	1	2	3	4	5	6	7	8	9	10	11	12	Overall
+Carrico 2014	Two single-arm pre–post community treatment cohorts (N = 211)	Y	Y	Y	CD	Y	Y	Y	N	CD	Y	N	NA	Fair
+Landovitz 2012	Single-arm, open-label pilot (53 enrolled; 35 initiated PEP)	Y	Y	Y	N	N	Y	Y	N	CD	Y	N	NA	Fair
+Zule 2012	Single-arm pre–post pilot (39 enrolled; 31 completed)	Y	Y	Y	Y	N	Y	Y	N	N	Y	N	NA	Fair
+Herrijgers 2024	Single-case experimental design (multiple baseline) plus pre–post (n = 10)	Y	Y	CD	Y	N	Y	Y	N	Y	Y	Y	NA	Fair
+Thain 2024	Retrospective service evaluation, single-arm (n = 25 of 37 self-referred)	Y	CD	CD	N	N	Y	CD	N	N	CD	N	NA	Poor
+Strika-Bruneau 2024	Retrospective, uncontrolled case series (n = 10)	Y	CD	N	CD	N	Y	Y	N	CD	Y	N	NA	Poor
+Reynolds 2026	Retrospective descriptive program evaluation, single-arm real-world cohort (N = 545)	Y	Y	Y	CD	Y	CD	CD	N	N	CD	N	NA	Fair
+
+--- TABLE 10 ---
+Outcome	Frame	k	Hedges' g	95% CI	p	τ²	I² (%)	95% PI
+Substance/chemsex drug use	Earliest follow-up	19	-0.167	-0.36, 0.02	.077	0.075	59.5	-0.77, 0.43
+Substance/chemsex drug use	Last follow-up	19	-0.190	-0.40, 0.02	.071	0.119	67.7	-0.94, 0.56
+Condomless anal sex	Earliest follow-up	12	-0.035	-0.18, 0.11	.606	0.003	26.2	-0.21, 0.14
+Condomless anal sex	Last follow-up	12	-0.170	-0.41, 0.07	.141	0.052	49.2	-0.72, 0.38
+Number of sexual partners	Earliest follow-up	8	-0.083	-0.26, 0.09	.297	0.003	26.2	-0.28, 0.11
+Number of sexual partners	Last follow-up	8	-0.075	-0.21, 0.06	.228	0.000	0.0	-0.23, 0.08
+
+--- TABLE 11 ---
+Moderator / level	k	Earliest follow-up g [95% CI]	k	Longest follow-up g [95% CI]
+Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])
+USA	17	-0.07 [-0.22, 0.07]	17	-0.12 [-0.32, 0.08]
+Non-USA (UK/Hong Kong)	2	-0.95 [-4.95, 3.05]	2	-0.85 [-2.72, 1.01]
+Contrast (Q, df, p)		Q(1) = 7.39, p = .007		Q(1) = 17.92, p < .001
+HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)
+Mixed	10	-0.05 [-0.27, 0.18]	10	-0.09 [-0.39, 0.21]
+HIV-negative or status not reported	6	-0.41 [-0.90, 0.08]	6	-0.41 [-0.94, 0.11]
+HIV+ only	3	-0.19 [-1.27, 0.89]	3	-0.16 [-0.82, 0.49]
+Contrast (Q, df, p)		Q(2) = 2.91, p = .233		Q(2) = 1.78, p = .411
+Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)
+Active control	3	-0.47 [-1.08, 0.14]	3	-0.67 [-1.15, -0.19]
+Non-active control	14	-0.06 [-0.23, 0.12]	14	-0.08 [-0.28, 0.13]
+Delay control	2	-0.47 [-8.52, 7.57]	2	-0.22 [-7.92, 7.48]
+Contrast (Q, df, p)		Q(2) = 6.64, p = .036		Q(2) = 16.56, p < .001
+Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)
+Meth-specific	13	-0.11 [-0.28, 0.07]	13	-0.17 [-0.42, 0.08]
+General-substance	4	0.03 [-0.40, 0.47]	4	0.06 [-0.29, 0.40]
+Chemsex-specific	2	-0.95 [-4.98, 3.07]	2	-0.85 [-2.73, 1.02]
+Contrast (Q, df, p)		Q(2) = 8.22, p = .016		Q(2) = 25.26, p < .001
+Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)
+Behavioral-psychosocial	15	-0.14 [-0.38, 0.09]	15	-0.16 [-0.42, 0.10]
+Pharmacological	4	-0.28 [-0.72, 0.16]	4	-0.31 [-0.73, 0.11]
+Contrast (Q, df, p)		Q(1) = 0.63, p = .428		Q(1) = 0.70, p = .401
+Intervention technique	Intervention technique	Intervention technique	Intervention technique	Intervention technique
+CBT	2	-0.27 [-1.46, 0.92]	2	-0.33 [-2.30, 1.63]
+Contingency management	2	0.05 [-1.53, 1.62]	2	0.06 [-7.79, 7.91]
+Pharmacotherapy	4	-0.20 [-0.61, 0.21]	4	-0.30 [-0.72, 0.12]
+Mindfulness/ACT	2	-0.65 [-6.14, 4.84]	2	-0.63 [-4.48, 3.22]
+Harm reduction	2	-0.62 [-3.68, 2.44]	2	-0.57 [-4.01, 2.86]
+Psychoeducation/skills building	3	0.12 [-0.28, 0.52]	3	0.20 [0.07, 0.32]
+Contrast (Q, df, p)		Q(5) = 16.96, p = .005		Q(5) = 37.36, p < .001
+Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)
+Group/Dyadic	4	-0.26 [-1.40, 0.88]	4	-0.32 [-1.16, 0.52]
+Individual	15	-0.15 [-0.33, 0.02]	15	-0.16 [-0.40, 0.07]
+Contrast (Q, df, p)		Q(1) = 0.09, p = .769		Q(1) = 0.32, p = .574
+Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)
+Face-to-face	14	-0.15 [-0.33, 0.03]	14	-0.21 [-0.44, 0.02]
+Digital-mHealth	5	-0.23 [-1.00, 0.54]	5	-0.15 [-0.85, 0.55]
+Contrast (Q, df, p)		Q(1) = 0.08, p = .779		Q(1) = 0.04, p = .839
+NIH quality rating (good vs fair)	NIH quality rating (good vs fair)	NIH quality rating (good vs fair)	NIH quality rating (good vs fair)	NIH quality rating (good vs fair)
+Fair	13	-0.18 [-0.43, 0.07]	13	-0.20 [-0.48, 0.08]
+Good	6	-0.16 [-0.56, 0.24]	6	-0.18 [-0.61, 0.25]
+Contrast (Q, df, p)		Q(1) = 0.01, p = .918		Q(1) = 0.01, p = .936
+Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)
+Low risk/some concerns	16	-0.10 [-0.27, 0.06]	16	-0.16 [-0.38, 0.07]
+High risk of bias	3	-0.87 [-2.41, 0.67]	3	-0.52 [-1.81, 0.78]
+Contrast (Q, df, p)		Q(1) = 4.36, p = .037		Q(1) = 1.29, p = .255
+Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)
+>8 sessions	7	-0.16 [-0.36, 0.04]	7	-0.16 [-0.65, 0.33]
+<=8 sessions	9	-0.32 [-0.72, 0.09]	9	-0.28 [-0.58, 0.01]
+Contrast (Q, df, p)		Q(1) = 0.62, p = .429		Q(1) = 0.28, p = .594
+Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)
+Mean participant age (years)	19	slope = 0.0055, p = .664	19	slope = 0.0008, p = .956
+Intervention period (weeks)	17	slope = -0.0057, p = .761	17	slope = -0.0284, p = .166
+Study-level longest follow-up (weeks)	18	slope = 0.0103, p = .077	18	slope = 0.0057, p = .396
+Publication year	19	slope = -0.0060, p = .772	19	slope = -0.0060, p = .792
+
+--- TABLE 12 ---
+Moderator / level	k	Earliest follow-up g [95% CI]	k	Longest follow-up g [95% CI]
+Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])
+Not estimable (fewer than two levels with k ≥ 2)				
+HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)
+Mixed	6	0.01 [-0.26, 0.29]	6	-0.13 [-0.43, 0.18]
+HIV-negative or status not reported	5	-0.21 [-0.60, 0.17]	5	-0.36 [-1.07, 0.36]
+Contrast (Q, df, p)		Q(1) = 1.68, p = .195		Q(1) = 0.67, p = .413
+Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)
+Non-active control	9	0.03 [-0.17, 0.22]	9	-0.10 [-0.28, 0.08]
+Active control	2	-0.49 [-1.47, 0.48]	2	-0.99 [-5.07, 3.10]
+Contrast (Q, df, p)		Q(1) = 21.13, p < .001		Q(1) = 7.23, p = .007
+Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)
+Meth-specific	7	-0.02 [-0.27, 0.23]	7	-0.22 [-0.62, 0.18]
+General-substance	4	-0.07 [-0.53, 0.39]	4	-0.12 [-0.70, 0.46]
+Contrast (Q, df, p)		Q(1) = 0.08, p = .777		Q(1) = 0.15, p = .702
+Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)
+Behavioral-psychosocial	8	-0.03 [-0.25, 0.19]	8	-0.21 [-0.56, 0.14]
+Pharmacological	4	-0.07 [-0.49, 0.34]	4	-0.14 [-0.72, 0.43]
+Contrast (Q, df, p)		Q(1) = 0.07, p = .788		Q(1) = 0.07, p = .792
+Intervention technique	Intervention technique	Intervention technique	Intervention technique	Intervention technique
+MI	2	0.12 [-0.23, 0.48]	2	-0.06 [-0.32, 0.20]
+Pharmacotherapy	4	-0.06 [-0.46, 0.33]	4	-0.10 [-0.60, 0.41]
+Harm reduction	2	0.05 [-3.65, 3.76]	2	0.05 [-3.65, 3.76]
+Contrast (Q, df, p)		Q(2) = 2.15, p = .341		Q(2) = 0.20, p = .903
+Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)
+Individual	10	-0.06 [-0.23, 0.11]	10	-0.22 [-0.51, 0.07]
+Group/Dyadic	2	0.19 [-0.26, 0.64]	2	-0.01 [-2.04, 2.03]
+Contrast (Q, df, p)		Q(1) = 8.81, p = .003		Q(1) = 1.03, p = .310
+Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)
+Face-to-face	10	-0.04 [-0.27, 0.19]	10	-0.22 [-0.51, 0.07]
+Digital-mHealth	2	-0.09 [-0.78, 0.61]	2	0.00 [-1.47, 1.48]
+Contrast (Q, df, p)		Q(1) = 0.16, p = .691		Q(1) = 1.63, p = .201
+NIH quality rating (good vs fair)	NIH quality rating (good vs fair)	NIH quality rating (good vs fair)	NIH quality rating (good vs fair)	NIH quality rating (good vs fair)
+Good	7	0.01 [-0.11, 0.12]	7	-0.01 [-0.10, 0.09]
+Fair	5	-0.34 [-0.93, 0.25]	5	-0.58 [-1.23, 0.07]
+Contrast (Q, df, p)		Q(1) = 2.48, p = .115		Q(1) = 5.87, p = .015
+Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)
+Not estimable (fewer than two levels with k ≥ 2)				
+Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)
+<=8 sessions	6	0.02 [-0.29, 0.33]	6	-0.25 [-0.62, 0.13]
+>8 sessions	6	-0.06 [-0.22, 0.10]	6	-0.13 [-0.57, 0.31]
+Contrast (Q, df, p)		Q(1) = 0.38, p = .539		Q(1) = 0.25, p = .620
+Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)
+Mean participant age (years)	12	slope = -0.0000, p = .999	12	slope = -0.0082, p = .523
+Intervention period (weeks)	11	slope = -0.0008, p = .951	11	slope = 0.0081, p = .701
+Study-level longest follow-up (weeks)	12	slope = 0.0035, p = .474	12	slope = 0.0069, p = .302
+Publication year	12	slope = -0.0058, p = .641	12	slope = 0.0049, p = .822
+
+--- TABLE 13 ---
+Moderator / level	k	Earliest follow-up g [95% CI]	k	Longest follow-up g [95% CI]
+Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])	Geography (USA vs non-USA [UK/Hong Kong])
+Not estimable (fewer than two levels with k ≥ 2)				
+HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)	HIV status (HIV- or unknown / mixed / HIV+ only)
+Mixed	5	-0.15 [-0.42, 0.13]	5	-0.15 [-0.29, 0.00]
+HIV-negative or status not reported	2	0.06 [-1.22, 1.33]	2	0.08 [-1.11, 1.27]
+Contrast (Q, df, p)		Q(1) = 2.07, p = .150		Q(1) = 4.45, p = .035
+Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)	Comparator type (active / non-active / delay control)
+Not estimable (fewer than two levels with k ≥ 2)				
+Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)	Substance-use target specificity (chemsex-specific / meth-specific / general-substance)
+Meth-specific	6	-0.13 [-0.35, 0.10]	6	-0.14 [-0.28, 0.00]
+General-substance	2	0.06 [-1.13, 1.25]	2	0.08 [-1.11, 1.27]
+Contrast (Q, df, p)		Q(1) = 2.12, p = .146		Q(1) = 3.92, p = .048
+Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)	Intervention class (behavioral/psychosocial vs pharmacological)
+Behavioral-psychosocial	4	-0.02 [-0.32, 0.28]	4	0.04 [-0.17, 0.25]
+Pharmacological	4	-0.15 [-0.58, 0.27]	4	-0.16 [-0.36, 0.04]
+Contrast (Q, df, p)		Q(1) = 0.68, p = .408		Q(1) = 4.89, p = .027
+Intervention technique	Intervention technique	Intervention technique	Intervention technique	Intervention technique
+Not estimable (fewer than two levels with k ≥ 2)				
+Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)	Modality (individual vs group/dyadic)
+Not estimable (fewer than two levels with k ≥ 2)				
+Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)	Delivery (face-to-face vs digital/mHealth)
+Not estimable (fewer than two levels with k ≥ 2)				
+NIH quality rating (good vs fair)	NIH quality rating (good vs fair)	NIH quality rating (good vs fair)	NIH quality rating (good vs fair)	NIH quality rating (good vs fair)
+Fair	4	-0.29 [-0.91, 0.32]	4	-0.14 [-0.52, 0.24]
+Good	4	-0.04 [-0.24, 0.16]	4	-0.06 [-0.30, 0.18]
+Contrast (Q, df, p)		Q(1) = 1.54, p = .215		Q(1) = 0.29, p = .589
+Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)	Risk of bias (RoB2: high vs low/some concerns)
+Low risk/some concerns	6	-0.09 [-0.32, 0.14]	6	-0.08 [-0.24, 0.09]
+High risk of bias	2	0.01 [-3.34, 3.35]	2	0.01 [-3.33, 3.35]
+Contrast (Q, df, p)		Q(1) = 0.12, p = .723		Q(1) = 0.10, p = .751
+Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)	Number of sessions (<=8 vs >8)
+>8 sessions	5	-0.06 [-0.22, 0.10]	5	-0.06 [-0.23, 0.10]
+<=8 sessions	3	-0.41 [-1.99, 1.17]	3	-0.22 [-1.19, 0.75]
+Contrast (Q, df, p)		Q(1) = 0.92, p = .339		Q(1) = 0.46, p = .498
+Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)	Continuous moderators (meta-regression slope)
+Mean participant age (years)	8	slope = -0.0074, p = .315	8	slope = -0.0087, p = .063
+Intervention period (weeks)	8	slope = 0.0114, p = .447	8	slope = 0.0021, p = .865
+Study-level longest follow-up (weeks)	8	slope = 0.0081, p = .064	8	slope = 0.0070, p = .021
+Publication year	8	slope = 0.0292, p = .133	8	slope = 0.0199, p = .177
+
+--- TABLE 14 ---
+Model	k	Egger's t	Egger's p	Trim-and-fill imputed studies	Trim-and-fill adjusted g [95% CI]
+Substance/chemsex use – earliest follow-up	19	-2.11	.050	6	-0.01 [-0.23, 0.22]
+Substance/chemsex use – last follow-up	19	-1.64	.120	5	-0.03 [-0.26, 0.20]
+Condomless anal sex (CAS) – earliest follow-up	12	-0.83	.426	2	0.01 [-0.18, 0.19]
+Condomless anal sex (CAS) – last follow-up	12	-2.04	.069	4	-0.01 [-0.31, 0.30]
+Number of sexual partners – earliest follow-up	8	-1.52	.179	2	-0.05 [-0.24, 0.14]
+Number of sexual partners – last follow-up	8	-1.04	.339	2	-0.06 [-0.18, 0.07]
+
+--- TABLE 15 ---
+Section and Topic	Item #	Checklist item	Location where item is reported
+TITLE	TITLE	TITLE	
+Title	1	Identify the report as a systematic review.	Manuscript p. 1 — title identifies the report as a systematic review and meta-analysis.
+ABSTRACT	ABSTRACT	ABSTRACT	
+Abstract	2	See the PRISMA 2020 for Abstracts checklist.	Manuscript p. 3 — structured abstract (Background, Methods, Results, Conclusion), following the PRISMA-for-Abstracts checklist.
+INTRODUCTION	INTRODUCTION	INTRODUCTION	
+Rationale	3	Describe the rationale for the review in the context of existing knowledge.	Manuscript pp. 4–5 — Introduction.
+Objectives	4	Provide an explicit statement of the objective(s) or question(s) the review addresses.	Manuscript p. 5 — Introduction, final paragraph (aims/objectives).
+METHODS	METHODS	METHODS	
+Eligibility criteria	5	Specify the inclusion and exclusion criteria for the review and how studies were grouped for the syntheses.	Manuscript p. 6 — Methods, Eligibility criteria; Supplement pp. 1–2 (Table S2, PICOS eligibility).
+Information sources	6	Specify all databases, registers, websites, organisations, reference lists and other sources searched or consulted to identify studies. Specify the date when each source was last searched or consulted.	Manuscript p. 6 — Methods, Search strategy (databases, registers, dates; last searched 28 June 2026); Supplement pp. 1–2 (Table S1).
+Search strategy	7	Present the full search strategies for all databases, registers and websites, including any filters and limits used.	Manuscript p. 6 — Search strategy (summary); full line-by-line strategies in Supplement pp. 1–2 (Table S1).
+Selection process	8	Specify the methods used to decide whether a study met the inclusion criteria of the review, including how many reviewers screened each record and each report retrieved, whether they worked independently, and if applicable, details of automation tools used in the process.	Manuscript p. 7 — Methods, Study selection (dual independent screening); results in Figure 1 (p. 24, PRISMA flow).
+Data collection process	9	Specify the methods used to collect data from reports, including how many reviewers collected data from each report, whether they worked independently, any processes for obtaining or confirming data from study investigators, and if applicable, details of automation tools used in the process.	Manuscript p. 7 — Methods, Data extraction (dual independent, reconciliation).
+Data items	10a	List and define all outcomes for which data were sought. Specify whether all results that were compatible with each outcome domain in each study were sought (e.g. for all measures, time points, analyses), and if not, the methods used to decide which results to collect.	Manuscript pp. 6–7 — Eligibility criteria and Data extraction (three primary outcomes: substance/chemsex drug use, condomless anal sex, number of sexual partners; earliest and longest follow-up frames).
+Data items	10b	List and define all other variables for which data were sought (e.g. participant and intervention characteristics, funding sources). Describe any assumptions made about any missing or unclear information.	Manuscript p. 7 — Data extraction (moderators: population, HIV status, intervention class, delivery, comparator, country); Table 1 (p. 28); Supplement pp. 4–5 (Table S4).
+Study risk of bias assessment	11	Specify the methods used to assess risk of bias in the included studies, including details of the tool(s) used, how many reviewers assessed each study and whether they worked independently, and if applicable, details of automation tools used in the process.	Manuscript p. 7 — Methods, Risk of bias (RoB 2 for randomized trials; ROBINS-I and NIH tools for non-randomized/uncontrolled); Supplement pp. 9–12 (Tables S6, S6b–S6d) and Supplementary Methods (p. 26); Figure 2 (p. 25).
+Effect measures	12	Specify for each outcome the effect measure(s) (e.g. risk ratio, mean difference) used in the synthesis or presentation of results.	Manuscript pp. 7–8 — Effect-size computation (Hedges' g; Chinn logit conversion for OR/RR/IRR); Supplement pp. 4–5 (Table S4, original-measure and conversion columns).
+Synthesis methods	13a	Describe the processes used to decide which studies were eligible for each synthesis (e.g. tabulating the study intervention characteristics and comparing against the planned groups for each synthesis (item #5)).	Manuscript p. 8 — Effect-size computation and follow-up frames (grouping of studies for each synthesis); Supplement p. 3 (Table S3, study/comparison accounting).
+Synthesis methods	13b	Describe any methods required to prepare the data for presentation or synthesis, such as handling of missing summary statistics, or data conversions.	Manuscript pp. 7–8 — Effect-size computation and harmonization (variance handling, three-arm control splitting); Supplementary Methods (p. 26).
+Synthesis methods	13c	Describe any methods used to tabulate or visually display results of individual studies and syntheses.	Manuscript p. 11 — Results, pooled effects; Table 2 (p. 31); Supplement p. 13 (Table S7) and p. 21 (Figure S1, forest plots).
+Synthesis methods	13d	Describe any methods used to synthesize results and provide a rationale for the choice(s). If meta-analysis was performed, describe the model(s), method(s) to identify the presence and extent of statistical heterogeneity, and software package(s) used.	Manuscript pp. 8–9 — Methods, Data synthesis (random-effects REML with Hartung–Knapp–Sidik–Jonkman; multilevel models); Table 2 (p. 31); Supplement p. 13 (Tables S7a–S7b).
+Synthesis methods	13e	Describe any methods used to explore possible causes of heterogeneity among study results (e.g. subgroup analysis, meta-regression).	Manuscript p. 9 — Subgroup analysis and meta-regression (permutation-tested moderators); results pp. 11–12; Supplement pp. 14–19 (Tables S8–S10).
+Synthesis methods	13f	Describe any sensitivity analyses conducted to assess robustness of the synthesized results.	Manuscript p. 9 — Sensitivity analyses (leave-one-out, influence diagnostics, multilevel check); results pp. 12–13; Table 2; Supplement pp. 22–23 (Figures S2–S3).
+Reporting bias assessment	14	Describe any methods used to assess risk of bias due to missing results in a synthesis (arising from reporting biases).	Manuscript p. 9 — Methods, publication bias (Egger's regression, trim-and-fill); results p. 13; Supplement p. 20 (Table S11) and pp. 24–25 (Figures S4–S5).
+Certainty assessment	15	Describe any methods used to assess certainty (or confidence) in the body of evidence for an outcome.	Manuscript p. 9 — Methods, GRADE certainty assessment; Supplementary Methods (p. 26).
+RESULTS	RESULTS	RESULTS	
+Study selection	16a	Describe the results of the search and selection process, from the number of records identified in the search to the number of studies included in the review, ideally using a flow diagram.	Manuscript p. 9 — Results, Study selection (records screened, retrieved, included); Figure 1 (p. 24); Supplement p. 3 (Table S3).
+Study selection	16b	Cite studies that might appear to meet the inclusion criteria, but which were excluded, and explain why they were excluded.	Manuscript p. 9 — Results, Study selection; full effect-level exclusion log in Supplement pp. 6–8 (Table S5).
+Study characteristics	17	Cite each included study and present its characteristics.	Manuscript pp. 9–10 — Results, Characteristics of included studies; Table 1 (p. 28); Supplement pp. 4–5 (Table S4).
+Risk of bias in studies	18	Present assessments of risk of bias for each included study.	Manuscript p. 10 — Results, Methodological quality and risk of bias; Supplement pp. 9–12 (Tables S6, S6b–S6d); Figure 2 (p. 25).
+Results of individual studies	19	For all outcomes, present, for each study: (a) summary statistics for each group (where appropriate) and (b) an effect estimate and its precision (e.g. confidence/credible interval), ideally using structured tables or plots.	Table 1 (p. 28) and Supplement pp. 4–5 (Table S4) — per-study estimates; per-study forest plots in Supplement p. 21 (Figure S1).
+Results of syntheses	20a	For each synthesis, briefly summarise the characteristics and risk of bias among contributing studies.	Manuscript p. 11 — Results, Pooled effects at earliest and longest follow-up (brief summary of each synthesis with contributing k); Table 2 (p. 31).
+Results of syntheses	20b	Present results of all statistical syntheses conducted. If meta-analysis was done, present for each the summary estimate and its precision (e.g. confidence/credible interval) and measures of statistical heterogeneity. If comparing groups, describe the direction of the effect.	Manuscript p. 11 — Results, pooled effects (Hedges' g, 95% CI, I², prediction intervals); Table 2 (p. 31); Supplement p. 13 (Table S7) and p. 21 (Figure S1, forest plots).
+Results of syntheses	20c	Present results of all investigations of possible causes of heterogeneity among study results.	Manuscript pp. 11–12 — Results, Moderators/subgroup analyses and meta-regression; Supplement pp. 14–19 (Tables S8–S10).
+Results of syntheses	20d	Present results of all sensitivity analyses conducted to assess the robustness of the synthesized results.	Manuscript pp. 12–13 — Results, Sensitivity analyses; Table 2; Supplement pp. 22–23 (Figures S2–S3).
+Reporting biases	21	Present assessments of risk of bias due to missing results (arising from reporting biases) for each synthesis assessed.	Manuscript p. 13 — Results, Publication bias; Supplement p. 20 (Table S11) and pp. 24–25 (Figures S4–S5).
+Certainty of evidence	22	Present assessments of certainty (or confidence) in the body of evidence for each outcome assessed.	Manuscript p. 13 — Results, GRADE certainty of evidence; Table 3 (p. 31, GRADE evidence profile).
+DISCUSSION	DISCUSSION	DISCUSSION	
+Discussion	23a	Provide a general interpretation of the results in the context of other evidence.	Manuscript pp. 14–15 — Discussion (Summary of principal findings; Agreements and disagreements with prior work).
+Discussion	23b	Discuss any limitations of the evidence included in the review.	Manuscript p. 15 — Discussion (Certainty of the evidence; Overall completeness and applicability).
+Discussion	23c	Discuss any limitations of the review processes used.	Manuscript p. 15 — Discussion (Potential biases in the review process; Statistical considerations; Strengths of the review).
+Discussion	23d	Discuss implications of the results for practice, policy, and future research.	Manuscript p. 16 — Discussion (Implications for practice, policy and research; Conclusion).
+OTHER INFORMATION	OTHER INFORMATION	OTHER INFORMATION	
+Registration and protocol	24a	Provide registration information for the review, including register name and registration number, or state that the review was not registered.	Manuscript p. 2 (title page) and p. 6 (Methods) — PROSPERO registration CRD42025638802.
+Registration and protocol	24b	Indicate where the review protocol can be accessed, or state that a protocol was not prepared.	Manuscript p. 6 — Methods, Protocol and registration (protocol available via PROSPERO).
+Registration and protocol	24c	Describe and explain any amendments to information provided at registration or in the protocol.	Manuscript p. 6 — Methods, Protocol and registration; two dated PROSPERO amendments (addition of number of sexual partners as a third outcome; addition of durability/timepoint testing).
+Support	25	Describe sources of financial or non-financial support for the review, and the role of the funders or sponsors in the review.	Manuscript p. 2 (title page) and p. 22 — Funding.
+Competing interests	26	Declare any competing interests of review authors.	Manuscript p. 22 — Declaration of interests.
+Availability of data, code and other materials	27	Report which of the following are publicly available and where they can be found: template data collection forms; data extracted from included studies; data used for all analyses; analytic code; any other materials used in the review.	Manuscript p. 22 — Availability of data, code and materials (analysis dataset and R code available); harmonized dataset and Supplementary Methods provided with the Supplement.
+
+--- TABLE 16 ---
+Study	Design, country, n	Included in prior review(s)	Status in this review
+Shoptaw 2005	4-arm RCT, USA, 162	None	Narrative synthesis (no inert control)
+Mausbach 2007	RCT, USA, 341	R4	Pooled
+Shoptaw 2008	RCT, USA, 128	None	Pooled (active control)
+Menza 2010	RCT, USA, 127	R4	Pooled
+Reback 2010	RCT, USA, 131	None	Pooled
+Colfax 2011	RCT, USA, 60	R4	Pooled
+Landovitz 2012	Single-arm pilot, USA, 53	None	Narrative
+Zule 2012	Single-arm pilot, USA, 39	None	Narrative
+Reback & Shoptaw 2014	Non-randomized cross-cohort, USA, 257 (171 vs 40 + 46)	R3	Narrative (R3 labels it an RCT)
+Carrico 2014	Single-arm cohorts, USA, 211	None	Narrative
+Santos 2014	RCT, USA, 326	R4	Pooled
+Carrico 2015 (expressive writing)	Pilot RCT, USA, 23	R4	Pooled
+Santos 2016	RCT, USA, 30	R4	Pooled
+Carrico 2018	RCT, USA, 110	None	Pooled
+Coffin 2018	RCT, USA, 100	R1, R4	Pooled
+Parsons 2018	RCT, USA, 210	R1, R4	Pooled
+Mimiaga 2019 (1), behavioral activation	RCT, USA, 41	R1, R3, R4	Pooled
+Mimiaga 2019 (2), group pilot	Pilot RCT, USA, 14	None found	Pooled
+Reback 2019	3-arm RCT, USA, 286	R4	Pooled (two comparisons)
+Coffin 2020	RCT, USA, 120	R1, R4	Pooled
+Schnall 2022	RCT, USA, 763 (adolescent)	None	Pooled
+Starks 2022	Pilot RCT, USA, 100	None	Pooled
+Banbury 2024	Pilot RCT, UK, 29	R1, R2, R3, R6	Pooled
+Choi 2023	RCT, Hong Kong, 316	R1, R2, R3, R5, R6	Pooled
+Herrijgers 2024	Single-arm, Belgium, 10	R1, R3, R6	Narrative
+Thain 2024	Service evaluation, Malaysia, 25	R2, R3	Narrative
+Strika-Bruneau 2024	Case series, France, 10	R3	Narrative
+Reynolds 2026	Program evaluation, USA, 545	None	Narrative (published after all six reviews)
+Studies in prior reviews but not in this review			
+Carrico 2015 (Arch Sex Behav)	Pilot RCT, USA, about 21	R4	Not captured by our search; potentially eligible for pooling
+Nyamathi 2017	RCT, USA, 414 (two active arms)	R1	Not captured; head-to-head contrast (narrative only)
+Blair 2023	Pilot RCT, USA, 19 (two active arms)	R1	Not captured; head-to-head contrast (narrative only)
+Reback 2018	Quasi-experimental, USA, 34	R1	Not captured; historical control
+Fletcher 2022	Quasi-experimental, USA, 39	R1	Not captured; historical control
+Lea 2017	Pre–post, Australia, 101	R1	Not captured; single-arm
+Burgess 2018	Pre–post, Australia, 55	R1, R3	Not captured; single-arm
+Zucker 2022	Retrospective follow-up, Israel, 52	R2	Not captured; single-arm, retrospective
+Rafful 2024	Pilot, Mexico, 19	R3	Ineligible: no substance-use or sexual-risk outcome
+Soriano 2023	Outreach program, Spain	R3	Ineligible or not retrieved: acceptability and reach outcomes
+Montesinos 2022	Single case, Spain, 1	R1	Ineligible: non-English report
+Shoptaw 2017	Secondary analysis, USA, 140	R1	Not a separate study (secondary analysis of a trial)
+Gautam 2023, 2024; Shrestha 2021–2023; Herrijgers 2022; Flores-Aranda 2019; Peng 2022; Platteau 2020	Development, usability or acceptability studies	R1–R6	Ineligible: no substance-use or sexual-risk outcome
+Hung 2023; Aslan 2024; Gaudette 2024; van den Elshout 2023; Li 2021; Torres-Leguizamon 2020	Observational, qualitative or HIV-prevention studies	R1–R6	Ineligible: no intervention effect on chemsex outcomes
+
+--- TABLE 17 ---
+Study	Synthesis	Definition tier	Mechanism(s) targeted by the tested contrast	Theory	Level	Goal	Sustaining mechanism
+Mausbach 2007	Pooled	Methamphetamine-specific	Motivation/self-regulation; Information/risk skills	Explicit: Social cognitive theory; theory of reasoned/planned action; MI	Individual	HIV sexual-risk reduction	No
+Shoptaw 2008	Pooled	Methamphetamine-specific	Motivation/self-regulation; Information/risk skills	Named: Cognitive-behavioural	Group/peer	Abstinence	No
+Menza 2010	Pooled	Methamphetamine-specific	Reinforcement (CM or drug)	Named: Operant/behavioural economic (CM)	Individual	Abstinence	No
+Reback 2010	Pooled	Methamphetamine-specific	Reinforcement (CM or drug); Risk environment/linkage	Named: Operant/behavioural economic (CM)	Service/community	Abstinence	Yes
+Colfax 2011	Pooled	Methamphetamine-specific	Reinforcement (CM or drug)	Named: Pharmacological/neurobiological	Individual	Use reduction	No
+Santos 2014	Pooled	General substance use	Information/risk skills	Named: Cognitive (self-justification) counselling	Individual	HIV sexual-risk reduction	No
+Carrico 2015	Pooled	Methamphetamine-specific	Emotion regulation/coping	Explicit: Stress/trauma processing (disclosure theory)	Individual	Use reduction	Yes
+Santos 2016	Pooled	Methamphetamine-specific	Reinforcement (CM or drug)	Explicit: Pharmacological/neurobiological; transtheoretical model	Individual	Use reduction	No
+Carrico 2018	Pooled	Methamphetamine-specific	Emotion regulation/coping	Explicit: Stress and coping / positive affect; operant (CM)	Individual	Abstinence	Yes
+Coffin 2018	Pooled	Methamphetamine-specific	Reinforcement (CM or drug)	Explicit: Pharmacological/neurobiological	Individual	Use reduction	No
+Parsons 2018	Pooled	Methamphetamine-specific	Motivation/self-regulation; Biomedical HIV prevention	Explicit: Information-motivation-behavioural skills; transtheoretical model; MI/CBT	Individual	Mixed (use reduction + HIV care)	No
+Mimiaga 2019 (1)	Pooled	Methamphetamine-specific	Emotion regulation/coping; Motivation/self-regulation	Explicit: Behavioural activation	Individual	Mixed (use reduction + HIV risk)	Yes
+Mimiaga 2019 (2)	Pooled	General substance use	Motivation/self-regulation; Information/risk skills; Partner/peer/network	Named: MI; harm reduction principle; minority stress	Group/peer	HIV sexual-risk reduction	Yes
+Reback 2019	Pooled	Methamphetamine-specific	Motivation/self-regulation; Information/risk skills; Partner/peer/network	Named: Social cognitive theory; health belief model; social support	Individual	Mixed (use reduction + HIV risk)	Yes
+Coffin 2020	Pooled	Methamphetamine-specific	Reinforcement (CM or drug)	Explicit: Pharmacological/neurobiological	Individual	Use reduction	No
+Schnall 2022	Pooled	General substance use	Emotion regulation/coping; Information/risk skills; Partner/peer/network	Named: Social learning/social cognitive theory; minority stress	Individual	HIV sexual-risk reduction	Yes
+Starks 2022	Pooled	General substance use	Motivation/self-regulation; Partner/peer/network	Named: MI; interdependence theory	Partner/dyad	Mixed (use reduction + HIV risk)	Yes
+Choi 2023	Pooled	Chemsex-specific	Motivation/self-regulation; Information/risk skills; Biomedical HIV prevention	Explicit: Theory of planned behaviour; harm reduction principle	Individual	Harm reduction	No
+Banbury 2024	Pooled	Chemsex-specific	Emotion regulation/coping; Motivation/self-regulation; Information/risk skills	Explicit: Third-wave (mindfulness/ACT/self-compassion); BCT taxonomy	Group/peer	Harm reduction	Yes
+Shoptaw 2005	Narrative	Methamphetamine-specific	Reinforcement (CM or drug); Motivation/self-regulation; Information/risk skills	Named: Operant/behavioural economic (CM); cognitive-behavioural	Group/peer	Abstinence	No
+Landovitz 2012	Narrative	Methamphetamine-specific	Reinforcement (CM or drug); Biomedical HIV prevention	Named: Operant/behavioural economic (CM); biomedical prevention	Individual	Mixed (abstinence + HIV prevention)	No
+Zule 2012	Narrative	Methamphetamine-specific	Motivation/self-regulation; Information/risk skills	Explicit: MI; transtheoretical model	Individual	Mixed (use reduction + HIV risk)	No
+Carrico 2014	Narrative	Methamphetamine-specific	Motivation/self-regulation; Biomedical HIV prevention	Named: Cognitive-behavioural; harm reduction principle	Service/community	Harm reduction	No
+Reback 2014	Narrative	Methamphetamine-specific	Reinforcement (CM or drug); Motivation/self-regulation; Information/risk skills	Named: Cognitive-behavioural; operant (CM)	Group/peer	Abstinence	No
+Herrijgers 2024	Narrative	Chemsex-specific	Motivation/self-regulation; Information/risk skills	Explicit: Intervention Mapping/BCTs; harm reduction principle	Individual	Harm reduction	No
+Strika-Bruneau 2024	Narrative	Chemsex-specific	Emotion regulation/coping; Motivation/self-regulation; Risk environment/linkage	Explicit: Third-wave (mindfulness/ACT/self-compassion); minority stress	Individual	Use reduction	Yes
+Thain 2024	Narrative	Chemsex-specific	Motivation/self-regulation; Partner/peer/network	None stated	Group/peer	Abstinence	Yes
+Reynolds 2026	Narrative	Methamphetamine-specific	Motivation/self-regulation; Information/risk skills; Risk environment/linkage; Biomedical HIV prevention	Named: Harm reduction principle; implementation framework (RE-AIM)	Service/community	Harm reduction	Yes
+
+--- TABLE 18 ---
+Outcome	Moderator	Level	k	Earliest follow-up g [95% CI]	k	Longest follow-up g [95% CI]
+Substance/chemsex drug use	Targets a sustaining mechanism (emotion regulation, partner/network or risk environment)	Does not	9	-0.21 [-0.46, 0.04]	9	-0.20 [-0.53, 0.14]
+Substance/chemsex drug use	Targets a sustaining mechanism (emotion regulation, partner/network or risk environment)	Targets a sustaining mechanism	10	-0.13 [-0.46, 0.21]	10	-0.18 [-0.51, 0.14]
+		Contrast (Q, df, p)		Q(1) = 0.21, p = .649		Q(1) = 0.01, p = .946
+Substance/chemsex drug use	Theory explicitly applied to intervention design	Theory named only or absent	10	-0.01 [-0.20, 0.18]	10	-0.01 [-0.30, 0.27]
+Substance/chemsex drug use	Theory explicitly applied to intervention design	Theory explicitly applied	9	-0.35 [-0.69, -0.01]	9	-0.40 [-0.69, -0.10]
+		Contrast (Q, df, p)		Q(1) = 4.19, p = .041		Q(1) = 4.57, p = .033
+Substance/chemsex drug use	Theory use x sustaining mechanism (combined)	No explicit theory + no sustaining mechanism	4	-0.19 [-0.60, 0.23]	4	-0.09 [-0.96, 0.78]
+Substance/chemsex drug use	Theory use x sustaining mechanism (combined)	No explicit theory + sustaining mechanism	6	0.12 [-0.09, 0.32]	6	0.04 [-0.28, 0.37]
+Substance/chemsex drug use	Theory use x sustaining mechanism (combined)	Explicit theory + sustaining mechanism	4	-0.59 [-1.33, 0.14]	4	-0.61 [-1.19, -0.03]
+Substance/chemsex drug use	Theory use x sustaining mechanism (combined)	Explicit theory + no sustaining mechanism	5	-0.19 [-0.67, 0.28]	5	-0.27 [-0.73, 0.18]
+		Contrast (Q, df, p)		Q(3) = 11.65, p = .009		Q(3) = 8.97, p = .030
+Condomless anal sex	Targets a sustaining mechanism (emotion regulation, partner/network or risk environment)	Does not	8	-0.04 [-0.30, 0.21]	8	-0.18 [-0.46, 0.09]
+Condomless anal sex	Targets a sustaining mechanism (emotion regulation, partner/network or risk environment)	Targets a sustaining mechanism	4	-0.05 [-0.43, 0.33]	4	-0.19 [-1.04, 0.65]
+		Contrast (Q, df, p)		Q(1) = 0.00, p = .967		Q(1) = 0.00, p = .972
+Condomless anal sex	Theory explicitly applied to intervention design	Theory explicitly applied	6	-0.01 [-0.28, 0.26]	6	-0.23 [-0.74, 0.28]
+Condomless anal sex	Theory explicitly applied to intervention design	Theory named only or absent	6	-0.06 [-0.33, 0.20]	6	-0.14 [-0.46, 0.17]
+		Contrast (Q, df, p)		Q(1) = 0.14, p = .714		Q(1) = 0.15, p = .699
+Condomless anal sex	Theory use x sustaining mechanism (combined)	Explicit theory + no sustaining mechanism	5	0.05 [-0.18, 0.28]	5	-0.05 [-0.30, 0.20]
+Condomless anal sex	Theory use x sustaining mechanism (combined)	No explicit theory + no sustaining mechanism	3	-0.24 [-1.41, 0.92]	3	-0.36 [-1.16, 0.45]
+Condomless anal sex	Theory use x sustaining mechanism (combined)	No explicit theory + sustaining mechanism	3	-0.03 [-0.33, 0.27]	3	0.03 [-0.15, 0.21]
+		Contrast (Q, df, p)		Q(2) = 1.35, p = .510		Q(2) = 4.42, p = .109
+Number of sexual partners	Targets a sustaining mechanism (emotion regulation, partner/network or risk environment)	Does not	5	-0.14 [-0.41, 0.12]	5	-0.15 [-0.29, 0.00]
+Number of sexual partners	Targets a sustaining mechanism (emotion regulation, partner/network or risk environment)	Targets a sustaining mechanism	3	0.07 [-0.24, 0.38]	3	0.09 [-0.21, 0.39]
+		Contrast (Q, df, p)		Q(1) = 3.14, p = .076		Q(1) = 7.54, p = .006
+Number of sexual partners	Theory explicitly applied to intervention design	Theory named only or absent	4	-0.09 [-0.40, 0.22]	4	-0.02 [-0.31, 0.27]
+Number of sexual partners	Theory explicitly applied to intervention design	Theory explicitly applied	4	-0.12 [-0.59, 0.35]	4	-0.12 [-0.35, 0.10]
+		Contrast (Q, df, p)		Q(1) = 0.03, p = .855		Q(1) = 0.87, p = .351
+Number of sexual partners	Theory use x sustaining mechanism (combined)	No explicit theory + no sustaining mechanism	2	-0.24 [-0.66, 0.17]	2	-0.17 [-1.60, 1.26]
+Number of sexual partners	Theory use x sustaining mechanism (combined)	Explicit theory + no sustaining mechanism	3	-0.12 [-0.77, 0.54]	3	-0.14 [-0.44, 0.16]
+Number of sexual partners	Theory use x sustaining mechanism (combined)	No explicit theory + sustaining mechanism	2	0.06 [-1.21, 1.32]	2	0.08 [-1.11, 1.27]
+		Contrast (Q, df, p)		Q(2) = 8.47, p = .014		Q(2) = 4.22, p = .121
+
+--- TABLE 19 ---
+Model	Analysis	k	Hedges’ g [95% CI]	p	I² (%)
+Substance/chemsex drug use – earliest	Outliers removed: Banbury 2024	18	-0.12 [-0.28, 0.04]	.133	49.7
+Substance/chemsex drug use – longest	Outliers removed: Menza 2010	18	-0.23 [-0.42, -0.04]	.019	61.7
+Condomless anal sex – earliest	Outliers removed: none flagged	12	-0.04 [-0.18, 0.11]	.606	26.2
+Condomless anal sex – longest	Outliers removed: Mimiaga 2019 (1)	11	-0.04 [-0.16, 0.09]	.532	12.2
+Number of sexual partners – earliest	Outliers removed: none flagged	8	-0.08 [-0.26, 0.09]	.297	26.2
+Number of sexual partners – longest	Outliers removed: none flagged	8	-0.07 [-0.21, 0.06]	.228	0.0
+Substance/chemsex drug use – earliest	Excluding Schnall 2022 (adolescent sample)	18	-0.18 [-0.38, 0.02]	.076	61.7
+Substance/chemsex drug use – longest	Excluding Schnall 2022 (adolescent sample)	18	-0.22 [-0.43, 0.00]	.048	68.2
+Condomless anal sex – earliest	Excluding Schnall 2022 (adolescent sample)	11	-0.05 [-0.26, 0.17]	.627	30.7
+Condomless anal sex – longest	Excluding Schnall 2022 (adolescent sample)	11	-0.22 [-0.49, 0.05]	.096	46.1
+Number of sexual partners – earliest	Excluding Schnall 2022 (adolescent sample)	7	-0.13 [-0.33, 0.06]	.150	18.9
+Number of sexual partners – longest	Excluding Schnall 2022 (adolescent sample)	7	-0.14 [-0.26, -0.02]	.032	0.0

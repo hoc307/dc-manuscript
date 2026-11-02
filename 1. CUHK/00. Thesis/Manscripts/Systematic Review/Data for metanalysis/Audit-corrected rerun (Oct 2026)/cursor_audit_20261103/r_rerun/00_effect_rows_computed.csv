@@ -1,0 +1,88 @@
+effect_id,mod_key,study_arm_key,study_arm_label,outcome_domain,measure,timepoint,fu_weeks,yi,vi,es_pathway
+5,Banbury 2023,Banbury 2023,Banbury 2024,Substance,Chemsex scale (19–76),Week 8,8,-1.4235801329463673,0.1730362793869553,means_SD
+6,Banbury 2023,Banbury 2023,Banbury 2024,Substance,Chemsex scale (19–76),Week 12,12,-1.0444644785159052,0.1569039630414709,means_SD
+10,Colfax 2011,Colfax 2011,Colfax 2011,CAS,UAS w/ serodiscordant,Week 4,4,-0.23483240110595008,0.06712621880507655,means_SD
+11,Colfax 2011,Colfax 2011,Colfax 2011,CAS,UAS w/ serodiscordant,Week 8,8,-0.18483783282626418,0.06695137520369925,means_SD
+12,Colfax 2011,Colfax 2011,Colfax 2011,CAS,UAS w/ serodiscordant,Week 12,12,-0.2921852284242084,0.06737810173091088,means_SD
+14,Colfax 2011,Colfax 2011,Colfax 2011,Partners,No. male partners,Week 4,4,-0.2829653610091836,0.06733391162942548,means_SD
+15,Colfax 2011,Colfax 2011,Colfax 2011,Partners,No. male partners,Week 8,8,-0.23613036300828977,0.06713131290278689,means_SD
+16,Colfax 2011,Colfax 2011,Colfax 2011,Partners,No. male partners,Week 12,12,-0.32041521617140256,0.06752221592295139,means_SD
+40,Santos 2016 (targeted NTX),Santos 2016 (targeted NTX),Santos 2016,Substance,Meth-use days,Month 1,4,-0.6876695255707465,0.14121482293997825,means_SD
+41,Santos 2016 (targeted NTX),Santos 2016 (targeted NTX),Santos 2016,Substance,Meth-use days,Month 2,8,-0.4454000888806673,0.13663968731958176,means_SD
+43,Santos 2016 (targeted NTX),Santos 2016 (targeted NTX),Santos 2016,CAS,Serodiscordant condomless RAI,Month 1,4,-0.5663296767432925,0.13867882171266938,means_SD
+44,Santos 2016 (targeted NTX),Santos 2016 (targeted NTX),Santos 2016,CAS,Serodiscordant condomless RAI,Month 2,8,-0.7338313559363175,0.14230847431592225,means_SD
+46,Santos 2016 (targeted NTX),Santos 2016 (targeted NTX),Santos 2016,Partners,No. male partners,Month 1,4,-0.95926452633849,0.14866980719152345,means_SD
+47,Santos 2016 (targeted NTX),Santos 2016 (targeted NTX),Santos 2016,Partners,No. male partners,Month 2,8,-0.49853707847032663,0.13747565364349548,means_SD
+61,Menza 2010,Menza 2010,Menza 2010,Partners,No. non-concordant UAI partners,Week 12,12,-0.21594779694674404,0.039824868639994834,means_SD
+62,Menza 2010,Menza 2010,Menza 2010,Partners,No. non-concordant UAI partners,Week 24,24,-0.08574437832028803,0.03797761801141075,means_SD
+64,Shoptaw 2008 (GCBT vs GSST),Shoptaw 2008 (GCBT vs GSST),Shoptaw 2008,Substance,Amphetamine use days (past 30),Week 16,16,-0.3679534273173195,0.041660663566952666,means_SD
+65,Shoptaw 2008 (GCBT vs GSST),Shoptaw 2008 (GCBT vs GSST),Shoptaw 2008,Substance,Amphetamine use days (past 30),Week 26,26,-0.09921636849794294,0.041020123582786124,means_SD
+66,Shoptaw 2008 (GCBT vs GSST),Shoptaw 2008 (GCBT vs GSST),Shoptaw 2008,Substance,Amphetamine use days (past 30),Week 52,52,-0.48975046665274263,0.04219365231650377,means_SD
+76,Parsons 2018,Parsons 2018,Parsons 2018,Substance,Meth-use days (past 30),3-month,12,0.17105052119024908,0.019117281620951086,means_SD
+77,Parsons 2018,Parsons 2018,Parsons 2018,Substance,Meth-use days (past 30),6-month,24,0.1344125239648816,0.019090635063330027,means_SD
+78,Parsons 2018,Parsons 2018,Parsons 2018,Substance,Meth-use days (past 30),9-month,36,0.16941789500891646,0.019115958150355366,means_SD
+79,Parsons 2018,Parsons 2018,Parsons 2018,Substance,Meth-use days (past 30),12-month,48,0.07170969614690609,0.019059862572670196,means_SD
+86,Carrico 2018 (pos affect),Carrico 2018 (pos affect),Carrico 2018,Substance,"Self-reported stimulant use (past 3 months, 0-7 scale)",3-month,12,-0.4080279841408743,0.03712039470837302,means_SD
+88,Carrico 2015 (EW),Carrico 2015 (EW),Carrico 2015,Substance,Meth use days (past 30 days),1-Month,4,-0.7447742369957061,0.195939893880891,means_SD
+89,Carrico 2015 (EW),Carrico 2015 (EW),Carrico 2015,Substance,Meth use days (past 30 days),3-Month,12,-0.20245170062467457,0.18426484903982931,means_SD
+91,Carrico 2015 (EW),Carrico 2015 (EW),Carrico 2015,Partners,Total HIV transmission risk partners,3-Month,12,0,0.18333333333333335,means_SD
+93,Carrico 2015 (EW),Carrico 2015 (EW),Carrico 2015,Partners,No. of partners while using meth,3-Month,12,0.43236191489685305,0.18758189754818047,means_SD
+95,Mausbach 2007 (EDGE),Mausbach 2007 (EDGE),Mausbach 2007,CAS,(log) Unprotected sex,4-month,16,0.10697966740184471,0.011747087168162777,means_SD
+96,Mausbach 2007 (EDGE),Mausbach 2007 (EDGE),Mausbach 2007,CAS,(log) Unprotected sex,8-month,32,0.08720712572298038,0.011741457305317402,means_SD
+97,Mausbach 2007 (EDGE),Mausbach 2007 (EDGE),Mausbach 2007,CAS,(log) Unprotected sex,12-month,48,-0.04862712154629306,0.011733773308503639,means_SD
+99,Mimiaga 2019-2 (BA),Mimiaga 2019-2 (BA),Mimiaga 2019 (1),Substance,"Number of days of crystal meth use, past 30 days",3-month,12,-0.2266211899247886,0.11216840229972934,means_SD
+100,Mimiaga 2019-2 (BA),Mimiaga 2019-2 (BA),Mimiaga 2019 (1),Substance,"Number of days of crystal meth use, past 30 days",6-month,24,-0.07338887895158983,0.10031795066083818,means_SD
+102,Mimiaga 2019-2 (BA),Mimiaga 2019-2 (BA),Mimiaga 2019 (1),Substance,"Longest period did not use crystal meth, past 90 days",3-month,12,-0.3031223571512344,0.09873957400203445,means_SD
+103,Mimiaga 2019-2 (BA),Mimiaga 2019-2 (BA),Mimiaga 2019 (1),Substance,"Longest period did not use crystal meth, past 90 days",6-month,24,-1.6686317021104158,0.13505477353251483,means_SD
+105,Mimiaga 2019-2 (BA),Mimiaga 2019-2 (BA),Mimiaga 2019 (1),CAS,"CAS acts w/ serodiscordant/unknown-status partner, past 3 months",3-month,12,-0.6251048300908597,0.10238436528493691,means_SD
+106,Mimiaga 2019-2 (BA),Mimiaga 2019-2 (BA),Mimiaga 2019 (1),CAS,"CAS acts w/ serodiscordant/unknown-status partner, past 3 months",6-month,24,-1.2145124336357231,0.11868863220961312,means_SD
+108,Mimiaga 2019-2 (BA),Mimiaga 2019-2 (BA),Mimiaga 2019 (1),CAS,"CAS acts w/ serodiscordant/unknown-status partner while high on meth, past 3 months",3-month,12,-0.43276488237059524,0.09990301644116024,means_SD
+109,Mimiaga 2019-2 (BA),Mimiaga 2019-2 (BA),Mimiaga 2019 (1),CAS,"CAS acts w/ serodiscordant/unknown-status partner while high on meth, past 3 months",6-month,24,-1.0716286179138734,0.11460547525056601,means_SD
+113,Mimiaga 2019-1 (group),Mimiaga 2019-1 (group),Mimiaga 2019 (2),Substance,AUDIT alcohol score,3-month,12,0.3469473919060448,0.29596568426489545,means_SD
+115,Mimiaga 2019-1 (group),Mimiaga 2019-1 (group),Mimiaga 2019 (2),CAS,"No. of acts of UAS, past 3 months",3-month,12,0.27734286887553683,0.29441377619938497,means_SD
+117,Mimiaga 2019-1 (group),Mimiaga 2019-1 (group),Mimiaga 2019 (2),Partners,"No. of partners at recent private sex events, past 12 months",3-month,12,-0.32415625609605914,0.2954194266083171,means_SD
+119,Schnall 2022,Schnall 2022,Schnall 2022,CAS,Condomless anal sex (CAS) acts,3-month,12,-0.07317741937911805,0.006078915432038506,means_SD
+120,Schnall 2022,Schnall 2022,Schnall 2022,CAS,Condomless anal sex (CAS) acts,6-month,24,-0.0559564750020083,0.00630398345488621,means_SD
+121,Schnall 2022,Schnall 2022,Schnall 2022,CAS,Condomless anal sex (CAS) acts,9-month,36,0.043658631913346596,0.00641415524885926,means_SD
+129,Reback 2019 (TS2),Reback 2019 (TS2)__PHE,Reback 2019a,Substance,Days of meth use past 30 (TXT-PHE vs AO),8-week,8,0.09810528396870022,0.03869181805461263,means_SD
+130,Reback 2019 (TS2),Reback 2019 (TS2)__PHE,Reback 2019a,Substance,Days of meth use past 30 (TXT-PHE vs AO),9-month,36,0.22628906454482475,0.035637457117254606,means_SD
+132,Reback 2019 (TS2),Reback 2019 (TS2)__Auto,Reback 2019b,Substance,Days of meth use past 30 (TXT-Auto vs AO),8-week,8,0.27386097671278326,0.03767077024102597,means_SD
+133,Reback 2019 (TS2),Reback 2019 (TS2)__Auto,Reback 2019b,Substance,Days of meth use past 30 (TXT-Auto vs AO),9-month,36,0.13907039393243997,0.035650373685847316,means_SD
+146,Starks 2022,Starks 2022,Starks 2022,Substance,Other illicit drug use frequency (past 30 days),3-month,12,0.37414627039336695,0.04128434274266192,means_SD
+147,Starks 2022,Starks 2022,Starks 2022,Substance,Other illicit drug use frequency (past 30 days),6-month,24,0.19808227048391,0.04078059851381589,means_SD
+149,Starks 2022,Starks 2022,Starks 2022,CAS,CAS with casual partners (past 30 days),3-month,12,0.17400784795462357,0.04073580924016458,means_SD
+150,Starks 2022,Starks 2022,Starks 2022,CAS,CAS with casual partners (past 30 days),6-month,24,-0.09739761609155875,0.04063184706251718,means_SD
+2,Choi 2023,Choi 2023,Choi 2023,Substance,"Engaged in chemsex, last 3m",3-month,12,-0.7406111042733323,0.06075248628781604,events_OR->SMD
+3,Choi 2023,Choi 2023,Choi 2023,CAS,Condomless sex during chemsex (n=31),3-month,12,-0.32546243915216105,0.49362413067493316,events_OR->SMD
+8,Colfax 2011,Colfax 2011,Colfax 2011,Substance,Meth-positive urine,Week 12,12,-0.4095533320853607,0.09116991193526046,events_OR->SMD
+30,Coffin 2020 (mirtazapine),Coffin 2020 (mirtazapine),Coffin 2020,Substance,Meth-positive urine,Week 12,12,-0.3355272665940496,0.07728015038392634,events_OR->SMD
+31,Coffin 2020 (mirtazapine),Coffin 2020 (mirtazapine),Coffin 2020,Substance,Meth-positive urine,Week 24,24,-0.3020415272911712,0.07963988021606473,events_OR->SMD
+32,Coffin 2020 (mirtazapine),Coffin 2020 (mirtazapine),Coffin 2020,Substance,Meth-positive urine,Week 36,36,-0.5922932287225241,0.10933535028827839,events_OR->SMD
+55,Menza 2010,Menza 2010,Menza 2010,Substance,Meth-positive urine,Week 12,12,0.18665409506313185,0.05589581313209777,events_OR->SMD
+56,Menza 2010,Menza 2010,Menza 2010,Substance,Meth-positive urine,Week 24,24,0.7160565664893896,0.058708061766502305,events_OR->SMD
+58,Menza 2010,Menza 2010,Menza 2010,CAS,Non-concordant UAI (any),Week 12,12,0.3062125620860171,0.12564520668290483,events_OR->SMD
+59,Menza 2010,Menza 2010,Menza 2010,CAS,Non-concordant UAI (any),Week 24,24,-0.03776541687258578,0.12254562592411192,events_OR->SMD
+111,Mimiaga 2019-1 (group),Mimiaga 2019-1 (group),Mimiaga 2019 (2),Substance,Used alcohol and/or drug(s) at recent private sex events,3-month,12,-0.6214157412422001,0.3418775800799134,events_OR->SMD
+152,Reback 2010 (CM),Reback 2010 (CM),Reback 2010,Substance,Methamphetamine drug-free (JPI),7-Month,30,-0.05063141212386294,0.036735656471945766,events_OR->SMD
+153,Reback 2010 (CM),Reback 2010 (CM),Reback 2010,Substance,Methamphetamine drug-free (JPI),9-Month,39,-0.38740378223151745,0.03795780284435467,events_OR->SMD
+154,Reback 2010 (CM),Reback 2010 (CM),Reback 2010,Substance,Methamphetamine drug-free (JPI),12-Month,52,-0.4812850683462213,0.0398219433410638,events_OR->SMD
+156,Reback 2010 (CM),Reback 2010 (CM),Reback 2010,Substance,Level 1 TES composite drug-free (JPI),7-Month,30,-0.07589257168589289,0.03922552614851088,events_OR->SMD
+157,Reback 2010 (CM),Reback 2010 (CM),Reback 2010,Substance,Level 1 TES composite drug-free (JPI),9-Month,39,-0.4803071603780134,0.04167264252148592,events_OR->SMD
+158,Reback 2010 (CM),Reback 2010 (CM),Reback 2010,Substance,Level 1 TES composite drug-free (JPI),12-Month,52,-0.5633725291020183,0.03922552614851088,events_OR->SMD
+17,Coffin 2018 (XR-NTX),Coffin 2018 (XR-NTX),Coffin 2018,Substance,Meth-positive urine,Weeks 2-12 (overall model),12,-0.028062497265591888,0.004063800714849394,ratio_text->SMD
+24,Coffin 2018 (XR-NTX),Coffin 2018 (XR-NTX),Coffin 2018,CAS,UAS w/ serodiscordant,12-week visit,12,0.18797749793727947,0.06375423612444756,ratio_text->SMD
+28,Coffin 2018 (XR-NTX),Coffin 2018 (XR-NTX),Coffin 2018,Partners,No. male partners,12-week visit,12,-0.1501440553592619,0.015045373889921922,ratio_text->SMD
+33,Coffin 2020 (mirtazapine),Coffin 2020 (mirtazapine),Coffin 2020,CAS,CAS w/ serodiscordant,Week 12,12,0,0.028909552936124443,ratio_text->SMD
+34,Coffin 2020 (mirtazapine),Coffin 2020 (mirtazapine),Coffin 2020,CAS,CAS w/ serodiscordant,Week 24,24,-0.33301261392681175,0.02622296325947653,ratio_text->SMD
+35,Coffin 2020 (mirtazapine),Coffin 2020 (mirtazapine),Coffin 2020,CAS,CAS w/ serodiscordant,Week 36,36,0.004388723934686834,0.03571600616972732,ratio_text->SMD
+36,Coffin 2020 (mirtazapine),Coffin 2020 (mirtazapine),Coffin 2020,Partners,No. male partners,Week 12,12,0,0.011678570268911337,ratio_text->SMD
+37,Coffin 2020 (mirtazapine),Coffin 2020 (mirtazapine),Coffin 2020,Partners,No. male partners,Week 24,24,-0.28842284556991243,0.02070546278706003,ratio_text->SMD
+38,Coffin 2020 (mirtazapine),Coffin 2020 (mirtazapine),Coffin 2020,Partners,No. male partners,Week 36,36,-0.06652241376135261,0.02231996301422851,ratio_text->SMD
+50,Santos 2014 (PCC),Santos 2014 (PCC),Santos 2014,Substance,Any methamphetamine,6-month,24,-0.18069421577278355,0.037079863898849645,ratio_text->SMD
+53,Santos 2014 (PCC),Santos 2014 (PCC),Santos 2014,CAS,No. UAI events w/ meth,6-month,24,-0.7409601307256549,0.10886261281887194,ratio_text->SMD
+122,Schnall 2022,Schnall 2022,Schnall 2022,Substance,Sex acts under the influence of substances,3-month,12,-0.05193682374879169,0.04925203042059924,ratio_text->SMD
+123,Schnall 2022,Schnall 2022,Schnall 2022,Substance,Sex acts under the influence of substances,6-month,24,-0.24575979074692542,0.05381787204181701,ratio_text->SMD
+124,Schnall 2022,Schnall 2022,Schnall 2022,Substance,Sex acts under the influence of substances,9-month,36,0.22693388384407612,0.04510563956597442,ratio_text->SMD
+125,Schnall 2022,Schnall 2022,Schnall 2022,Partners,No. of sex partners,3-month,12,0.08173479069221533,0.015788885963951935,ratio_text->SMD
+126,Schnall 2022,Schnall 2022,Schnall 2022,Partners,No. of sex partners,6-month,24,-0.0055344831202736875,0.015765905638729594,ratio_text->SMD
+127,Schnall 2022,Schnall 2022,Schnall 2022,Partners,No. of sex partners,9-month,36,0.1003978890296263,0.015997352337517298,ratio_text->SMD

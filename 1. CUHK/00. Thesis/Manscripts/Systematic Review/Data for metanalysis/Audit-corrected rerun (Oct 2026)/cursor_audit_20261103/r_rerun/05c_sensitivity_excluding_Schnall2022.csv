@@ -1,0 +1,7 @@
+model,analysis,k,g,ci_lower,ci_upper,p_value,I2_pct
+Substance_efficacy,Excluding Schnall 2022 (adolescent sample),18,-0.179,-0.38,0.021,0.0763,61.7
+Substance_durability,Excluding Schnall 2022 (adolescent sample),18,-0.216,-0.43,-0.002,0.0484,68.2
+CAS_efficacy,Excluding Schnall 2022 (adolescent sample),11,-0.048,-0.262,0.166,0.627,30.7
+CAS_durability,Excluding Schnall 2022 (adolescent sample),11,-0.222,-0.491,0.047,0.0961,46.1
+Partners_efficacy,Excluding Schnall 2022 (adolescent sample),7,-0.133,-0.33,0.064,0.15,18.9
+Partners_durability,Excluding Schnall 2022 (adolescent sample),7,-0.14,-0.262,-0.017,0.0318,0

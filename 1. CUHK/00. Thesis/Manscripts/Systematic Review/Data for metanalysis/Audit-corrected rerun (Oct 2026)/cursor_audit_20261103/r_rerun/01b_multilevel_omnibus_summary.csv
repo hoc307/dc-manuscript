@@ -1,0 +1,4 @@
+outcome,k_effects,k_studies,g,ci_lower,ci_upper,p_value,cr2_ci_lower,cr2_ci_upper,cr2_df,cr2_p,sigma2_between,sigma2_within,I2_total_pct,I2_between_pct,PI_lower,PI_upper
+Substance/chemsex use,44,19,-0.193,-0.363,-0.022,0.0265,-0.376,-0.01,17.2,0.04,0.1085,0,72.7,72.7,-0.912,0.526
+Condomless anal sex (CAS),26,12,-0.174,-0.371,0.023,0.0842,-0.4,0.052,9.2,0.117,0.0756,0,73.7,73.7,-0.826,0.478
+Number of sexual partners,17,8,-0.118,-0.244,0.009,0.0682,-0.288,0.052,4.6,0.132,0.0117,0,27,27,-0.426,0.191
