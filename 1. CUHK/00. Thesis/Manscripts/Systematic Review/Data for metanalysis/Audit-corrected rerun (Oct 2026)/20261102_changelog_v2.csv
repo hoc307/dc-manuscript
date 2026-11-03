@@ -1,0 +1,24 @@
+date,effect_id,csv_row,mod_key,field,old,new,source,reason
+2026-11-02,3,4,Choi 2023,n_int,27.0,7,"Choi 2023 Table 2 p8-9, footnote l",CAS during chemsex at follow-up: intervention 6/7 (85.7%); 27 was the baseline chemsex count
+2026-11-02,3,4,Choi 2023,n_total_int,27.0,7,"Choi 2023 Table 2 p8-9, footnote l",as above
+2026-11-02,3,4,Choi 2023,reported_effect,adj OR 2.76 (0.23–32.83) p=.41,group x time OR 2.76 (0.23-32.83) p=.41 (subgroup who had chemsex at follow-up: n=31),Choi 2023 Table 2 p9,label as group-by-time interaction; conditional subgroup
+2026-11-02,7,8,Colfax 2011,n_int,27.0,30,Colfax 2011 Abstract; Table 2 p6,baseline denominator 30/30 (27 is week-12 n)
+2026-11-02,7,8,Colfax 2011,n_ctrl,27.0,30,Colfax 2011 Abstract; Table 2 p6,as above
+2026-11-02,19,20,Coffin 2018 (XR-NTX),event_int,49.0,38,Coffin 2018 Text p4; Table 2 p6,events had been copied from n (38/49 = 78%)
+2026-11-02,19,20,Coffin 2018 (XR-NTX),event_ctrl,50.0,37,Coffin 2018 Text p4; Table 2 p6,events had been copied from n (37/50 = 74%)
+2026-11-02,118,119,Schnall 2022,sample_size,763 (320 int / 339 ctrl),763 (382 int / 381 ctrl),Schnall 2022 Abstract; Fig 1 p6,randomized arms; 320/339 were 3-month completers
+2026-11-02,119,120,Schnall 2022,sample_size,763 (320 int / 339 ctrl),763 (382 int / 381 ctrl),Schnall 2022 Abstract; Fig 1 p6,randomized arms; 320/339 were 3-month completers
+2026-11-02,120,121,Schnall 2022,sample_size,763 (320 int / 339 ctrl),763 (382 int / 381 ctrl),Schnall 2022 Abstract; Fig 1 p6,randomized arms; 320/339 were 3-month completers
+2026-11-02,121,122,Schnall 2022,sample_size,763 (320 int / 339 ctrl),763 (382 int / 381 ctrl),Schnall 2022 Abstract; Fig 1 p6,randomized arms; 320/339 were 3-month completers
+2026-11-02,122,123,Schnall 2022,sample_size,763 (320 int / 339 ctrl),763 (382 int / 381 ctrl),Schnall 2022 Abstract; Fig 1 p6,randomized arms; 320/339 were 3-month completers
+2026-11-02,123,124,Schnall 2022,sample_size,763 (320 int / 339 ctrl),763 (382 int / 381 ctrl),Schnall 2022 Abstract; Fig 1 p6,randomized arms; 320/339 were 3-month completers
+2026-11-02,124,125,Schnall 2022,sample_size,763 (320 int / 339 ctrl),763 (382 int / 381 ctrl),Schnall 2022 Abstract; Fig 1 p6,randomized arms; 320/339 were 3-month completers
+2026-11-02,125,126,Schnall 2022,sample_size,763 (320 int / 339 ctrl),763 (382 int / 381 ctrl),Schnall 2022 Abstract; Fig 1 p6,randomized arms; 320/339 were 3-month completers
+2026-11-02,126,127,Schnall 2022,sample_size,763 (320 int / 339 ctrl),763 (382 int / 381 ctrl),Schnall 2022 Abstract; Fig 1 p6,randomized arms; 320/339 were 3-month completers
+2026-11-02,127,128,Schnall 2022,sample_size,763 (320 int / 339 ctrl),763 (382 int / 381 ctrl),Schnall 2022 Abstract; Fig 1 p6,randomized arms; 320/339 were 3-month completers
+2026-11-02,84,85,Parsons 2018,reported_effect,"Text (Table 7 LGC model, n=187): MI+CBT intervention produced significantly greater reductions in condomless anal sex probability compared to Education condition (profiles differ by IMB class; see Table 7 for coefficients)","Table 7 LGC (n=187): treatment condition intercept B=0.50 (SE 0.76), slope B=0.05 (SE 0.25), both n.s.; only IMB global-barriers class significant",Parsons 2018 Table 7 p9,previous text wrongly stated a significant MI+CBT effect on CAS
+2026-11-02,all Banbury rows,,Banbury 2023,study_label,Banbury 2023,Banbury 2024,Banbury 2024 p1 (issue year 2024),harmonise with manuscript and reference list
+2026-11-03,all Choi rows,,Choi 2023,hiv_status,100% HIV-negative (self-reported; HIV-positive at baseline excluded from analysis — line 500: 'Participants who reported being HIV-positive at the baseline assessment were excluded from the analysis'),NR/mixed (eligibility unrestricted re HIV serostatus; Table 1 no HIV column; footnote j excludes HIV+ only from HIV-testing analysis),choi_et_al_2023.txt eligibility ~L179-182; Table 1 (no serostatus); footnote j ~L500; independent audit 20261103,Not 100% HIV-negative; eligibility unrestricted; footnote j is HIV-testing only
+2026-11-03,all Choi rows,,Choi 2023,hiv_status_cat,HIV- or unknown only,Mixed,choi_et_al_2023.txt eligibility unrestricted; independent audit 20261103,Sample not HIV-/unknown-restricted; feeds HIV subgroup models
+2026-11-03,20,21,Coffin 2018 (XR-NTX),mean_int,47.0,70.0,Coffin_2017.txt Abstract; Results week-12 % XRNTX 78→70; independent audit 20261103,"mean_int was completer n=47, not week-12 positivity %; excluded from pooling"
+2026-11-03,all Santos 2016 rows,,Santos 2016,hiv_status,"mixed; Table 1: 40% HIV+ overall (12/30), Naltrexone 33.3% (5/15), Placebo 46.7% (7/15)","mixed; Table 1: 40% HIV+ overall (12/30), Placebo 5 (33.3%), Naltrexone 7 (46.7%)",Santos_2016.txt Table 1 L294-309 (Placebo|Naltrexone); independent audit 20261103,"Arm labels swapped; Placebo 5 (33.3%), Naltrexone 7 (46.7%)"
