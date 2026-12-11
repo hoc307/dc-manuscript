@@ -25,3 +25,18 @@
 **Reason.** JAMA Psychiatry / JAMA Network Instructions for Authors ask for absolute differences with 95% CIs in the outcome’s units for continuous scales; SD/SMD is secondary when a single instrument is used. Doug requested JAMA-typical reporting (2026-12-12).
 
 **Code.** `paper1-psychiatric-disparities.R`: `svyglm` / LMM / MI / sensitivity CES-D models use `cesd`; Figures 1–3 and `Table2_jama.csv` use points / percentage points; `eTable_cesd_gaps_smd.csv` holds SMDs.
+
+## 2026-12-12 — Code audit fixes (docs/code_audit_2026-12-12.md)
+
+- **Nativity:** H1GI11 code 7 (legitimate skip: lived at current address since birth) is now coded as born in the US. Previously it was NA, which dropped about 1,000 persons from the IPW and analytic sample.
+- **Parental education:** codes 10 (never went to school) → lowest category and 11 (level unknown) → NA, applied before taking the maximum across parents.
+- **Wave IV drug use:** now past-30-day marijuana (H4TO71) or favorite other drug (H4TO99), replacing the lifetime "ever used" checklist (H4TO65B–E, kept as `drug_ever_w4`, unused).
+- **CES-D:** Doug's 03:02 change to a 3-item harmonized score (blues, depressed, sad) at every wave already resolves the item-count mismatch.
+- Backup of the pre-fix (03:02) script: paper1-psychiatric-disparities_backup_2026-12-12_0302.R.
+
+## 2026-12-12 — Remaining audit items
+
+- **Retention IPW (item 8):** the model now includes Wave I race and ethnicity, parental education, family structure, nativity, same-sex attraction, suicidal ideation and CES-D. Missing values get a "missing" level, or a 0 plus an indicator for CES-D, so every Wave I respondent receives a weight. The weight distribution, including how many probabilities were truncated at 0.05 and 0.95, is written to `tables/etable_retention_weight_summary.csv`.
+- **Time-varying identity sensitivity (item 7):** this analysis now builds its survey design on the full frame and then subsets, like the other sensitivity analyses.
+- **Refusals in binge drinking and drug use (item 5):** not fixable. The ICPSR .rda files store refusals, don't-knows and legitimate skips alike as NA. Refusals are about 0.1–0.3% of cases; disclose in Limitations or eTable 1.
+- Backup before these edits: paper1-psychiatric-disparities_backup_2026-12-12_prefix2.R.

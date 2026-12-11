@@ -46,7 +46,7 @@
 # JAMA presentation (2026-12-12; Doug request)
 #   Primary CES-D estimands in harmonized sum points (not SD / unlabeled β).
 #   Binary gaps in percentage points. Table1_jama / Table2_jama formatted
-#   “estimate (95% CI, lo to hi)”. Figures use theme_jama (Age, y; units; A/B).
+#   "estimate (95% CI, lo to hi)". Figures use theme_jama (Age, y; units; A/B).
 #   Optional eTable SMD = points / Wave IV SD.
 #
 # Disclosure
@@ -115,7 +115,7 @@ if (file.exists(LOCK_FILE)) {
 }
 writeLines(c(as.character(Sys.getpid()), format(Sys.time(), tz = "UTC")), LOCK_FILE)
 on.exit({
-  if (file.exists(LOCK_FILE)) unlink(LOCK_FILE)
+  unlink(LOCK_FILE, force = TRUE)
 }, add = TRUE)
 
 # Fresh outputs for this run (Sourcery #9): clear prior tables/figures so stale
@@ -136,7 +136,7 @@ writeLines(
 ## 1. Packages -----------------------------------------------------------------
 
 needed <- c(
-  "survey", "srvyr", "tidyverse", "haven", "mice", "mitools", "lme4",
+  "survey", "srvyr", "tidyverse", "forcats", "haven", "mice", "mitools", "lme4",
   "splines", "marginaleffects", "sandwich", "lmtest", "patchwork"
 )
 for (pkg in needed) {
@@ -429,7 +429,7 @@ drug_window_label <- function(wave) {
   dplyr::case_when(
     wave %in% c(1L, 2L) ~ "past_30d_illicit",
     wave == 3L ~ "past_year_or_since_1995",
-    wave == 4L ~ "checklist_past_use",
+    wave == 4L ~ "past_30d_mj_or_favorite_drug",
     wave %in% c(5L, 6L) ~ "past_30d_plus_nonmedical_rx",
     TRUE ~ NA_character_
   )
@@ -620,7 +620,9 @@ w1 <- w1_full |>
     race_n = to_na_codes(H1GI6C, c(6, 8, 9)),
     race_a = to_na_codes(H1GI6D, c(6, 8, 9)),
     race_o = to_na_codes(H1GI6E, c(6, 8, 9)),
-    born_us = to_na_codes(H1GI11, c(6, 7, 8, 9)),
+    # AUDIT FIX 1 (2026-12-12): code 7 = legitimate skip because respondent lived at
+    # current address since birth -> born in the US. Keep 7; recoded in cov_w1.
+    born_us = to_na_codes(H1GI11, c(6, 8, 9)),
     mom_ed = to_na_codes(H1RM1, c(96, 97, 98, 99)),
     dad_ed = to_na_codes(H1RF1, c(96, 97, 98, 99)),
     # parent questionnaire education (respondent parent) — optional
@@ -797,6 +799,9 @@ w4 <- load_icpsr_rda("0022") |> upper_names() |>
     cocaine = to_na_codes(H4TO65C, c(6, 8, 9)),
     meth = to_na_codes(H4TO65D, c(6, 8, 9)),
     other_illicit = to_na_codes(H4TO65E, c(6, 8, 9)),
+    # AUDIT FIX 4: past-30-day items (97 = legitimate skip, never-users -> 0 below)
+    mj_30_w4 = to_na_codes(H4TO71, c(96, 97, 98, 99)),
+    favdrug_30_w4 = to_na_codes(H4TO99, c(96, 97, 98, 99)),
     dx_dep = to_na_codes(H4ID5H, c(6, 8, 9)),
     dx_anx = to_na_codes(H4ID5J, c(6, 8, 9)) # anxiety or panic disorder
   ) |>
@@ -812,8 +817,15 @@ w4 <- load_icpsr_rda("0022") |> upper_names() |>
     cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 0),
+    # AUDIT NOTE 5: the ICPSR .rda files store refused/don't know and legitimate
+    # skips (non-drinkers) alike as NA, so NA -> 0 also codes the few refusals as
+    # "no" (W1 H1TO17: 16 of 6,504; W4 H4TO37: 8 refused). Disclosed, not fixable here.
     binge_bin = as.integer(!is.na(binge_days) & binge_days >= 1),
-    drug_bin = any_yes(mj, cocaine, meth, other_illicit),
+    # AUDIT FIX 4: past-30-day marijuana or favorite other drug, not the lifetime
+    # 'ever used' checklist (H4TO65B-E), to match recent windows at other waves.
+    drug_bin = as.integer((!is.na(mj_30_w4) & mj_30_w4 > 0) |
+      (!is.na(favdrug_30_w4) & favdrug_30_w4 > 0)),
+    drug_ever_w4 = any_yes(mj, cocaine, meth, other_illicit), # lifetime; not used in models
     binge_4 = NA_real_,
     binge_5 = NA_real_,
     dx_dep_bin = as.integer(dx_dep == 1),
@@ -1119,6 +1131,13 @@ so_master <- dplyr::bind_rows(
   ) |>
   assert_unique_aid("so_master")
 
+fix_ped <- function(x) {
+  x <- ah_num(x)
+  x[x %in% 10] <- 1
+  x[x %in% 11] <- NA_real_
+  x
+}
+
 ## 8. Wave I covariates (time-invariant) ---------------------------------------
 
 cov_w1 <- w1 |>
@@ -1132,7 +1151,9 @@ cov_w1 <- w1 |>
       race_w == 1 & race_b == 0 & race_a == 0 & race_n == 0 & hispanic == 0 ~ "white",
       TRUE ~ "other_multiracial"
     )),
-    parent_ed = pmax(mom_ed, dad_ed, pa12, na.rm = TRUE),
+    # AUDIT FIX 2: 10 = never went to school (-> 1, lowest), 11 = level unknown (-> NA)
+    # before pmax, otherwise these top codes override valid reports.
+    parent_ed = pmax(fix_ped(mom_ed), fix_ped(dad_ed), fix_ped(pa12), na.rm = TRUE),
     parent_ed = if_else(is.infinite(parent_ed), NA_real_, parent_ed),
     # Collapsed parental education
     parent_ed_cat = factor(case_when(
@@ -1142,7 +1163,7 @@ cov_w1 <- w1 |>
       parent_ed %in% 8:9 ~ "college_plus",
       TRUE ~ NA_character_
     ), levels = c("lt_hs", "hs_ged_vocational", "some_college", "college_plus")),
-    nativity_us = as.integer(born_us == 1)
+    nativity_us = dplyr::case_when(born_us %in% c(1, 7) ~ 1L, born_us == 0 ~ 0L, TRUE ~ NA_integer_)
   ) |>
   left_join(fam_w1 |> select(AID, family_structure, has_bio_mom, has_bio_dad), by = "AID")
 
@@ -1197,14 +1218,32 @@ ret_dat <- cov_w1 |>
   assert_unique_aid("cov_w1") |>
   left_join(so_master |> select(AID, ssa_w1, has_adult_so), by = "AID") |>
   left_join(assert_unique_aid(w1_w, "w1_w"), by = "AID") |>
-  mutate(retained_adult = as.integer(!is.na(has_adult_so) & has_adult_so)) |>
+  left_join(
+    assert_unique_aid(w1 |> select(AID, cesd_w1 = cesd, sui_ideation_w1 = sui_ideation_bin), "w1 ret"),
+    by = "AID"
+  ) |>
+  mutate(
+    retained_adult = as.integer(!is.na(has_adult_so) & has_adult_so),
+    # AUDIT FIX 7 (2026-12-12): richer retention model with missing-indicator
+    # levels, so persons with incomplete Wave I covariates still receive an IPW
+    # (previously NA -> silently dropped from the analytic sample).
+    ret_race = forcats::fct_na_value_to_level(factor(race_eth), "missing"),
+    ret_ped = forcats::fct_na_value_to_level(factor(parent_ed_cat), "missing"),
+    ret_fam = forcats::fct_na_value_to_level(factor(family_structure), "missing"),
+    ret_nat = forcats::fct_na_value_to_level(factor(nativity_us), "missing"),
+    ret_ssa = forcats::fct_na_value_to_level(factor(ssa_w1), "missing"),
+    ret_si = forcats::fct_na_value_to_level(factor(sui_ideation_w1), "missing"),
+    ret_cesd_miss = as.integer(is.na(cesd_w1)),
+    ret_cesd = if_else(is.na(cesd_w1), 0, cesd_w1)
+  ) |>
   assert_unique_aid("ret_dat")
 
 # Fit retention model on cases with GSWGT1 (complete-ish covariates)
 ret_fit_dat <- ret_dat |>
   filter(!is.na(GSWGT1), GSWGT1 > 0, !is.na(retained_adult), !is.na(sex))
 ret_fit <- glm(
-  retained_adult ~ sex + race_eth + parent_ed_cat + nativity_us + ssa_w1,
+  retained_adult ~ sex + ret_race + ret_ped + ret_fam + ret_nat + ret_ssa +
+    ret_si + ret_cesd + ret_cesd_miss,
   data = ret_fit_dat,
   family = quasibinomial(),
   weights = GSWGT1
@@ -1212,6 +1251,21 @@ ret_fit <- glm(
 ret_dat$p_ret <- as.numeric(predict(ret_fit, newdata = ret_dat, type = "response"))
 ret_dat$p_ret <- pmin(pmax(ret_dat$p_ret, 0.05), 0.95)
 ret_dat$ret_ipw <- ifelse(ret_dat$retained_adult == 1, 1 / ret_dat$p_ret, NA_real_)
+# Report the retention-weight distribution (Supplement; truncation at p = 0.05-0.95)
+ret_p_raw <- as.numeric(predict(ret_fit, newdata = ret_dat, type = "response"))
+ret_wt_summary <- ret_dat |>
+  mutate(p_ret_raw = ret_p_raw) |>
+  filter(retained_adult == 1, !is.na(GSWGT1)) |>
+  summarise(
+    n_persons = n(),
+    n_p_truncated_low = sum(p_ret_raw < 0.05, na.rm = TRUE),
+    n_p_truncated_high = sum(p_ret_raw > 0.95, na.rm = TRUE),
+    ipw_min = min(ret_ipw, na.rm = TRUE), ipw_p50 = median(ret_ipw, na.rm = TRUE),
+    ipw_p99 = quantile(ret_ipw, 0.99, na.rm = TRUE), ipw_max = max(ret_ipw, na.rm = TRUE),
+    final_wt_p50 = median(GSWGT1 * ret_ipw, na.rm = TRUE),
+    final_wt_max_over_median = max(GSWGT1 * ret_ipw, na.rm = TRUE) / median(GSWGT1 * ret_ipw, na.rm = TRUE)
+  )
+write_csv(ret_wt_summary, file.path(OUT_DIR, "tables", "etable_retention_weight_summary.csv"))
 
 stacked <- stacked |>
   left_join(ret_dat |> select(AID, ret_ipw, retained_adult), by = "AID") |>
@@ -2759,8 +2813,9 @@ export_sens_cesd <- function(tag, design_sub = NULL, dat_sub = NULL,
     dat_for_knots <- full_dat |> filter(.sens_keep == 1L)
   } else {
     full_dat <- dat_sub
-    full_dat$.sens_keep <- 1L
-    dat_for_knots <- full_dat
+    if (!".sens_keep" %in% names(full_dat)) full_dat$.sens_keep <- 1L
+    full_dat$.sens_keep <- as.integer(full_dat$.sens_keep %in% 1L)
+    dat_for_knots <- full_dat |> filter(.sens_keep == 1L)
   }
   age_ok_s <- dat_for_knots$age[is.finite(dat_for_knots$age)]
   if (length(age_ok_s) < 50L) {
@@ -3033,21 +3088,21 @@ if (isTRUE(RUN_SENSITIVITY)) {
 
   # (f) Time-varying SO identity (W3–VI; rebuild so_group from so_group_tv)
   message("Sensitivity: time-varying SO identity...")
+  # AUDIT FIX 7b: keep the FULL design frame and flag the subpopulation, so
+  # export_sens_cesd() builds svydesign on all PSUs and then subsets.
   stacked_tv <- des_all$variables |>
-    filter(
-      analytic == 1L,
-      !is.na(so_group_tv),
-      as.character(so_group_tv) != "not_attracted",
-      wave %in% 3:6
-    ) |>
     mutate(
+      .sens_keep = as.integer(
+        analytic == 1L & !is.na(so_group_tv) &
+          as.character(so_group_tv) != "not_attracted" & wave %in% 3:6
+      ),
       so_group = droplevels(factor(
         as.character(so_group_tv),
         levels = c("het", "mostly_het", "sm", "discordant_het")
       )),
       so_label = label_so(so_group)
     )
-  if (nrow(stacked_tv) > 100L) {
+  if (sum(stacked_tv$.sens_keep) > 100L) {
     export_sens_cesd(
       "so_tv", dat_sub = stacked_tv, weight_var = "analysis_weight",
       title_extra = "; time-varying identity at each wave"
