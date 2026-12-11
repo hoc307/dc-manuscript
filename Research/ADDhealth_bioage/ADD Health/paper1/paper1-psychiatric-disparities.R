@@ -86,15 +86,51 @@ options(survey.lonely.psu = "adjust", warn = 1)
 
 # MI and sensitivity toggles
 # Manuscript default: PAPER1_MI_M=20. Faster smoke: PAPER1_SMOKE=1 (MI_M=3).
-PAPER1_SMOKE <- Sys.getenv("PAPER1_SMOKE", unset = "0") %in% c("1", "TRUE", "true")
-RUN_MI <- as.logical(as.integer(Sys.getenv("PAPER1_RUN_MI", "1")))
+parse_env_bool <- function(name, default = "1") {
+  raw <- Sys.getenv(name, unset = default)
+  v <- tolower(trimws(as.character(raw)))
+  if (v %in% c("1", "true", "t", "yes", "y")) return(TRUE)
+  if (v %in% c("0", "false", "f", "no", "n", "")) return(FALSE)
+  stop("Unrecognized boolean for ", name, ": '", raw, "'. Use 1/0 or true/false.")
+}
+PAPER1_SMOKE <- parse_env_bool("PAPER1_SMOKE", "0")
+RUN_MI <- parse_env_bool("PAPER1_RUN_MI", "1")
 MI_M_default <- if (isTRUE(PAPER1_SMOKE)) "3" else "20"
 MI_M <- as.integer(Sys.getenv("PAPER1_MI_M", unset = MI_M_default))
-RUN_SENSITIVITY <- as.logical(as.integer(Sys.getenv("PAPER1_RUN_SENS", "1")))
+if (is.na(MI_M) || MI_M < 1L) stop("PAPER1_MI_M must be a positive integer")
+RUN_SENSITIVITY <- parse_env_bool("PAPER1_RUN_SENS", "1")
 message(
   "Toggles: PAPER1_SMOKE=", PAPER1_SMOKE,
   " RUN_MI=", RUN_MI, " MI_M=", MI_M,
   " RUN_SENSITIVITY=", RUN_SENSITIVITY
+)
+
+# Prevent concurrent writers to the same ADDHEALTH_OUT (Sourcery #10)
+LOCK_FILE <- file.path(OUT_DIR, ".paper1_run.lock")
+if (file.exists(LOCK_FILE)) {
+  stop(
+    "Another Paper 1 run appears active (lock: ", LOCK_FILE, "). ",
+    "Delete the lock if stale, or set ADDHEALTH_OUT to a different folder."
+  )
+}
+writeLines(c(as.character(Sys.getpid()), format(Sys.time(), tz = "UTC")), LOCK_FILE)
+on.exit({
+  if (file.exists(LOCK_FILE)) unlink(LOCK_FILE)
+}, add = TRUE)
+
+# Fresh outputs for this run (Sourcery #9): clear prior tables/figures so stale
+# artifacts cannot look like the current run.
+unlink(list.files(file.path(OUT_DIR, "tables"), full.names = TRUE))
+unlink(list.files(file.path(OUT_DIR, "figures"), full.names = TRUE))
+writeLines(
+  c(
+    paste0("run_started=", format(Sys.time(), tz = "Asia/Hong_Kong")),
+    paste0("pid=", Sys.getpid()),
+    paste0("MI_M=", MI_M),
+    paste0("RUN_MI=", RUN_MI),
+    paste0("RUN_SENSITIVITY=", RUN_SENSITIVITY)
+  ),
+  file.path(OUT_DIR, "tables", "run_stamp.txt")
 )
 
 ## 1. Packages -----------------------------------------------------------------
@@ -222,6 +258,14 @@ sum_cesd <- function(..., max_miss = 1L) {
   # if all missing, NA
   s[n_miss == ncol(M)] <- NA_real_
   s
+}
+
+# Harmonized CES-D for trajectories: ONLY items asked at every Wave I–VI
+# (blues, depressed, sad; each 0–3 → sum 0–9). Happy/enjoyed and worth are
+# retained as auxiliaries but must NOT enter the primary score (W3/W4 lack the
+# same 5-item set; Sourcery high finding).
+cesd_harmonized_3 <- function(c_blues, c_dep, c_sad, max_miss = 1L) {
+  sum_cesd(c_blues, c_dep, c_sad, max_miss = max_miss)
 }
 
 suppress_small_cells <- function(tab, n_col = "n_unw", threshold = 10L,
@@ -592,7 +636,7 @@ w1 <- w1_full |>
       (IYEAR + coalesce(IMONTH, 6) / 12) - (birth_year_full + coalesce(birth_m, 6) / 12),
       NA_real_
     ),
-    cesd = sum_cesd(c_blues, c_dep, reverse_03(c_happy), c_sad, c_worth, max_miss = 1L),
+    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 0),
     binge_bin = as.integer(!is.na(binge_freq) & binge_freq >= 1 & binge_freq <= 6),
@@ -638,7 +682,7 @@ w2 <- load_icpsr_rda("0005") |> upper_names() |>
     wave = 2L,
     mode = NA_character_,
     age = age_pre,
-    cesd = sum_cesd(c_blues, c_dep, reverse_03(c_happy), c_sad, c_worth, max_miss = 1L),
+    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 0),
     binge_bin = as.integer(!is.na(binge_freq) & binge_freq >= 1 & binge_freq <= 6),
@@ -706,7 +750,7 @@ w3 <- load_icpsr_rda("0008") |> upper_names() |>
     wave = 3L,
     mode = NA_character_,
     age = age_pre,
-    cesd = sum_cesd(c_blues, c_dep, reverse_03(c_happy), c_sad, max_miss = 1L),
+    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 0),
     binge_bin = as.integer(!is.na(binge_freq) & binge_freq >= 1 & binge_freq <= 6),
@@ -765,7 +809,7 @@ w4 <- load_icpsr_rda("0022") |> upper_names() |>
       (IYEAR + coalesce(IMONTH, 6) / 12) - (birth_year_full + coalesce(birth_m, 6) / 12),
       NA_real_
     ),
-    cesd = sum_cesd(c_blues, c_dep, reverse_03(c_happy), c_sad, max_miss = 1L),
+    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 0),
     binge_bin = as.integer(!is.na(binge_days) & binge_days >= 1),
@@ -823,7 +867,7 @@ w5 <- load_icpsr_rda("0032") |> upper_names() |>
       (IYEAR + coalesce(IMONTH, 6) / 12) - (full_year(birth_y) + coalesce(birth_m, 6) / 12),
       NA_real_
     ),
-    cesd = sum_cesd(c_blues, c_dep, reverse_03(c_happy), c_sad, c_worth, max_miss = 1L),
+    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     # W5 attempt codes: 1 = none, 2 = once, 3–4 = more
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 1),
@@ -886,7 +930,7 @@ w6 <- load_icpsr_rda("0043") |> upper_names() |>
       IYEAR + 0.5 - full_year(birth_y),
       NA_real_
     ),
-    cesd = sum_cesd(c_blues, c_dep, reverse_03(c_happy), c_sad, c_worth, max_miss = 1L),
+    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     # W6 attempt codes: 1 = none, 2 = once, 3 = two or more
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 1),
@@ -976,11 +1020,23 @@ ssa_w1_df <- w1 |>
     )
   )
 
-# Primary SO from Wave IV; fall back to W5/W6/W3 if W4 missing (still require
-# a valid adult identity for analytic sample, per plan)
+# Primary SO from Wave IV; fall back to W5/W6 (eligibility). Wave III identity
+# is available for time-varying sensitivity only — not for analytic eligibility.
 assert_unique_aid <- function(df, label) {
   if (anyDuplicated(df$AID)) stop("Duplicate AID in ", label)
-  invisible(df)
+  df
+}
+
+# 1 if any positive among observed; 0 if ≥1 observed and none positive; else NA
+flag_any_observed <- function(...) {
+  M <- cbind(...)
+  if (is.null(dim(M))) M <- matrix(M, ncol = 1L)
+  has_obs <- rowSums(!is.na(M)) > 0
+  has_pos <- rowSums(M == 1, na.rm = TRUE) > 0
+  out <- rep(NA_integer_, nrow(M))
+  out[has_obs & has_pos] <- 1L
+  out[has_obs & !has_pos] <- 0L
+  out
 }
 
 # Helper: mark discordant among 100% het when same-sex attraction or partners
@@ -995,61 +1051,70 @@ apply_discordant <- function(so_raw, sex_num, ssa_w1, ssa_adult, ssp_adult) {
   factor(g, levels = c("het", "mostly_het", "sm", "not_attracted", "discordant_het"))
 }
 
-so_master <- w4 |>
-  select(AID, so_w4, attr_f_w4, attr_m_w4, n_male_ptnr_w4, n_female_ptnr_w4) |>
-  assert_unique_aid("w4") |>
-  left_join(
+# Union of identity-wave AIDs so W5/W6/W3-only respondents are not dropped
+so_master <- dplyr::bind_rows(
+  w4 |> dplyr::select(AID),
+  w5 |> dplyr::select(AID),
+  w6 |> dplyr::select(AID),
+  w3 |> dplyr::select(AID)
+) |>
+  dplyr::distinct(AID) |>
+  assert_unique_aid("so id union") |>
+  dplyr::left_join(
     assert_unique_aid(
-      w5 |> select(AID, so_w5, attr_f_w5, attr_m_w5, n_male_ptnr_w5, n_female_ptnr_w5),
+      w4 |> dplyr::select(AID, so_w4, attr_f_w4, attr_m_w4, n_male_ptnr_w4, n_female_ptnr_w4),
+      "w4 so"
+    ),
+    by = "AID"
+  ) |>
+  dplyr::left_join(
+    assert_unique_aid(
+      w5 |> dplyr::select(AID, so_w5, attr_f_w5, attr_m_w5, n_male_ptnr_w5, n_female_ptnr_w5),
       "w5 so"
     ),
     by = "AID"
   ) |>
-  left_join(
+  dplyr::left_join(
     assert_unique_aid(
-      w6 |> select(AID, so_w6, attr_f_w6, attr_m_w6, n_male_ptnr_w6, n_female_ptnr_w6),
+      w6 |> dplyr::select(AID, so_w6, attr_f_w6, attr_m_w6, n_male_ptnr_w6, n_female_ptnr_w6),
       "w6 so"
     ),
     by = "AID"
   ) |>
-  left_join(
-    assert_unique_aid(w3 |> select(AID, so_w3, attr_f_w3, attr_m_w3), "w3 so"),
+  dplyr::left_join(
+    assert_unique_aid(w3 |> dplyr::select(AID, so_w3, attr_f_w3, attr_m_w3), "w3 so"),
     by = "AID"
   ) |>
-  left_join(assert_unique_aid(ssa_w1_df, "ssa_w1"), by = "AID") |>
-  mutate(
-    so_raw_primary = coalesce(so_w4, so_w5, so_w6, so_w3),
-    # Adult same-sex attraction (any adult wave)
-    ssa_adult = case_when(
-      sex_w1 == 1L & (
-        attr_m_w3 == 1 | attr_m_w4 == 1 | attr_m_w5 == 1 | attr_m_w6 == 1
-      ) ~ 1L,
-      sex_w1 == 2L & (
-        attr_f_w3 == 1 | attr_f_w4 == 1 | attr_f_w5 == 1 | attr_f_w6 == 1
-      ) ~ 1L,
-      sex_w1 %in% c(1L, 2L) ~ 0L,
+  dplyr::left_join(assert_unique_aid(ssa_w1_df, "ssa_w1"), by = "AID") |>
+  dplyr::mutate(
+    # Eligibility / primary exposure: Waves IV–VI only (not Wave III alone)
+    so_raw_primary = dplyr::coalesce(so_w4, so_w5, so_w6),
+    has_adult_so = as.integer(!is.na(so_raw_primary)),
+    # Adult same-sex attraction: 0 only if observed and never positive
+    ssa_adult = dplyr::case_when(
+      sex_w1 == 1L ~ flag_any_observed(attr_m_w3, attr_m_w4, attr_m_w5, attr_m_w6),
+      sex_w1 == 2L ~ flag_any_observed(attr_f_w3, attr_f_w4, attr_f_w5, attr_f_w6),
       TRUE ~ NA_integer_
     ),
-    # Adult same-sex partners (W4/W5 lifetime; W6 past-12mo)
-    ssp_adult = case_when(
-      sex_w1 == 1L & (
-        (!is.na(n_male_ptnr_w4) & n_male_ptnr_w4 > 0) |
-          (!is.na(n_male_ptnr_w5) & n_male_ptnr_w5 > 0) |
-          (!is.na(n_male_ptnr_w6) & n_male_ptnr_w6 > 0)
-      ) ~ 1L,
-      sex_w1 == 2L & (
-        (!is.na(n_female_ptnr_w4) & n_female_ptnr_w4 > 0) |
-          (!is.na(n_female_ptnr_w5) & n_female_ptnr_w5 > 0) |
-          (!is.na(n_female_ptnr_w6) & n_female_ptnr_w6 > 0)
-      ) ~ 1L,
-      sex_w1 %in% c(1L, 2L) ~ 0L,
+    # Adult same-sex partners (W4/W5 lifetime; W6 past-12mo).
+    # Keep NA when the count was never observed (do not coerce missing → 0).
+    ssp_adult = dplyr::case_when(
+      sex_w1 == 1L ~ flag_any_observed(
+        dplyr::if_else(is.na(n_male_ptnr_w4), NA_integer_, as.integer(n_male_ptnr_w4 > 0)),
+        dplyr::if_else(is.na(n_male_ptnr_w5), NA_integer_, as.integer(n_male_ptnr_w5 > 0)),
+        dplyr::if_else(is.na(n_male_ptnr_w6), NA_integer_, as.integer(n_male_ptnr_w6 > 0))
+      ),
+      sex_w1 == 2L ~ flag_any_observed(
+        dplyr::if_else(is.na(n_female_ptnr_w4), NA_integer_, as.integer(n_female_ptnr_w4 > 0)),
+        dplyr::if_else(is.na(n_female_ptnr_w5), NA_integer_, as.integer(n_female_ptnr_w5 > 0)),
+        dplyr::if_else(is.na(n_female_ptnr_w6), NA_integer_, as.integer(n_female_ptnr_w6 > 0))
+      ),
       TRUE ~ NA_integer_
     ),
     # Plan: 100% het identity + same-sex attraction OR partners (W1 or adult)
     so_group = apply_discordant(
       so_raw_primary, sex_w1, ssa_w1, ssa_adult, ssp_adult
     ),
-    has_adult_so = !is.na(so_raw_primary),
     discordant_flag = as.integer(so_group == "discordant_het")
   ) |>
   assert_unique_aid("so_master")
@@ -1300,20 +1365,22 @@ des_w1$variables$race_eth_tab <- factor(
   ),
   levels = c("white", "black", "hispanic", "other_multiracial")
 )
-tab1_n <- des_w1$variables |>
+# Distinct respondents per sex × SO (disclosure gate for all Table 1 cells)
+tab1_n_raw <- des_w1$variables |>
   distinct(AID, sex, so_group) |>
-  count(sex, so_group, name = "n_unw") |>
-  suppress_small_cells()
+  count(sex, so_group, name = "n_persons")
+tab1_n <- tab1_n_raw |>
+  rename(n_unw = n_persons) |>
+  suppress_small_cells(n_col = "n_unw")
 tab1_vars <- c("race_eth_tab", "parent_ed_cat", "family_structure", "nativity_us")
 tab1_cat <- bind_rows(lapply(tab1_vars, function(v) {
   f <- as.formula(paste0("~", v))
   est <- tryCatch(
     survey::svyby(f, ~sex + so_group, des_w1, survey::svymean, na.rm = TRUE),
     error = function(e) {
-      warning("Table 1 svyby failed for ", v, ": ", e$message); NULL
+      stop("Table 1 svyby failed for ", v, ": ", conditionMessage(e))
     }
   )
-  if (is.null(est)) return(NULL)
   out <- as_tibble(est) |> mutate(
     variable = if (identical(v, "race_eth_tab")) "race_eth" else v,
     .before = 1
@@ -1322,14 +1389,28 @@ tab1_cat <- bind_rows(lapply(tab1_vars, function(v) {
   names(out) <- sub("race_eth_tab", "race_eth", names(out), fixed = TRUE)
   out
 }))
+# Suppress weighted estimates when the sex × SO cell has <10 persons
+if (nrow(tab1_cat) > 0L) {
+  tab1_cat <- tab1_cat |>
+    left_join(tab1_n_raw, by = c("sex", "so_group")) |>
+    suppress_small_cells(n_col = "n_persons")
+}
 tab1_age <- tryCatch({
   as_tibble(survey::svyby(~age, ~sex + so_group, des_w1, survey::svymean, na.rm = TRUE)) |>
-    mutate(variable = "age_w1")
-}, error = function(e) NULL)
+    mutate(variable = "age_w1") |>
+    left_join(tab1_n_raw, by = c("sex", "so_group")) |>
+    suppress_small_cells(n_col = "n_persons")
+}, error = function(e) {
+  stop("Table 1 age svyby failed: ", conditionMessage(e))
+})
 tab1_cesd <- tryCatch({
   as_tibble(survey::svyby(~cesd, ~sex + so_group, des_w1, survey::svymean, na.rm = TRUE)) |>
-    mutate(variable = "cesd_w1")
-}, error = function(e) NULL)
+    mutate(variable = "cesd_w1") |>
+    left_join(tab1_n_raw, by = c("sex", "so_group")) |>
+    suppress_small_cells(n_col = "n_persons")
+}, error = function(e) {
+  stop("Table 1 CES-D svyby failed: ", conditionMessage(e))
+})
 waves_obs <- stacked |>
   filter(analytic_person == 1L) |>
   group_by(AID, sex, so_group) |>
@@ -1362,7 +1443,11 @@ if (!is.null(tab1_age) && nrow(tab1_age) > 0L) {
       Level = "",
       Sex = sex_lab(sex),
       `Sexual orientation` = label_so(so_group),
-      Estimate = sprintf("%.1f (%.2f)", age, se)
+      Estimate = ifelse(
+        is.finite(as.numeric(age)) & is.finite(as.numeric(se)),
+        sprintf("%.1f (%.2f)", as.numeric(age), as.numeric(se)),
+        NA_character_
+      )
     )
 }
 if (!is.null(tab1_cesd) && nrow(tab1_cesd) > 0L) {
@@ -1372,7 +1457,11 @@ if (!is.null(tab1_cesd) && nrow(tab1_cesd) > 0L) {
       Level = "",
       Sex = sex_lab(sex),
       `Sexual orientation` = label_so(so_group),
-      Estimate = sprintf("%.2f (%.2f)", cesd, se)
+      Estimate = ifelse(
+        is.finite(as.numeric(cesd)) & is.finite(as.numeric(se)),
+        sprintf("%.2f (%.2f)", as.numeric(cesd), as.numeric(se)),
+        NA_character_
+      )
     )
 }
 # Categorical proportions from wide svyby output
@@ -1440,8 +1529,11 @@ disc_comp <- dat_an |>
     n_ssa_adult = sum(ssa_adult == 1L, na.rm = TRUE),
     n_ssp_adult = sum(ssp_adult == 1L, na.rm = TRUE),
     .by = sex
-  ) |>
-  suppress_small_cells(n_col = "n_discordant")
+  )
+# Suppress every reported count when that count is <10 (not only n_discordant)
+for (cn in c("n_discordant", "n_ssa_w1", "n_ssa_adult", "n_ssp_adult")) {
+  disc_comp <- suppress_small_cells(disc_comp, n_col = cn)
+}
 write_csv(disc_comp, file.path(OUT_DIR, "tables", "table0_discordant_composition.csv"))
 print(disc_comp)
 
@@ -1600,23 +1692,18 @@ cf_at_ages_so <- function(fit, ages_vec, so_levels) {
 
 binary_gap <- function(fit, g, ages_vec = ages) {
   dplyr::bind_rows(lapply(ages_vec, function(a) {
-    tryCatch({
-      marginaleffects::avg_comparisons(
-        fit,
-        newdata = cf_at_ages(fit, a),
-        variables = list(so_group = c("het", g)),
-        wts = "w"
-      ) |>
-        as_tibble() |>
-        mutate(
-          age = a,
-          contrast_so = g,
-          contrast_label = label_so(g)
-        )
-    }, error = function(e) {
-      message("binary_gap failed for ", g, " age=", a, ": ", conditionMessage(e))
-      tibble()
-    })
+    marginaleffects::avg_comparisons(
+      fit,
+      newdata = cf_at_ages(fit, a),
+      variables = list(so_group = c("het", g)),
+      wts = "w"
+    ) |>
+      as_tibble() |>
+      mutate(
+        age = a,
+        contrast_so = g,
+        contrast_label = label_so(g)
+      )
   }))
 }
 
@@ -1624,38 +1711,33 @@ binary_change <- function(fit, g) {
   # Do NOT filter/arrange the predictions object — that strips the vcov and
   # leaves change CIs as NA (marginaleffects 1.0). Restrict newdata to het/g
   # so by= returns exactly 4 rows in age_t × so_group order.
-  tryCatch({
-    nd <- cf_at_ages_so(fit, c(20, 45), c("het", g))
-    # Force so_group level order so rows are: 20 het, 20 g, 45 het, 45 g
-    nd$so_group <- factor(as.character(nd$so_group), levels = c("het", g))
-    pr <- marginaleffects::avg_predictions(
-      fit, newdata = nd, by = c("age_t", "so_group"), wts = "w"
+  nd <- cf_at_ages_so(fit, c(20, 45), c("het", g))
+  # Force so_group level order so rows are: 20 het, 20 g, 45 het, 45 g
+  nd$so_group <- factor(as.character(nd$so_group), levels = c("het", g))
+  pr <- marginaleffects::avg_predictions(
+    fit, newdata = nd, by = c("age_t", "so_group"), wts = "w"
+  )
+  if (nrow(pr) != 4L) {
+    stop(
+      "expected 4 prediction rows for change estimand; got ", nrow(pr),
+      " — order: ", paste(pr$age_t, pr$so_group, collapse = "; ")
     )
-    if (nrow(pr) != 4L) {
-      stop(
-        "expected 4 prediction rows for change estimand; got ", nrow(pr),
-        " — order: ", paste(pr$age_t, pr$so_group, collapse = "; ")
-      )
-    }
-    # Assert order before positional hypothesis
-    stopifnot(
-      identical(as.numeric(pr$age_t), c(20, 20, 45, 45)),
-      identical(as.character(pr$so_group), c("het", g, "het", g))
+  }
+  # Assert order before positional hypothesis
+  stopifnot(
+    identical(as.numeric(pr$age_t), c(20, 20, 45, 45)),
+    identical(as.character(pr$so_group), c("het", g, "het", g))
+  )
+  h <- marginaleffects::hypotheses(pr, hypothesis = "(b4 - b3) - (b2 - b1) = 0")
+  as_tibble(h) |>
+    mutate(
+      contrast_so = g,
+      contrast_label = label_so(g),
+      gap45_minus_gap20 = estimate,
+      se_change = std.error,
+      conf.low = conf.low,
+      conf.high = conf.high
     )
-    h <- marginaleffects::hypotheses(pr, hypothesis = "(b4 - b3) - (b2 - b1) = 0")
-    as_tibble(h) |>
-      mutate(
-        contrast_so = g,
-        contrast_label = label_so(g),
-        gap45_minus_gap20 = estimate,
-        se_change = std.error,
-        conf.low = conf.low,
-        conf.high = conf.high
-      )
-  }, error = function(e) {
-    message("binary_change failed for ", g, ": ", conditionMessage(e))
-    tibble()
-  })
 }
 
 finalize_preds <- function(pred_df) {
@@ -1873,25 +1955,28 @@ run_binary_pipeline(
 
 # Diagnosis eTable: weighted % of dx_cat by sex × group at W4/W5/W6
 message("Writing diagnosis split eTable...")
+des_dx <- subset(des, wave %in% 4:6 & !is.na(dx_cat))
+des_dx$variables$so_group <- droplevels(factor(
+  as.character(des_dx$variables$so_group),
+  levels = c("het", "mostly_het", "sm", "discordant_het")
+))
+des_dx$variables$dx_cat <- factor(
+  des_dx$variables$dx_cat,
+  levels = c("neither", "depression_only", "anxiety_only", "both")
+)
+dx_n_raw <- des_dx$variables |>
+  distinct(AID, sex, so_group, wave) |>
+  count(sex, so_group, wave, name = "n_persons")
 dx_etable <- tryCatch({
-  des_dx <- subset(des, wave %in% 4:6 & !is.na(dx_cat))
-  des_dx$variables$so_group <- droplevels(factor(
-    as.character(des_dx$variables$so_group),
-    levels = c("het", "mostly_het", "sm", "discordant_het")
-  ))
-  des_dx$variables$dx_cat <- factor(
-    des_dx$variables$dx_cat,
-    levels = c("neither", "depression_only", "anxiety_only", "both")
-  )
   as_tibble(survey::svyby(
     ~dx_cat, ~sex + so_group + wave, des_dx, survey::svymean, na.rm = TRUE
-  ))
+  )) |>
+    left_join(dx_n_raw, by = c("sex", "so_group", "wave")) |>
+    suppress_small_cells(n_col = "n_persons")
 }, error = function(e) {
-  warning("dx eTable svyby failed: ", e$message); NULL
+  stop("dx eTable svyby failed: ", conditionMessage(e))
 })
-if (!is.null(dx_etable)) {
-  write_csv(dx_etable, file.path(OUT_DIR, "tables", "etable_dx_cat_by_sex_so_wave.csv"))
-}
+write_csv(dx_etable, file.path(OUT_DIR, "tables", "etable_dx_cat_by_sex_so_wave.csv"))
 # Count yes→no flips for "ever" diagnosis items (report, do not recode)
 dx_flip <- dat_an |>
   filter(wave %in% 4:6, !is.na(dx_dep_bin) | !is.na(dx_anx_bin)) |>
@@ -1907,6 +1992,9 @@ dx_flip <- dat_an |>
     n_dep_yes_then_no = sum(dep_yes_then_no, na.rm = TRUE),
     n_anx_yes_then_no = sum(anx_yes_then_no, na.rm = TRUE)
   )
+for (cn in c("n_dep_yes_then_no", "n_anx_yes_then_no")) {
+  dx_flip <- suppress_small_cells(dx_flip, n_col = cn)
+}
 write_csv(dx_flip, file.path(OUT_DIR, "tables", "etable_dx_yes_to_no_flips.csv"))
 
 # R6: Suicide attempt — event counts + pooled model with age spline
@@ -1921,10 +2009,12 @@ att_counts <- dat_an |>
   summarise(
     person_waves = n(),
     n_unw = sum(sui_attempt_bin),
+    # Distinct respondents with an attempt event (disclosure gate)
     persons = n_distinct(AID[sui_attempt_bin == 1]),
     .groups = "drop"
   ) |>
-  suppress_small_cells(n_col = "n_unw")
+  # Suppress on distinct persons with events, not person-wave event totals
+  suppress_small_cells(n_col = "persons")
 write_csv(att_counts, file.path(OUT_DIR, "tables", "sui_attempt_event_counts.csv"))
 print(att_counts)
 
@@ -1936,7 +2026,7 @@ fit_att <- tryCatch({
     family = quasipoisson()
   )
 }, error = function(e) {
-  warning("attempt pooled model: ", e$message); NULL
+  stop("Attempt pooled model failed: ", conditionMessage(e))
 })
 
 att_pd <- tibble()
@@ -1956,7 +2046,7 @@ if (!is.null(fit_att)) {
         contrast_label = label_so(contrast_so)
       )
   }, error = function(e) {
-    warning("attempt PD failed: ", e$message); tibble()
+    stop("Attempt prevalence differences failed: ", conditionMessage(e))
   })
   att_pr <- tryCatch({
     marginaleffects::avg_comparisons(
@@ -1970,14 +2060,10 @@ if (!is.null(fit_att)) {
         contrast_label = label_so(contrast_so)
       )
   }, error = function(e) {
-    warning("attempt PR failed: ", e$message); tibble()
+    stop("Attempt prevalence ratios failed: ", conditionMessage(e))
   })
-  if (nrow(att_pd) > 0L) {
-    write_csv(att_pd, file.path(OUT_DIR, "tables", "sui_attempt_pooled_comparisons.csv"))
-  }
-  if (nrow(att_pr) > 0L) {
-    write_csv(att_pr, file.path(OUT_DIR, "tables", "sui_attempt_pooled_prevalence_ratios.csv"))
-  }
+  write_csv(att_pd, file.path(OUT_DIR, "tables", "sui_attempt_pooled_comparisons.csv"))
+  write_csv(att_pr, file.path(OUT_DIR, "tables", "sui_attempt_pooled_prevalence_ratios.csv"))
 }
 
 # Person-level any attempt during follow-up (offset for waves observed)
@@ -2286,13 +2372,34 @@ mi_cov_checksum <- function(x) {
 
 run_covariate_mi <- function(stacked_full, m = MI_M) {
   message("Running covariate MI: m = ", m, " (manuscript default 20; PAPER1_SMOKE=1 → 3)")
-  # IMPORTANT: Primary analytic==1 already drops persons whose retention IPW is
-  # NA because parent_ed_cat / nativity were missing in the IPW glm. MI must
-  # start from the broader eligible sample (Wave I + adult SO + GSWGT1) so that
-  # incomplete covariates are actually present to impute; IPW is recomputed
-  # within each draw after imputation.
+  # Retention model must include BOTH retained and non-retained Wave I cases
+  # (Sourcery high). Impute Wave I covariates on all GSWGT1>0 Wave I persons,
+  # fit IPW each draw, then restrict analysis person-waves to retained adults
+  # with a valid W4+ orientation.
 
-  dat_mi <- stacked_full |>
+  pers <- stacked_full |>
+    filter(wave == 1L, !is.na(GSWGT1), GSWGT1 > 0, !is.na(sex), !is.na(CLUSTER2)) |>
+    distinct(AID, .keep_all = TRUE) |>
+    mutate(
+      retained_adult = factor(
+        as.character(as.integer(!is.na(has_adult_so) & as.integer(has_adult_so) == 1L)),
+        levels = c("0", "1")
+      ),
+      mode_cov = as.character(mode_cov),
+      mode_cov = if_else(mode_cov %in% c("missing_mode", "NA"), NA_character_, mode_cov),
+      CLUSTER2_f = factor(CLUSTER2),
+      log_wt = log(pmax(GSWGT1, 1e-6)),
+      nativity_us = factor(nativity_us),
+      race_eth = factor(race_eth),
+      parent_ed_cat = factor(parent_ed_cat),
+      family_structure = factor(family_structure),
+      sex = factor(sex),
+      cesd_w1 = cesd
+    )
+  stopifnot(dplyr::n_distinct(pers$retained_adult) == 2L)
+
+  # Analysis person-waves after retention (orientation sample)
+  dat_an_base <- stacked_full |>
     filter(
       as.integer(in_w1) == 1L,
       as.integer(has_adult_so) == 1L,
@@ -2313,23 +2420,15 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
 
   cov_person <- c("race_eth", "parent_ed_cat", "family_structure", "nativity_us")
   cov_wave <- c("mode_cov")
-  model_covs <- c(cov_person, cov_wave)
-
-  cc_cov_ok <- stats::complete.cases(dat_mi[, model_covs])
-  n_pw <- nrow(dat_mi)
-  n_pw_cesd <- sum(!is.na(dat_mi$cesd_z))
-  n_pw_cc <- sum(!is.na(dat_mi$cesd_z) & cc_cov_ok)
-  miss_person <- dat_mi |>
-    distinct(AID, .keep_all = TRUE) |>
+  miss_person <- pers |>
     summarise(across(all_of(cov_person), ~ sum(is.na(.x))))
-  miss_wave <- dat_mi |>
+  miss_wave <- dat_an_base |>
     summarise(across(all_of(cov_wave), ~ sum(is.na(.x))))
   miss_diag <- tibble(
-    n_person_waves = n_pw,
-    n_persons = dplyr::n_distinct(dat_mi$AID),
-    n_person_waves_with_cesd = n_pw_cesd,
-    n_person_waves_cesd_cov_complete = n_pw_cc,
-    n_person_waves_cesd_cov_incomplete = n_pw_cesd - n_pw_cc,
+    n_wave1_persons_for_ipw = nrow(pers),
+    n_retained = sum(as.character(pers$retained_adult) == "1"),
+    n_not_retained = sum(as.character(pers$retained_adult) == "0"),
+    n_analysis_person_waves = nrow(dat_an_base),
     n_miss_race_eth = miss_person$race_eth,
     n_miss_parent_ed_cat = miss_person$parent_ed_cat,
     n_miss_family_structure = miss_person$family_structure,
@@ -2337,55 +2436,17 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
     n_miss_mode_cov_waves = miss_wave$mode_cov
   )
   message(
-    "MI base (pre-IPW eligible): persons=", miss_diag$n_persons,
-    " person-waves=", miss_diag$n_person_waves,
+    "MI IPW base Wave I persons=", miss_diag$n_wave1_persons_for_ipw,
+    " (retained=", miss_diag$n_retained,
+    ", not=", miss_diag$n_not_retained, ")",
     " | miss parent_ed=", miss_diag$n_miss_parent_ed_cat,
-    " family=", miss_diag$n_miss_family_structure,
     " nativity=", miss_diag$n_miss_nativity_us,
-    " mode_waves=", miss_diag$n_miss_mode_cov_waves,
-    " | CES-D rows cov-incomplete=", miss_diag$n_person_waves_cesd_cov_incomplete
+    " | analysis PW=", miss_diag$n_analysis_person_waves
   )
-  if (miss_diag$n_person_waves_cesd_cov_incomplete == 0L &&
-      miss_diag$n_miss_parent_ed_cat == 0L &&
-      miss_diag$n_miss_family_structure == 0L &&
-      miss_diag$n_miss_nativity_us == 0L &&
-      miss_diag$n_miss_mode_cov_waves == 0L) {
-    warning(
-      "MI base still has 0 incomplete covariates; pooled MI will match complete case."
-    )
-  }
 
-  pers <- dat_mi |>
-    arrange(AID, wave) |>
-    group_by(AID) |>
-    summarise(
-      sex = first(sex),
-      so_group = first(so_group),
-      race_eth = first(race_eth),
-      parent_ed_cat = first(parent_ed_cat),
-      family_structure = first(family_structure),
-      nativity_us = first(nativity_us),
-      CLUSTER2 = first(CLUSTER2),
-      GSWGT1 = first(GSWGT1),
-      ssa_w1 = first(ssa_w1),
-      retained_adult = first(retained_adult),
-      cesd_z_w1 = cesd_z[wave == 1L][1],
-      .groups = "drop"
-    ) |>
-    mutate(
-      CLUSTER2_f = factor(CLUSTER2),
-      log_wt = log(pmax(GSWGT1, 1e-6)),
-      nativity_us = factor(nativity_us),
-      race_eth = factor(race_eth),
-      parent_ed_cat = factor(parent_ed_cat),
-      family_structure = factor(family_structure),
-      so_group = factor(so_group),
-      sex = factor(sex)
-    )
-
-  # Long rows for mode_cov imputation (W5/VI mainly)
-  long_mode <- dat_mi |>
-    select(AID, sex, wave, age, so_group, mode_cov, cesd_z, GSWGT1, CLUSTER2) |>
+  # Mode imputation among analysis person-waves (W5/VI)
+  long_mode <- dat_an_base |>
+    select(AID, sex, wave, age, so_group, mode_cov, cesd, GSWGT1, CLUSTER2) |>
     mutate(
       CLUSTER2_f = factor(CLUSTER2),
       log_wt = log(pmax(GSWGT1, 1e-6)),
@@ -2395,18 +2456,17 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
 
   imp_person_sex <- function(dsex, seed_i) {
     keep <- c(
-      "AID", "so_group", "race_eth", "parent_ed_cat", "family_structure",
-      "nativity_us", "CLUSTER2_f", "log_wt", "ssa_w1", "cesd_z_w1"
+      "AID", "retained_adult", "race_eth", "parent_ed_cat", "family_structure",
+      "nativity_us", "CLUSTER2_f", "log_wt", "ssa_w1", "cesd_w1"
     )
     d <- dsex[, keep, drop = FALSE]
     meth <- mice::make.method(d)
-    meth[c("AID", "so_group", "CLUSTER2_f", "log_wt", "ssa_w1")] <- ""
-    # Force methods when any NA present (avoid "" from edge cases)
+    meth[c("AID", "retained_adult", "CLUSTER2_f", "log_wt", "ssa_w1")] <- ""
     if (anyNA(d$race_eth)) meth["race_eth"] <- "polyreg"
     if (anyNA(d$parent_ed_cat)) meth["parent_ed_cat"] <- "polyreg"
     if (anyNA(d$family_structure)) meth["family_structure"] <- "polyreg"
     if (anyNA(d$nativity_us)) meth["nativity_us"] <- "logreg"
-    if (anyNA(d$cesd_z_w1)) meth["cesd_z_w1"] <- "pmm"
+    if (anyNA(d$cesd_w1)) meth["cesd_w1"] <- "pmm"
     pred <- mice::make.predictorMatrix(d)
     pred[, "AID"] <- 0
     pred["AID", ] <- 0
@@ -2420,17 +2480,14 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
     if (!anyNA(dsex$mode_cov)) {
       return(NULL) # nothing to impute
     }
-    keep <- c("AID", "wave", "so_group", "mode_cov", "cesd_z", "CLUSTER2_f", "log_wt", "age")
+    keep <- c("AID", "wave", "so_group", "mode_cov", "cesd", "CLUSTER2_f", "log_wt", "age")
     d <- dsex[, keep, drop = FALSE]
     meth <- mice::make.method(d)
-    meth[c("AID", "wave", "so_group", "CLUSTER2_f", "log_wt", "age")] <- ""
+    meth[c("AID", "wave", "so_group", "CLUSTER2_f", "log_wt", "age", "cesd")] <- ""
     meth["mode_cov"] <- "polyreg"
-    if (anyNA(d$cesd_z)) meth["cesd_z"] <- "pmm"
     pred <- mice::make.predictorMatrix(d)
     pred[, "AID"] <- 0
     pred["AID", ] <- 0
-    # Do not impute exposure / design; cesd_z is auxiliary only (not used as outcome fill)
-    meth["cesd_z"] <- ""
     mice::mice(
       d, m = m, method = meth, predictorMatrix = pred,
       seed = seed_i, printFlag = FALSE, maxit = 5
@@ -2477,21 +2534,21 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
       ) |>
         mutate(mode_cov = factor(mode_cov))
     } else {
-      completed_m <- dat_mi |> select(AID, wave, mode_cov)
+      completed_m <- dat_an_base |> select(AID, wave, mode_cov)
     }
 
-    # Recompute retention IPW on completed person-level covariates (each draw)
+    # Retention IPW on retained + non-retained Wave I persons (each draw)
     pers_i <- pers |>
       select(AID, sex, ssa_w1, GSWGT1, retained_adult, CLUSTER2) |>
       left_join(completed_p, by = "AID") |>
       mutate(
-        retained_adult = as.integer(retained_adult),
+        retained_adult_num = as.integer(as.character(retained_adult)),
         ssa_w1 = as.integer(ssa_w1)
       )
     ret_fit_i <- tryCatch(
       glm(
-        retained_adult ~ sex + race_eth + parent_ed_cat + nativity_us + ssa_w1,
-        data = pers_i |> filter(!is.na(GSWGT1), GSWGT1 > 0, !is.na(retained_adult)),
+        retained_adult_num ~ sex + race_eth + parent_ed_cat + nativity_us + ssa_w1,
+        data = pers_i |> filter(!is.na(GSWGT1), GSWGT1 > 0, !is.na(retained_adult_num)),
         family = quasibinomial(),
         weights = GSWGT1
       ),
@@ -2500,14 +2557,18 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
       }
     )
     if (is.null(ret_fit_i)) next
+    # Guard: retention model must see both outcomes
+    if (dplyr::n_distinct(stats::na.omit(pers_i$retained_adult_num)) < 2L) {
+      warning("MI draw ", i, ": retention outcome has <2 levels; skip"); next
+    }
     pers_i$p_ret <- pmin(pmax(as.numeric(predict(ret_fit_i, newdata = pers_i, type = "response")), 0.05), 0.95)
     pers_i$analysis_weight <- ifelse(
-      pers_i$retained_adult == 1L,
+      pers_i$retained_adult_num == 1L,
       pers_i$GSWGT1 / pers_i$p_ret,
       NA_real_
     )
 
-    dat_i <- dat_mi |>
+    dat_i <- dat_an_base |>
       select(-race_eth, -parent_ed_cat, -family_structure, -nativity_us, -mode_cov,
              -any_of(c("analysis_weight", "ret_ipw", "p_ret"))) |>
       left_join(completed_p, by = "AID") |>
@@ -2568,13 +2629,21 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
 
   gap_draws <- bind_rows(gap_draws)
   draw_meta <- bind_rows(draw_meta)
+  n_ok_draws <- dplyr::n_distinct(gap_draws$draw)
+  if (n_ok_draws < 2L) {
+    stop(
+      "MI produced only ", n_ok_draws, " successful draw(s); need ≥2 to pool. ",
+      "Fix imputation/model failures before exporting MI tables."
+    )
+  }
   n_unique_checksums <- dplyr::n_distinct(draw_meta$cov_checksum)
   message(
     "MI draw covariate checksums unique: ", n_unique_checksums, " / ", nrow(draw_meta),
     "; nobs male range ", paste(range(draw_meta$nobs_male, na.rm = TRUE), collapse = "-"),
     ", female ", paste(range(draw_meta$nobs_female, na.rm = TRUE), collapse = "-")
   )
-  if (n_unique_checksums <= 1L && miss_diag$n_person_waves_cesd_cov_incomplete > 0L) {
+  if (n_unique_checksums <= 1L &&
+      (miss_diag$n_miss_parent_ed_cat + miss_diag$n_miss_nativity_us) > 0L) {
     warning(
       "MI draws are identical despite incomplete covariates — check mice methods / join."
     )
@@ -2619,9 +2688,11 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
 }
 
 if (isTRUE(RUN_MI)) {
-  # Use full stacked (not dat_an): incomplete covariates were dropped via IPW
+  # Wave I (retained+not) for IPW; analysis person-waves among retained adults
   mi_out <- tryCatch(run_covariate_mi(stacked, m = MI_M), error = function(e) {
-    warning("MI failed: ", e$message); NULL
+    # Remove stale MI artifacts so a failed run cannot look complete
+    unlink(list.files(file.path(OUT_DIR, "tables"), pattern = "^sens_mi_|^sens_complete_case_vs_mi", full.names = TRUE))
+    stop("MI failed: ", conditionMessage(e))
   })
   if (!is.null(mi_out)) {
     write_csv(mi_out$miss_diag, file.path(OUT_DIR, "tables", "sens_mi_missingness_diagnostic.csv"))
@@ -2662,28 +2733,57 @@ fit_cesd_design <- function(design_m, design_f) {
   )
 }
 
-# R3/R4: sensitivity from a design subpopulation (preferred) or filtered frame
+# R3/R4: sensitivity from a design subpopulation. Always rebase age splines on
+# the FULL design frame, then subset() — do not rebuild svydesign from filtered
+# rows alone (Sourcery: SEs need the full PSU structure).
 export_sens_cesd <- function(tag, design_sub = NULL, dat_sub = NULL,
-                             weight_var = "analysis_weight", title_extra = "") {
+                             weight_var = "analysis_weight", title_extra = "",
+                             full_design = des_all) {
   message("Sensitivity: ", tag)
   if (!is.null(design_sub)) {
-    dat_sub <- design_sub$variables
+    sub_keys <- design_sub$variables |>
+      transmute(AID, wave, .sens_keep = 1L)
+    full_dat <- full_design$variables
+    # Align weight used for this sensitivity onto the full frame when needed
+    if (!weight_var %in% names(full_dat) && weight_var %in% names(design_sub$variables)) {
+      wmap <- design_sub$variables |>
+        distinct(AID, wave, .keep_all = TRUE) |>
+        select(AID, wave, !!weight_var)
+      full_dat <- full_dat |>
+        select(-any_of(weight_var)) |>
+        left_join(wmap, by = c("AID", "wave"))
+    }
+    full_dat <- full_dat |>
+      select(-any_of(".sens_keep")) |>
+      left_join(sub_keys, by = c("AID", "wave"))
+    dat_for_knots <- full_dat |> filter(.sens_keep == 1L)
+  } else {
+    full_dat <- dat_sub
+    full_dat$.sens_keep <- 1L
+    dat_for_knots <- full_dat
   }
-  age_ok_s <- dat_sub$age[is.finite(dat_sub$age)]
+  age_ok_s <- dat_for_knots$age[is.finite(dat_for_knots$age)]
   if (length(age_ok_s) < 50L) {
     warning(tag, ": too few ages; skip"); return(invisible(NULL))
   }
   knots_s <- as.numeric(quantile(age_ok_s, probs = c(0.25, 0.5, 0.75)))
   bounds_s <- range(age_ok_s)
-  basis_s <- as.data.frame(splines::ns(dat_sub$age, knots = knots_s, Boundary.knots = bounds_s))
+  basis_s <- as.data.frame(splines::ns(full_dat$age, knots = knots_s, Boundary.knots = bounds_s))
   names(basis_s) <- paste0("age_ns", seq_len(ncol(basis_s)))
-  dat_sub <- dat_sub[, setdiff(names(dat_sub), paste0("age_ns", 1:4)), drop = FALSE]
-  dat_sub <- bind_cols(dat_sub, basis_s)
-  dat_sub$so_group <- droplevels(factor(
-    as.character(dat_sub$so_group),
+  full_dat <- full_dat[, setdiff(names(full_dat), paste0("age_ns", 1:4)), drop = FALSE]
+  full_dat <- bind_cols(full_dat, basis_s)
+  full_dat$so_group <- droplevels(factor(
+    as.character(full_dat$so_group),
     levels = c("het", "mostly_het", "sm", "discordant_het")
   ))
-  dat_sub$so_label <- label_so(dat_sub$so_group)
+  full_dat$so_label <- label_so(full_dat$so_group)
+
+  # Design weight column for build: use weight_var where positive else a placeholder
+  if (!weight_var %in% names(full_dat)) {
+    stop(tag, ": weight_var ", weight_var, " missing from design frame")
+  }
+  full_dat$.wt_ok <- !is.na(full_dat[[weight_var]]) & full_dat[[weight_var]] > 0
+  full_dat$.des_w <- ifelse(full_dat$.wt_ok, full_dat[[weight_var]], 1)
   age_knots_old <- age_knots
   age_bounds_old <- age_bounds
   assign("age_knots", knots_s, envir = .GlobalEnv)
@@ -2693,14 +2793,10 @@ export_sens_cesd <- function(tag, design_sub = NULL, dat_sub = NULL,
     assign("age_bounds", age_bounds_old, envir = .GlobalEnv)
   }, add = TRUE)
 
-  if (is.null(design_sub)) {
-    ok_wt <- !is.na(dat_sub[[weight_var]]) & dat_sub[[weight_var]] > 0
-    dat_sub <- dat_sub[ok_wt, , drop = FALSE]
-    des_s <- build_design(dat_sub, weight_var)
-  } else {
-    # Rebuild design on the (re-based) frame so age_ns columns match
-    des_s <- build_design(dat_sub, weight_var)
-  }
+  des_full <- survey::svydesign(
+    ids = ~CLUSTER2, nest = TRUE, weights = ~.des_w, data = full_dat
+  )
+  des_s <- subset(des_full, .sens_keep == 1L & .wt_ok)
   fits <- fit_cesd_design(subset(des_s, sex == "male"), subset(des_s, sex == "female"))
   res <- run_age_trajectory(fits$male, fits$female, paste("CES-D sens", tag))
   export_outcome_results(
@@ -2815,12 +2911,12 @@ if (isTRUE(RUN_SENSITIVITY)) {
         }
       )
       if (is.null(pr)) {
-        # Fallback: point predictions only
+        # Fallback: point predictions only — CIs unavailable (not zero-width)
         est <- as.numeric(predict(fit, newdata = nd, re.form = NA, allow.new.levels = TRUE))
         return(nd |>
           mutate(
             estimate = est, std.error = NA_real_,
-            conf.low = est, conf.high = est,
+            conf.low = NA_real_, conf.high = NA_real_,
             sex = sex_lab, so_label = label_so(so_group)
           ))
       }
