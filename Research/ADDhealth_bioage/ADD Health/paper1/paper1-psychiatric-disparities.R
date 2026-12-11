@@ -51,6 +51,20 @@
 #
 # Disclosure
 #   Printed tables suppress any unweighted cell count < 10.
+#
+# Code audit fixes (2026-12-12; docs/code_audit_2026-12-12.md)
+#   #1 Nativity: H1GI11 code 7 (lived here since birth) = US-born.
+#   #2 Parent ed: codes 10→1, 11→NA before pmax.
+#   #3 CES-D: 4 common items (blues, depressed, happy/enjoyed reverse, sad; 0–12).
+#   #4 W4 drug: past-30d mj / favorite drug (not lifetime ever-used).
+#   #5 Binge/drug: ICPSR NA collapses refusal with skip; disclosed (small, to null).
+#   #6 Drug contents differ by wave; see table0_drug_window_by_wave.csv.
+#   #7 Sensitivity: full PSU design then subset() (export_sens_cesd).
+#   #8 Retention IPW: + family, CES-D, ideation; missing indicators; weight eTable.
+#   #9 Binary gaps averaged over person-wave covariate mix (Methods note).
+#   #10 W6 age = mid-year (no IMONTH6).
+#   #11 so_group_tv discordance uses that wave's attraction/partners.
+#   #12 W3 CES-D positive item = "enjoyed life" (H3SP11), not "happy".
 ################################################################################
 
 ## 0. Mode and paths -----------------------------------------------------------
@@ -260,12 +274,12 @@ sum_cesd <- function(..., max_miss = 1L) {
   s
 }
 
-# Harmonized CES-D for trajectories: ONLY items asked at every Wave I–VI
-# (blues, depressed, sad; each 0–3 → sum 0–9). Happy/enjoyed and worth are
-# retained as auxiliaries but must NOT enter the primary score (W3/W4 lack the
-# same 5-item set; Sourcery high finding).
-cesd_harmonized_3 <- function(c_blues, c_dep, c_sad, max_miss = 1L) {
-  sum_cesd(c_blues, c_dep, c_sad, max_miss = max_miss)
+# Harmonized CES-D for trajectories (audit 2026-12-12 #3): the 4 items asked
+# at EVERY Wave I–VI — blues, depressed, happy/enjoyed life (reverse-coded),
+# sad; each 0–3 → sum 0–12. "Life not worth living" is omitted (absent at
+# W3–IV). Wave III uses "enjoyed life" (H3SP11) in place of "happy".
+cesd_harmonized_4 <- function(c_blues, c_dep, c_happy, c_sad, max_miss = 1L) {
+  sum_cesd(c_blues, c_dep, reverse_03(c_happy), c_sad, max_miss = max_miss)
 }
 
 suppress_small_cells <- function(tab, n_col = "n_unw", threshold = 10L,
@@ -426,11 +440,18 @@ code_family_from_roster <- function(df) {
 
 # Drug recall window label by wave (harmonization caveat for tables)
 drug_window_label <- function(wave) {
+  # Audit #6: contents differ by wave — disclosed in table0_drug_window_by_wave.csv
+  # W1: past-30d mj/cocaine/inhalants/other illicit
+  # W2: past-30d marijuana only
+  # W3: past-year / since-1995 illicit + nonmedical Rx
+  # W4: past-30d marijuana or favorite other drug (not lifetime ever-used)
+  # W5–VI: past-30d illicit + nonmedical Rx
   dplyr::case_when(
-    wave %in% c(1L, 2L) ~ "past_30d_illicit",
-    wave == 3L ~ "past_year_or_since_1995",
+    wave == 1L ~ "past_30d_mj_coc_inh_oth",
+    wave == 2L ~ "past_30d_marijuana_only",
+    wave == 3L ~ "past_year_or_since_1995_illicit_rx",
     wave == 4L ~ "past_30d_mj_or_favorite_drug",
-    wave %in% c(5L, 6L) ~ "past_30d_plus_nonmedical_rx",
+    wave %in% c(5L, 6L) ~ "past_30d_illicit_plus_nonmedical_rx",
     TRUE ~ NA_character_
   )
 }
@@ -638,7 +659,7 @@ w1 <- w1_full |>
       (IYEAR + coalesce(IMONTH, 6) / 12) - (birth_year_full + coalesce(birth_m, 6) / 12),
       NA_real_
     ),
-    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
+    cesd = cesd_harmonized_4(c_blues, c_dep, c_happy, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 0),
     binge_bin = as.integer(!is.na(binge_freq) & binge_freq >= 1 & binge_freq <= 6),
@@ -684,7 +705,7 @@ w2 <- load_icpsr_rda("0005") |> upper_names() |>
     wave = 2L,
     mode = NA_character_,
     age = age_pre,
-    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
+    cesd = cesd_harmonized_4(c_blues, c_dep, c_happy, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 0),
     binge_bin = as.integer(!is.na(binge_freq) & binge_freq >= 1 & binge_freq <= 6),
@@ -752,7 +773,7 @@ w3 <- load_icpsr_rda("0008") |> upper_names() |>
     wave = 3L,
     mode = NA_character_,
     age = age_pre,
-    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
+    cesd = cesd_harmonized_4(c_blues, c_dep, c_happy, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 0),
     binge_bin = as.integer(!is.na(binge_freq) & binge_freq >= 1 & binge_freq <= 6),
@@ -799,9 +820,10 @@ w4 <- load_icpsr_rda("0022") |> upper_names() |>
     cocaine = to_na_codes(H4TO65C, c(6, 8, 9)),
     meth = to_na_codes(H4TO65D, c(6, 8, 9)),
     other_illicit = to_na_codes(H4TO65E, c(6, 8, 9)),
-    # AUDIT FIX 4: past-30-day items (97 = legitimate skip, never-users -> 0 below)
-    mj_30_w4 = to_na_codes(H4TO71, c(96, 97, 98, 99)),
-    favdrug_30_w4 = to_na_codes(H4TO99, c(96, 97, 98, 99)),
+    # AUDIT FIX 4: past-30-day items. Keep 97 (never-user skip) then map to 0;
+    # 96/98/99 (refused/DK/missing) stay NA. ICPSR .rda may already store some as NA.
+    mj_30_w4 = to_na_codes(H4TO71, c(96, 98, 99)),
+    favdrug_30_w4 = to_na_codes(H4TO99, c(96, 98, 99)),
     dx_dep = to_na_codes(H4ID5H, c(6, 8, 9)),
     dx_anx = to_na_codes(H4ID5J, c(6, 8, 9)) # anxiety or panic disorder
   ) |>
@@ -814,18 +836,21 @@ w4 <- load_icpsr_rda("0022") |> upper_names() |>
       (IYEAR + coalesce(IMONTH, 6) / 12) - (birth_year_full + coalesce(birth_m, 6) / 12),
       NA_real_
     ),
-    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
+    cesd = cesd_harmonized_4(c_blues, c_dep, c_happy, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 0),
     # AUDIT NOTE 5: the ICPSR .rda files store refused/don't know and legitimate
     # skips (non-drinkers) alike as NA, so NA -> 0 also codes the few refusals as
     # "no" (W1 H1TO17: 16 of 6,504; W4 H4TO37: 8 refused). Disclosed, not fixable here.
     binge_bin = as.integer(!is.na(binge_days) & binge_days >= 1),
-    # AUDIT FIX 4: past-30-day marijuana or favorite other drug, not the lifetime
-    # 'ever used' checklist (H4TO65B-E), to match recent windows at other waves.
-    drug_bin = as.integer((!is.na(mj_30_w4) & mj_30_w4 > 0) |
-      (!is.na(favdrug_30_w4) & favdrug_30_w4 > 0)),
-    drug_ever_w4 = any_yes(mj, cocaine, meth, other_illicit), # lifetime; not used in models
+    # AUDIT FIX 4: past-30-day marijuana or favorite other drug (not lifetime ever-used).
+    mj_30_w4 = dplyr::if_else(mj_30_w4 == 97, 0, mj_30_w4),
+    favdrug_30_w4 = dplyr::if_else(favdrug_30_w4 == 97, 0, favdrug_30_w4),
+    drug_bin = as.integer(
+      (!is.na(mj_30_w4) & mj_30_w4 > 0) | (!is.na(favdrug_30_w4) & favdrug_30_w4 > 0)
+    ),
+    # Lifetime ever-used checklist retained for optional sensitivity only
+    drug_ever_w4 = any_yes(mj, cocaine, meth, other_illicit),
     binge_4 = NA_real_,
     binge_5 = NA_real_,
     dx_dep_bin = as.integer(dx_dep == 1),
@@ -879,7 +904,7 @@ w5 <- load_icpsr_rda("0032") |> upper_names() |>
       (IYEAR + coalesce(IMONTH, 6) / 12) - (full_year(birth_y) + coalesce(birth_m, 6) / 12),
       NA_real_
     ),
-    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
+    cesd = cesd_harmonized_4(c_blues, c_dep, c_happy, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     # W5 attempt codes: 1 = none, 2 = once, 3–4 = more
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 1),
@@ -937,12 +962,14 @@ w6 <- load_icpsr_rda("0043") |> upper_names() |>
   mutate(
     wave = 6L,
     IMONTH = NA_real_,
+    # Audit #10: no IMONTH6 in public use — mid-year age (IYEAR6 + 0.5).
+    # W2/W3 use integer CALCAGE; W1/W4/W5 use interview month when available.
     age = if_else(
       !is.na(birth_y) & !is.na(IYEAR),
       IYEAR + 0.5 - full_year(birth_y),
       NA_real_
     ),
-    cesd = cesd_harmonized_3(c_blues, c_dep, c_sad),
+    cesd = cesd_harmonized_4(c_blues, c_dep, c_happy, c_sad),
     sui_ideation_bin = as.integer(sui_ideation == 1),
     # W6 attempt codes: 1 = none, 2 = once, 3 = two or more
     sui_attempt_bin = code_attempt(sui_attempt_n, sui_ideation, none_code = 1),
@@ -1187,7 +1214,11 @@ stacked <- bind_rows(
   left_join(
     so_master |> select(
       AID, so_group, has_adult_so, ssa_w1, ssa_adult, ssp_adult,
-      discordant_flag, so_w3, so_w4, so_w5, so_w6
+      discordant_flag, so_w3, so_w4, so_w5, so_w6,
+      attr_f_w3, attr_m_w3, attr_f_w4, attr_m_w4, attr_f_w5, attr_m_w5,
+      attr_f_w6, attr_m_w6,
+      n_male_ptnr_w4, n_female_ptnr_w4, n_male_ptnr_w5, n_female_ptnr_w5,
+      n_male_ptnr_w6, n_female_ptnr_w6, sex_w1
     ),
     by = "AID"
   ) |>
@@ -1205,8 +1236,42 @@ stacked <- bind_rows(
       wave == 6L ~ so_w6,
       TRUE ~ NA_real_
     ),
+    # Audit #11: discordance uses THIS wave's attraction/partners (not any-adult).
+    # Wave I SSA still marks discordance (adolescent exposure), per primary rule.
+    ssa_adult_tv = dplyr::case_when(
+      wave == 3L & sex_w1 == 1L ~ flag_any_observed(attr_m_w3),
+      wave == 3L & sex_w1 == 2L ~ flag_any_observed(attr_f_w3),
+      wave == 4L & sex_w1 == 1L ~ flag_any_observed(attr_m_w4),
+      wave == 4L & sex_w1 == 2L ~ flag_any_observed(attr_f_w4),
+      wave == 5L & sex_w1 == 1L ~ flag_any_observed(attr_m_w5),
+      wave == 5L & sex_w1 == 2L ~ flag_any_observed(attr_f_w5),
+      wave == 6L & sex_w1 == 1L ~ flag_any_observed(attr_m_w6),
+      wave == 6L & sex_w1 == 2L ~ flag_any_observed(attr_f_w6),
+      TRUE ~ NA_integer_
+    ),
+    ssp_adult_tv = dplyr::case_when(
+      wave == 4L & sex_w1 == 1L ~ flag_any_observed(
+        dplyr::if_else(is.na(n_male_ptnr_w4), NA_integer_, as.integer(n_male_ptnr_w4 > 0))
+      ),
+      wave == 4L & sex_w1 == 2L ~ flag_any_observed(
+        dplyr::if_else(is.na(n_female_ptnr_w4), NA_integer_, as.integer(n_female_ptnr_w4 > 0))
+      ),
+      wave == 5L & sex_w1 == 1L ~ flag_any_observed(
+        dplyr::if_else(is.na(n_male_ptnr_w5), NA_integer_, as.integer(n_male_ptnr_w5 > 0))
+      ),
+      wave == 5L & sex_w1 == 2L ~ flag_any_observed(
+        dplyr::if_else(is.na(n_female_ptnr_w5), NA_integer_, as.integer(n_female_ptnr_w5 > 0))
+      ),
+      wave == 6L & sex_w1 == 1L ~ flag_any_observed(
+        dplyr::if_else(is.na(n_male_ptnr_w6), NA_integer_, as.integer(n_male_ptnr_w6 > 0))
+      ),
+      wave == 6L & sex_w1 == 2L ~ flag_any_observed(
+        dplyr::if_else(is.na(n_female_ptnr_w6), NA_integer_, as.integer(n_female_ptnr_w6 > 0))
+      ),
+      TRUE ~ NA_integer_
+    ),
     so_group_tv = apply_discordant(
-      so_raw_tv, NA_integer_, ssa_w1, ssa_adult, ssp_adult
+      so_raw_tv, sex_w1, ssa_w1, ssa_adult_tv, ssp_adult_tv
     )
   )
 
@@ -1600,7 +1665,17 @@ print(fam_tab)
 
 drug_window_tab <- dat_an |>
   count(wave, drug_window, name = "n_unw") |>
-  suppress_small_cells()
+  suppress_small_cells() |>
+  mutate(
+    content_note = dplyr::case_when(
+      wave == 1L ~ "marijuana, cocaine, inhalants, other illicit (past 30d)",
+      wave == 2L ~ "marijuana only (past 30d)",
+      wave == 3L ~ "illicit + nonmedical Rx (past year / since 1995)",
+      wave == 4L ~ "marijuana or favorite other drug (past 30d; not lifetime)",
+      wave %in% c(5L, 6L) ~ "illicit + nonmedical Rx (past 30d)",
+      TRUE ~ NA_character_
+    )
+  )
 write_csv(drug_window_tab, file.path(OUT_DIR, "tables", "table0_drug_window_by_wave.csv"))
 
 ## 12. Primary model — CES-D trajectory ----------------------------------------
@@ -1948,6 +2023,8 @@ droplevels_design <- function(design) {
 }
 
 run_binary_pipeline <- function(outcome, prefix, title_stem, ylab_curve, ylab_gap) {
+  # Audit #9: estimands average over the person-wave covariate distribution
+  # (more frequently observed persons contribute more rows).
   message("Fitting / exporting outcome: ", outcome)
   ok_m <- !is.na(des_m$variables[[outcome]])
   ok_f <- !is.na(des_f$variables[[outcome]])

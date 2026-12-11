@@ -4,7 +4,7 @@
 
 **Decision / fixes applied (no change to pre-registered estimands).** Address Sourcery’s 13 findings in `paper1-psychiatric-disparities.R`:
 
-1. **CES-D scale** — Primary CES-D is the same 3-item sum (blues, depressed, sad; 0–9) at every wave (`cesd_harmonized_3`), so age trajectories are not driven by 4- vs 5-item totals.
+1. **CES-D scale** — Superseded by audit #3: primary CES-D is now the 4-item common sum (0–12) via `cesd_harmonized_4` (not mixed 4/5-item or the interim 3-item score).
 2. **MI retention IPW** — Impute Wave I covariates on all GSWGT1>0 Wave I persons (retained and not); fit retention glm each draw; apply IPW only to retained analytic rows.
 3. **Adult SO eligibility** — `so_master` is the AID union across identity waves; `has_adult_so` / primary exposure use W4–W6 only (Wave III is time-varying sensitivity only).
 4. **Discordance NA** — `ssa_adult` / `ssp_adult` are 0 only when ≥1 relevant report is observed and none positive; otherwise NA (missing does not become concordant).
@@ -28,15 +28,19 @@
 
 ## 2026-12-12 — Code audit fixes (docs/code_audit_2026-12-12.md)
 
-- **Nativity:** H1GI11 code 7 (legitimate skip: lived at current address since birth) is now coded as born in the US. Previously it was NA, which dropped about 1,000 persons from the IPW and analytic sample.
+- **Nativity:** code maps 1 and 7 → US-born when present. **Caveat:** the public-use ICPSR `.rda` factor for H1GI11 only has levels 0/1; the ~1,298 legitimate-skip (code 7) cases are already stored as NA in that file, so they cannot be recovered from `.rda` alone. Those persons stay in the analytic sample via the retention missing-indicator IPW (audit #8), not via restored nativity.
 - **Parental education:** codes 10 (never went to school) → lowest category and 11 (level unknown) → NA, applied before taking the maximum across parents.
 - **Wave IV drug use:** now past-30-day marijuana (H4TO71) or favorite other drug (H4TO99), replacing the lifetime "ever used" checklist (H4TO65B–E, kept as `drug_ever_w4`, unused).
-- **CES-D:** Doug's 03:02 change to a 3-item harmonized score (blues, depressed, sad) at every wave already resolves the item-count mismatch.
+- **CES-D (audit #3):** primary score is the 4 items common to every wave (blues, depressed, happy/enjoyed life reverse-coded, sad; 0–12). "Life not worth living" omitted (absent at W3–IV). W3 positive item is enjoyed life (H3SP11).
 - Backup of the pre-fix (03:02) script: paper1-psychiatric-disparities_backup_2026-12-12_0302.R.
 
-## 2026-12-12 — Remaining audit items
+## 2026-12-12 — Remaining audit items (completed)
 
-- **Retention IPW (item 8):** the model now includes Wave I race and ethnicity, parental education, family structure, nativity, same-sex attraction, suicidal ideation and CES-D. Missing values get a "missing" level, or a 0 plus an indicator for CES-D, so every Wave I respondent receives a weight. The weight distribution, including how many probabilities were truncated at 0.05 and 0.95, is written to `tables/etable_retention_weight_summary.csv`.
-- **Time-varying identity sensitivity (item 7):** this analysis now builds its survey design on the full frame and then subsets, like the other sensitivity analyses.
-- **Refusals in binge drinking and drug use (item 5):** not fixable. The ICPSR .rda files store refusals, don't-knows and legitimate skips alike as NA. Refusals are about 0.1–0.3% of cases; disclose in Limitations or eTable 1.
-- Backup before these edits: paper1-psychiatric-disparities_backup_2026-12-12_prefix2.R.
+- **Retention IPW (item 8):** Wave I race/ethnicity, parental education, family structure, nativity, SSA, suicidal ideation and CES-D; missing indicators; weight distribution in `etable_retention_weight_summary.csv` (p truncated at 0.05–0.95).
+- **Sensitivity designs (item 7):** `export_sens_cesd` builds on the full PSU frame then `subset()`; `so_tv` uses `.sens_keep` on the full frame.
+- **Refusals (item 5):** disclosed only — ICPSR .rda collapses refusal/DK/skip to NA; small bias toward the null.
+- **Drug contents (item 6):** `table0_drug_window_by_wave.csv` now includes a `content_note` per wave.
+- **Binary standardization (item 9):** Methods note in script — person-wave covariate average.
+- **W6 age (item 10):** mid-year (`IYEAR6 + 0.5`) documented in code.
+- **TV discordance (item 11):** `so_group_tv` uses that wave's attraction/partners (plus Wave I SSA).
+- **W3 CES-D wording (item 12):** enjoyed life (H3SP11) named in harmonization comments.
