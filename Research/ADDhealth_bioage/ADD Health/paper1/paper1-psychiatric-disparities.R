@@ -43,6 +43,12 @@
 #   Q4 Table 1 Asian: fold into other_multiracial for display (race_eth_tab).
 #   Q5 suppress_small_cells: protect stage/n_waves labels; factors→character.
 #
+# JAMA presentation (2026-12-12; Doug request)
+#   Primary CES-D estimands in harmonized sum points (not SD / unlabeled β).
+#   Binary gaps in percentage points. Table1_jama / Table2_jama formatted
+#   “estimate (95% CI, lo to hi)”. Figures use theme_jama (Age, y; units; A/B).
+#   Optional eTable SMD = points / Wave IV SD.
+#
 # Disclosure
 #   Printed tables suppress any unweighted cell count < 10.
 ################################################################################
@@ -271,6 +277,51 @@ label_so <- function(x) {
   factor(labs, levels = unname(SO_LABELS))
 }
 
+sex_lab <- function(x) {
+  dplyr::recode(
+    as.character(x),
+    male = "Men", female = "Women",
+    .default = as.character(x)
+  )
+}
+
+# JAMA Psychiatry–style figure theme (Instructions for Authors: labeled axes with
+# units; point estimates as markers/lines with uncertainty; no standalone P).
+theme_jama <- function(base_size = 10) {
+  theme_bw(base_size = base_size) +
+    theme(
+      plot.title = element_blank(),
+      plot.subtitle = element_blank(),
+      legend.position = "bottom",
+      legend.title = element_blank(),
+      legend.key.width = grid::unit(2.0, "cm"),
+      strip.background = element_blank(),
+      strip.placement = "outside",
+      strip.text = element_text(face = "bold", hjust = 0),
+      panel.grid.minor = element_blank(),
+      axis.title = element_text(size = base_size),
+      axis.text = element_text(color = "black")
+    )
+}
+
+# Format estimate (95% CI, lo to hi) for JAMA manuscript tables
+fmt_est_ci <- function(est, lo, hi, digits = 2, mult = 1) {
+  ok <- is.finite(est) & is.finite(lo) & is.finite(hi)
+  out <- rep(NA_character_, length(est))
+  out[ok] <- sprintf(
+    paste0("%.", digits, "f (%.", digits, "f to %.", digits, "f)"),
+    est[ok] * mult, lo[ok] * mult, hi[ok] * mult
+  )
+  out
+}
+
+fmt_pct <- function(p, digits = 1) {
+  ok <- is.finite(p)
+  out <- rep(NA_character_, length(p))
+  out[ok] <- sprintf(paste0("%.", digits, "f"), 100 * p[ok])
+  out
+}
+
 # Any-yes helper across several 0/1 indicators (NA if all missing)
 any_yes <- function(...) {
   M <- cbind(...)
@@ -340,19 +391,18 @@ drug_window_label <- function(wave) {
   )
 }
 
-# Greyscale trajectory plot: distinguish groups by linetype only (no color)
+# Greyscale trajectory plot (JAMA: units on axes; linetype only; legend below)
 plot_traj_linetype <- function(df, y, ymin, ymax, group, title, ylab, outfile) {
   d <- df
   d[[group]] <- factor(as.character(d[[group]]), levels = SO_LEVELS_LABELED)
   p <- ggplot(d, aes(x = age, y = .data[[y]], group = .data[[group]], linetype = .data[[group]])) +
-    geom_ribbon(aes(ymin = .data[[ymin]], ymax = .data[[ymax]]), alpha = 0.12, fill = "grey50", color = NA) +
-    geom_line(color = "black", linewidth = 0.9) +
+    geom_ribbon(aes(ymin = .data[[ymin]], ymax = .data[[ymax]]), alpha = 0.15, fill = "grey70", color = NA) +
+    geom_line(color = "black", linewidth = 0.8) +
     scale_linetype_manual(values = SO_LINETYPES, drop = FALSE) +
     facet_wrap(~sex) +
-    labs(title = title, y = ylab, x = "Age at interview", linetype = NULL) +
-    theme_bw() +
-    theme(legend.position = "bottom", legend.key.width = unit(2.2, "cm"))
-  ggsave(outfile, p, width = 10, height = 5)
+    labs(y = ylab, x = "Age, y") +
+    theme_jama()
+  ggsave(outfile, p, width = 7, height = 4.5)
   invisible(p)
 }
 
@@ -360,18 +410,17 @@ plot_gap_linetype <- function(df, title, ylab, outfile) {
   d <- df
   d$contrast_label <- factor(as.character(d$contrast_label), levels = SO_LEVELS_LABELED[-1])
   p <- ggplot(d, aes(x = age, y = estimate, group = contrast_label, linetype = contrast_label)) +
-    geom_hline(yintercept = 0, linetype = "solid", color = "grey40") +
-    geom_ribbon(aes(ymin = conf.low, ymax = conf.high), alpha = 0.12, fill = "grey50", color = NA) +
-    geom_line(color = "black", linewidth = 0.9) +
+    geom_hline(yintercept = 0, linetype = "solid", color = "grey40", linewidth = 0.4) +
+    geom_ribbon(aes(ymin = conf.low, ymax = conf.high), alpha = 0.15, fill = "grey70", color = NA) +
+    geom_line(color = "black", linewidth = 0.8) +
     scale_linetype_manual(
       values = SO_LINETYPES[names(SO_LINETYPES) != "Exclusively heterosexual"],
       drop = FALSE
     ) +
     facet_wrap(~sex) +
-    labs(title = title, y = ylab, x = "Age", linetype = NULL) +
-    theme_bw() +
-    theme(legend.position = "bottom", legend.key.width = unit(2.2, "cm"))
-  ggsave(outfile, p, width = 10, height = 5)
+    labs(y = ylab, x = "Age, y") +
+    theme_jama()
+  ggsave(outfile, p, width = 7, height = 4.5)
   invisible(p)
 }
 
@@ -1132,14 +1181,21 @@ stacked <- stacked |>
     )
   )
 
-# Standardize CES-D to Wave IV weighted mean/SD among analytic sample
+# Wave IV weighted mean/SD among analytic sample (for optional SMD supplement).
+# Primary models use the harmonized CES-D sum in points (JAMA style).
+CESD_W4_MU <- NA_real_
+CESD_W4_SD <- NA_real_
 w4_std <- stacked |>
   filter(wave == 4L, analytic == 1L, !is.na(cesd))
 if (nrow(w4_std) > 0) {
   des_w4_tmp <- build_design(w4_std, "analysis_weight")
-  mu <- as.numeric(svymean(~cesd, des_w4_tmp, na.rm = TRUE))
-  sdv <- sqrt(as.numeric(svyvar(~cesd, des_w4_tmp, na.rm = TRUE)))
-  stacked <- stacked |> mutate(cesd_z = (cesd - mu) / sdv)
+  CESD_W4_MU <- as.numeric(svymean(~cesd, des_w4_tmp, na.rm = TRUE))
+  CESD_W4_SD <- sqrt(as.numeric(svyvar(~cesd, des_w4_tmp, na.rm = TRUE)))
+  stacked <- stacked |> mutate(cesd_z = (cesd - CESD_W4_MU) / CESD_W4_SD)
+  message(sprintf(
+    "CES-D Wave IV weighted mean=%.3f, SD=%.3f (SMD = points / SD)",
+    CESD_W4_MU, CESD_W4_SD
+  ))
 }
 
 message(
@@ -1287,7 +1343,92 @@ if (!is.null(tab1_cat) && nrow(tab1_cat) > 0L) {
 if (!is.null(tab1_age)) write_csv(tab1_age, file.path(OUT_DIR, "tables", "Table1_wave1_age.csv"))
 if (!is.null(tab1_cesd)) write_csv(tab1_cesd, file.path(OUT_DIR, "tables", "Table1_wave1_cesd.csv"))
 write_csv(waves_obs, file.path(OUT_DIR, "tables", "Table1_waves_observed.csv"))
-message("Table 1 components written")
+
+# JAMA Table 1 display: long rows Characteristic × Sex × SO with N / % or mean (SE)
+tab1_jama_rows <- list()
+tab1_jama_rows[[1]] <- tab1_n |>
+  mutate(
+    Characteristic = "Unweighted No.",
+    Level = "",
+    Sex = sex_lab(sex),
+    `Sexual orientation` = label_so(so_group),
+    Estimate = as.character(n_unw)
+  ) |>
+  select(Characteristic, Level, Sex, `Sexual orientation`, Estimate)
+if (!is.null(tab1_age) && nrow(tab1_age) > 0L) {
+  tab1_jama_rows[[length(tab1_jama_rows) + 1L]] <- tab1_age |>
+    transmute(
+      Characteristic = "Age at Wave I, mean (SE), y",
+      Level = "",
+      Sex = sex_lab(sex),
+      `Sexual orientation` = label_so(so_group),
+      Estimate = sprintf("%.1f (%.2f)", age, se)
+    )
+}
+if (!is.null(tab1_cesd) && nrow(tab1_cesd) > 0L) {
+  tab1_jama_rows[[length(tab1_jama_rows) + 1L]] <- tab1_cesd |>
+    transmute(
+      Characteristic = "CES-D score, mean (SE), points",
+      Level = "",
+      Sex = sex_lab(sex),
+      `Sexual orientation` = label_so(so_group),
+      Estimate = sprintf("%.2f (%.2f)", cesd, se)
+    )
+}
+# Categorical proportions from wide svyby output
+if (!is.null(tab1_cat) && nrow(tab1_cat) > 0L) {
+  level_labs <- list(
+    race_eth = c(
+      race_ethwhite = "White", race_ethblack = "Black",
+      race_ethhispanic = "Hispanic", race_ethother_multiracial = "Other / multiracial"
+    ),
+    parent_ed_cat = c(
+      parent_ed_catlt_hs = "Less than high school",
+      parent_ed_caths_ged_vocational = "High school / GED / vocational",
+      parent_ed_catsome_college = "Some college",
+      parent_ed_catcollege_plus = "College or higher"
+    ),
+    family_structure = c(
+      family_structuretwo_biological_parents = "Two biological parents",
+      family_structuresingle_biological_parent = "Single biological parent",
+      family_structurestep_or_blended = "Step / blended",
+      family_structureother_parent_figures = "Other parent figures",
+      family_structureno_resident_parent = "No resident parent"
+    ),
+    nativity_us = c(nativity_us = "Born in the US")
+  )
+  char_labs <- c(
+    race_eth = "Race and ethnicity, %",
+    parent_ed_cat = "Parental education, %",
+    family_structure = "Family structure, %",
+    nativity_us = "Nativity, %"
+  )
+  for (v in unique(tab1_cat$variable)) {
+    rows_v <- tab1_cat |> filter(variable == v)
+    labs_v <- level_labs[[v]]
+    if (is.null(labs_v)) next
+    for (nm in names(labs_v)) {
+      se_nm <- paste0("se.", nm)
+      if (!nm %in% names(rows_v)) next
+      p <- rows_v[[nm]]
+      s <- if (se_nm %in% names(rows_v)) rows_v[[se_nm]] else rep(NA_real_, nrow(rows_v))
+      tab1_jama_rows[[length(tab1_jama_rows) + 1L]] <- tibble(
+        Characteristic = unname(char_labs[[v]] %||% v),
+        Level = unname(labs_v[[nm]]),
+        Sex = sex_lab(rows_v$sex),
+        `Sexual orientation` = label_so(rows_v$so_group),
+        Estimate = ifelse(
+          is.finite(p) & is.finite(s),
+          sprintf("%.1f (%.1f)", 100 * p, 100 * s),
+          ifelse(is.finite(p), sprintf("%.1f", 100 * p), NA_character_)
+        )
+      )
+    }
+  }
+}
+tab1_jama <- bind_rows(tab1_jama_rows)
+write_csv(tab1_jama, file.path(OUT_DIR, "tables", "Table1_jama.csv"))
+message("Table 1 components written (including Table1_jama.csv)")
 
 # Discordant composition (person-level flags among analytic sample)
 disc_comp <- dat_an |>
@@ -1319,10 +1460,12 @@ write_csv(drug_window_tab, file.path(OUT_DIR, "tables", "table0_drug_window_by_w
 ## 12. Primary model — CES-D trajectory ----------------------------------------
 # g{E(Y)} = f(age) + SO + f(age)×SO + Wave I confounders + mode
 # f(age) = natural cubic spline, df = 4; sex-stratified.
+# Outcome = harmonized CES-D sum in points (JAMA: mean differences on the
+# instrument scale). Optional SMD = points / CESD_W4_SD in the Supplement.
 
 fit_cesd_sex <- function(design) {
   survey::svyglm(
-    cesd_z ~ (age_ns1 + age_ns2 + age_ns3 + age_ns4) * so_group +
+    cesd ~ (age_ns1 + age_ns2 + age_ns3 + age_ns4) * so_group +
       race_eth + parent_ed_cat + family_structure + nativity_us + mode_cov,
     design = design
   )
@@ -1637,10 +1780,10 @@ gap_change <- cesd_res$gap_change
 
 export_outcome_results(
   "cesd", preds, gaps, cmp_all, cmp_change, gap_change,
-  "CES-D (standardized): predicted means by age and sexual orientation",
-  "Predicted mean (Wave IV-standardized CES-D z)",
-  "Orientation gap vs exclusively heterosexual (CES-D z)",
-  "Mean difference (SD units)"
+  "CES-D: predicted means by age and sexual orientation",
+  "Predicted mean CES-D score, points",
+  "Orientation gap vs exclusively heterosexual (CES-D)",
+  "Mean difference, points"
 )
 message("Primary CES-D estimands written to ", file.path(OUT_DIR, "tables"))
 
@@ -1896,52 +2039,60 @@ if (nrow(att_sex_totals) > 0L && all(att_sex_totals$n_unw >= 10)) {
 ## 15b. JAMA main-text Figure 1–3 and Table 2 (R9) -------------------------------
 message("Building JAMA main-text figures and Table 2...")
 
-# Figure 1: CES-D curves + gaps
+# Figure 1: CES-D predicted means (points) + gaps (points)
 fig1_data <- bind_rows(
   preds |>
     transmute(
-      sex, age, group = so_label, estimate, conf.low, conf.high,
-      panel = "Predicted CES-D (z)"
+      sex = sex_lab(sex), age, group = so_label, estimate, conf.low, conf.high,
+      panel = "A  Predicted CES-D score, points"
     ),
   cmp_all |>
     transmute(
-      sex, age, group = contrast_label, estimate, conf.low, conf.high,
-      panel = "Gap vs exclusively heterosexual (SD)"
+      sex = sex_lab(sex), age, group = contrast_label, estimate, conf.low, conf.high,
+      panel = "B  Mean difference vs exclusively heterosexual, points"
     )
 )
 fig1 <- ggplot(fig1_data, aes(age, estimate, linetype = group)) +
   geom_ribbon(
     aes(ymin = conf.low, ymax = conf.high, group = group),
-    fill = "grey85", alpha = 0.5, colour = NA
+    fill = "grey75", alpha = 0.35, colour = NA
   ) +
-  geom_line() +
+  geom_line(color = "black", linewidth = 0.8) +
   geom_hline(
-    data = data.frame(panel = "Gap vs exclusively heterosexual (SD)"),
-    aes(yintercept = 0), colour = "grey40"
+    data = tibble(
+      panel = "B  Mean difference vs exclusively heterosexual, points"
+    ),
+    aes(yintercept = 0), colour = "grey40", linewidth = 0.4
   ) +
   facet_grid(panel ~ sex, scales = "free_y", switch = "y") +
-  labs(x = "Age, y", y = NULL, linetype = NULL) +
-  theme_bw() +
-  theme(legend.position = "bottom", strip.placement = "outside")
-ggsave(file.path(OUT_DIR, "figures", "Figure1_cesd.pdf"), fig1, width = 7, height = 6)
+  labs(x = "Age, y", y = NULL) +
+  scale_linetype_manual(values = SO_LINETYPES, drop = FALSE) +
+  theme_jama()
+ggsave(file.path(OUT_DIR, "figures", "Figure1_cesd.pdf"), fig1, width = 7.5, height = 6)
+ggsave(file.path(OUT_DIR, "figures", "Figure1_cesd.png"), fig1, width = 7.5, height = 6, dpi = 300)
 
 # Figure 2: ideation gaps + pooled attempt differences
 if (!is.null(jama_store$ideation) && nrow(jama_store$ideation$cmp_all) > 0L) {
   fig2a <- ggplot(
-    jama_store$ideation$cmp_all,
+    jama_store$ideation$cmp_all |> mutate(sex = sex_lab(sex)),
     aes(age, estimate * 100, linetype = contrast_label)
   ) +
-    geom_line() +
-    geom_hline(yintercept = 0, colour = "grey40") +
+    geom_ribbon(aes(ymin = conf.low * 100, ymax = conf.high * 100, group = contrast_label),
+                fill = "grey75", alpha = 0.35, colour = NA) +
+    geom_line(color = "black", linewidth = 0.8) +
+    geom_hline(yintercept = 0, colour = "grey40", linewidth = 0.4) +
     facet_wrap(~sex) +
+    scale_linetype_manual(
+      values = SO_LINETYPES[names(SO_LINETYPES) != "Exclusively heterosexual"],
+      drop = FALSE
+    ) +
     labs(
       x = "Age, y",
-      y = "Difference in prevalence, percentage points",
-      linetype = NULL
+      y = "Difference in prevalence, percentage points"
     ) +
-    theme_bw()
+    theme_jama()
 } else {
-  fig2a <- ggplot() + theme_void() + ggtitle("Ideation gaps unavailable")
+  fig2a <- ggplot() + theme_void()
 }
 if (nrow(att_pd) > 0L) {
   fig2b <- ggplot(
@@ -1951,16 +2102,18 @@ if (nrow(att_pd) > 0L) {
       ymin = conf.low * 100, ymax = conf.high * 100
     )
   ) +
-    geom_pointrange() +
-    geom_hline(yintercept = 0, colour = "grey40") +
+    geom_hline(yintercept = 0, colour = "grey40", linewidth = 0.4) +
+    geom_pointrange(fatten = 1.5, linewidth = 0.6) +
     coord_flip() +
-    labs(x = NULL, y = "Suicide attempt, pooled difference (points)") +
-    theme_bw()
+    labs(x = NULL, y = "Difference in prevalence, percentage points") +
+    theme_jama()
 } else {
-  fig2b <- ggplot() + theme_void() + ggtitle("Attempt contrasts unavailable")
+  fig2b <- ggplot() + theme_void()
 }
-fig2 <- patchwork::wrap_plots(fig2a, fig2b, widths = c(2, 1))
+fig2 <- patchwork::wrap_plots(fig2a, fig2b, widths = c(2.2, 1)) +
+  patchwork::plot_annotation(tag_levels = "A")
 ggsave(file.path(OUT_DIR, "figures", "Figure2_suicidality.pdf"), fig2, width = 10, height = 4.5)
+ggsave(file.path(OUT_DIR, "figures", "Figure2_suicidality.png"), fig2, width = 10, height = 4.5, dpi = 300)
 
 # Figure 3: binge + drug gaps, 2 × 2
 fig3_data <- bind_rows(
@@ -1977,57 +2130,113 @@ fig3_data <- bind_rows(
 )
 if (nrow(fig3_data) > 0L) {
   fig3 <- ggplot(
-    fig3_data,
+    fig3_data |> mutate(sex = sex_lab(sex)),
     aes(age, estimate * 100, linetype = contrast_label)
   ) +
-    geom_line() +
-    geom_hline(yintercept = 0, colour = "grey40") +
-    facet_grid(outcome ~ sex, scales = "free_y") +
+    geom_ribbon(aes(ymin = conf.low * 100, ymax = conf.high * 100, group = contrast_label),
+                fill = "grey75", alpha = 0.35, colour = NA) +
+    geom_line(color = "black", linewidth = 0.8) +
+    geom_hline(yintercept = 0, colour = "grey40", linewidth = 0.4) +
+    facet_grid(outcome ~ sex, scales = "free_y", switch = "y") +
+    scale_linetype_manual(
+      values = SO_LINETYPES[names(SO_LINETYPES) != "Exclusively heterosexual"],
+      drop = FALSE
+    ) +
     labs(
       x = "Age, y",
-      y = "Difference in prevalence, percentage points",
-      linetype = NULL
+      y = "Difference in prevalence, percentage points"
     ) +
-    theme_bw() +
-    theme(legend.position = "bottom")
+    theme_jama()
   ggsave(file.path(OUT_DIR, "figures", "Figure3_substance.pdf"), fig3, width = 8, height = 6)
+  ggsave(file.path(OUT_DIR, "figures", "Figure3_substance.png"), fig3, width = 8, height = 6, dpi = 300)
 }
 
-# Table 2: gaps at 20 and 45 + change, all primary/secondary outcomes
-table2_from_res <- function(res, outcome) {
+# Table 2: numeric + JAMA-formatted display
+table2_from_res <- function(res, outcome, unit = c("points", "percentage_points"), digits = 2) {
+  unit <- match.arg(unit)
+  mult <- if (identical(unit, "percentage_points")) 100 else 1
   if (is.null(res) || is.null(res$cmp_all) || nrow(res$cmp_all) == 0L) return(tibble())
   g20 <- res$cmp_all |>
     filter(age == 20) |>
     transmute(
-      outcome, sex, contrast_label,
-      gap20 = estimate, gap20_lo = conf.low, gap20_hi = conf.high
+      outcome, sex, contrast_label, unit,
+      gap20 = estimate * mult, gap20_lo = conf.low * mult, gap20_hi = conf.high * mult
     )
   g45 <- res$cmp_all |>
     filter(age == 45) |>
     transmute(
       outcome, sex, contrast_label,
-      gap45 = estimate, gap45_lo = conf.low, gap45_hi = conf.high
+      gap45 = estimate * mult, gap45_lo = conf.low * mult, gap45_hi = conf.high * mult
     )
   ch <- res$cmp_change |>
     transmute(
       outcome, sex, contrast_label,
-      change = gap45_minus_gap20, change_lo = conf.low, change_hi = conf.high
+      change = gap45_minus_gap20 * mult,
+      change_lo = conf.low * mult, change_hi = conf.high * mult
     )
-  g20 |>
+  out <- g20 |>
     full_join(g45, by = c("outcome", "sex", "contrast_label")) |>
     full_join(ch, by = c("outcome", "sex", "contrast_label"))
+  out |>
+    mutate(
+      gap20_jama = fmt_est_ci(gap20, gap20_lo, gap20_hi, digits = digits),
+      gap45_jama = fmt_est_ci(gap45, gap45_lo, gap45_hi, digits = digits),
+      change_jama = fmt_est_ci(change, change_lo, change_hi, digits = digits),
+      sex = sex_lab(sex)
+    )
 }
 table2 <- bind_rows(
   table2_from_res(
     list(cmp_all = cmp_all, cmp_change = cmp_change),
-    "CES-D z"
+    "CES-D", unit = "points", digits = 2
   ),
-  table2_from_res(jama_store$ideation, "Suicidal ideation"),
-  table2_from_res(jama_store$binge, "Heavy episodic drinking"),
-  table2_from_res(jama_store$drug, "Drug use")
+  table2_from_res(jama_store$ideation, "Suicidal ideation", "percentage_points", 1),
+  table2_from_res(jama_store$binge, "Heavy episodic drinking", "percentage_points", 1),
+  table2_from_res(jama_store$drug, "Drug use", "percentage_points", 1)
 )
 write_csv(table2, file.path(OUT_DIR, "tables", "Table2_gaps_20_45_change.csv"))
-message("Table 2 and Figures 1–3 written")
+# Manuscript-ready display columns only
+table2_jama <- table2 |>
+  transmute(
+    Outcome = outcome,
+    Sex = sex,
+    `Sexual orientation` = contrast_label,
+    `Gap at age 20 (95% CI)` = gap20_jama,
+    `Gap at age 45 (95% CI)` = gap45_jama,
+    `Change, 45 minus 20 (95% CI)` = change_jama,
+    Unit = dplyr::recode(
+      unit,
+      points = "CES-D points",
+      percentage_points = "Percentage points"
+    )
+  )
+write_csv(table2_jama, file.path(OUT_DIR, "tables", "Table2_jama.csv"))
+
+# Optional SMD supplement for CES-D (points / Wave IV SD)
+if (is.finite(CESD_W4_SD) && CESD_W4_SD > 0) {
+  table2_smd <- table2 |>
+    filter(outcome == "CES-D") |>
+    mutate(
+      across(
+        c(gap20, gap20_lo, gap20_hi, gap45, gap45_lo, gap45_hi, change, change_lo, change_hi),
+        ~ .x / CESD_W4_SD
+      ),
+      unit = "SD units (Wave IV)",
+      gap20_jama = fmt_est_ci(gap20, gap20_lo, gap20_hi, digits = 2),
+      gap45_jama = fmt_est_ci(gap45, gap45_lo, gap45_hi, digits = 2),
+      change_jama = fmt_est_ci(change, change_lo, change_hi, digits = 2)
+    )
+  write_csv(table2_smd, file.path(OUT_DIR, "tables", "eTable_cesd_gaps_smd.csv"))
+  write_csv(
+    tibble(
+      CESD_W4_MU = CESD_W4_MU,
+      CESD_W4_SD = CESD_W4_SD,
+      note = "Primary Table 2 CES-D gaps are in harmonized sum points; SMD = points / CESD_W4_SD"
+    ),
+    file.path(OUT_DIR, "tables", "cesd_w4_standardization_constants.csv")
+  )
+}
+message("Table 2 and Figures 1–3 written (JAMA points / percentage points)")
 
 # Remaining notes: W6 partner counts are past-12mo only (not lifetime).
 
@@ -2320,7 +2529,7 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
 
     fits_i <- tryCatch({
       des_i <- build_design(dat_i, "analysis_weight")
-      fml <- cesd_z ~ (age_ns1 + age_ns2 + age_ns3 + age_ns4) * so_group +
+      fml <- cesd ~ (age_ns1 + age_ns2 + age_ns3 + age_ns4) * so_group +
         race_eth + parent_ed_cat + family_structure + nativity_us + mode_cov
       list(
         male = survey::svyglm(fml, design = subset(des_i, sex == "male")),
@@ -2445,7 +2654,7 @@ if (isTRUE(RUN_MI)) {
 ## 17. Sensitivity analyses (Paper 1 plan) -------------------------------------
 
 fit_cesd_design <- function(design_m, design_f) {
-  fml <- cesd_z ~ (age_ns1 + age_ns2 + age_ns3 + age_ns4) * so_group +
+  fml <- cesd ~ (age_ns1 + age_ns2 + age_ns3 + age_ns4) * so_group +
     race_eth + parent_ed_cat + family_structure + nativity_us + mode_cov
   list(
     male = survey::svyglm(fml, design = design_m),
@@ -2498,9 +2707,9 @@ export_sens_cesd <- function(tag, design_sub = NULL, dat_sub = NULL,
     paste0("sens_", tag, "_cesd"),
     res$preds, res$gaps, res$cmp_all, res$cmp_change, res$gap_change,
     paste0("CES-D sensitivity (", tag, ")", title_extra),
-    "Predicted mean (CES-D z)",
+    "Predicted mean CES-D score, points",
     paste0("Orientation gap vs exclusively heterosexual (", tag, ")"),
-    "Mean difference (SD units)"
+    "Mean difference, points"
   )
   invisible(res)
 }
@@ -2513,7 +2722,7 @@ if (isTRUE(RUN_SENSITIVITY)) {
   lmm_age_sd <- stats::sd(dat_an$age, na.rm = TRUE)
   lmm_dat <- dat_an |>
     filter(
-      !is.na(cesd_z), !is.na(age), !is.na(so_group), !is.na(CLUSTER2),
+      !is.na(cesd), !is.na(age), !is.na(so_group), !is.na(CLUSTER2),
       !is.na(race_eth), !is.na(parent_ed_cat), !is.na(family_structure),
       !is.na(nativity_us), !is.na(mode_cov)
     ) |>
@@ -2534,10 +2743,10 @@ if (isTRUE(RUN_SENSITIVITY)) {
       check.conv.grad = lme4::.makeCC("warning", tol = 0.002, relTol = NULL)
     )
     # Scaled age in random slope; FE still use fixed spline basis
-    fml_full <- cesd_z ~ (age_ns1 + age_ns2 + age_ns3 + age_ns4) * so_group +
+    fml_full <- cesd ~ (age_ns1 + age_ns2 + age_ns3 + age_ns4) * so_group +
       race_eth + parent_ed_cat + family_structure + nativity_us + mode_cov +
       (1 | CLUSTER2_f) + (1 + age_c | AID_f)
-    fml_int <- cesd_z ~ (age_ns1 + age_ns2 + age_ns3 + age_ns4) * so_group +
+    fml_int <- cesd ~ (age_ns1 + age_ns2 + age_ns3 + age_ns4) * so_group +
       race_eth + parent_ed_cat + family_structure + nativity_us + mode_cov +
       (1 | CLUSTER2_f) + (1 | AID_f)
     fit <- tryCatch(
@@ -2675,7 +2884,7 @@ if (isTRUE(RUN_SENSITIVITY)) {
       plot_traj_linetype(
         lmm_preds, "estimate", "conf.low", "conf.high", "so_label",
         "CES-D LMM sensitivity (unweighted, model-based; random intercept/slope)",
-        "Predicted mean (CES-D z)",
+        "Predicted mean CES-D score, points",
         file.path(OUT_DIR, "figures", "fig_sens_lmm_cesd_curves.pdf")
       )
     }
@@ -2683,7 +2892,7 @@ if (isTRUE(RUN_SENSITIVITY)) {
       plot_gap_linetype(
         lmm_gaps,
         "Orientation gap (LMM sensitivity; FE SEs, re.form = NA)",
-        "Mean difference (SD units)",
+        "Mean difference, points",
         file.path(OUT_DIR, "figures", "fig_sens_lmm_cesd_gaps.pdf")
       )
     }
