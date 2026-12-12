@@ -63,3 +63,11 @@
 2. **Person-averaged gaps:** standardization rows are the fitted model-frame rows (that sex and outcome-complete sample), then one row per AID.
 3. **MI retention:** `ssa_w1` is not imputed. Missing attraction is a modeled level (`ssa_w1_f`), matching the complete-case missing-indicator retention model, so those persons still receive a weight.
 4. **Output lock:** exclusive create (`open = "wx"`) so two runs cannot both pass a non-atomic existence check.
+
+## 2026-12-12 — Retention glm weight scale (Table 1 race)
+
+**Decision.** The pre-specified analysis weight stays GSWGT1 × retention IPW, with predicted retention truncated to [0.05, 0.95]. The race/ethnicity coding is unchanged (H1GI4 and H1GI6A–E).
+
+**Bug.** `glm(..., family = quasibinomial(), weights = GSWGT1)` did not converge. GSWGT1 is about 10^2–10^4, and the coefficients exploded (~1e14), so predicted retention collapsed to 0 or 1. Truncation then set IPW to 20 or about 1.05 for essentially every retained person, in a sex-by-race pattern. Weighted Table 1 race for exclusively heterosexual women was about 30% White and 62% Black. The same GSWGT1 design, without that IPW, is about 65% White and 15% Black for both sexes. The multiple-imputation retention glm had the same unscaled weight.
+
+**Fix.** `fit_retention_glm()` divides GSWGT1 by its mean before `glm()`. That does not change the weighted score equations, and the fit is required to converge. Both the complete-case IPW and each MI draw use it.
