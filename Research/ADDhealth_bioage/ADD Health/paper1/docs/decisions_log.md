@@ -40,7 +40,26 @@
 - **Sensitivity designs (item 7):** `export_sens_cesd` builds on the full PSU frame then `subset()`; `so_tv` uses `.sens_keep` on the full frame.
 - **Refusals (item 5):** disclosed only — ICPSR .rda collapses refusal/DK/skip to NA; small bias toward the null.
 - **Drug contents (item 6):** `table0_drug_window_by_wave.csv` now includes a `content_note` per wave.
-- **Binary standardization (item 9):** Methods note in script — person-wave covariate average.
+- **Binary standardization (item 9):** Primary estimands average over person-wave rows (disclosed). Sensitivity exports `sens_personavg_{sui_ideation,binge,drug}_gaps_by_age.csv` average over one row per AID.
 - **W6 age (item 10):** mid-year (`IYEAR6 + 0.5`) documented in code.
 - **TV discordance (item 11):** `so_group_tv` uses that wave's attraction/partners (plus Wave I SSA).
 - **W3 CES-D wording (item 12):** enjoyed life (H3SP11) named in harmonization comments.
+
+## 2026-12-12 — Next code pass (MI retention + drug/person sens)
+
+**Decision.** No change to primary estimands.
+
+1. **MI retention glm** now matches complete-case audit #8 predictors: sex, race/ethnicity, parental education, family structure, nativity, SSA, Wave I suicidal ideation, Wave I CES-D (imputed each draw rather than missing-indicator).
+2. **Wave IV lifetime drug sensitivity:** `drug_ever_w4` (H4TO65B–E) replaces past-30-day `drug_bin` on Wave IV rows only; exports `sens_drug_ever_w4_*`. Primary drug outcome stays past-30-day (H4TO71/H4TO99).
+3. **Person-averaged binary gaps (audit #9):** sensitivity for ideation, binge, and drug using one analytic row per AID.
+
+**Reason.** Close the remaining audit code gaps after the full M=20 re-run; keep primary analysis unchanged.
+
+## 2026-12-12 — Sourcery follow-up on the remaining-audit pass
+
+**Decision.** Primary estimands unchanged.
+
+1. **`drug_ever_w4`:** a yes on any H4TO65 item is ever-used; all four observed and none yes is never; any incomplete checklist with no yes stays missing. The lifetime sensitivity sets Wave IV `drug_bin` to missing when `drug_ever_w4` is missing (no fallback to past-30-day). `any_yes()` itself is unchanged, so primary drug and diagnosis composites are unchanged.
+2. **Person-averaged gaps:** standardization rows are the fitted model-frame rows (that sex and outcome-complete sample), then one row per AID.
+3. **MI retention:** `ssa_w1` is not imputed. Missing attraction is a modeled level (`ssa_w1_f`), matching the complete-case missing-indicator retention model, so those persons still receive a weight.
+4. **Output lock:** exclusive create (`open = "wx"`) so two runs cannot both pass a non-atomic existence check.
