@@ -496,6 +496,29 @@ plot_gap_linetype <- function(df, title, ylab, outfile) {
   invisible(p)
 }
 
+# GSWGT1 is about 10^2–10^4. As a raw glm() frequency weight, IRLS diverges
+# (coefficients ~1e14; predicted retention collapses to 0 or 1). The 0.05–0.95
+# cap then assigns IPW 20 or ~1.05 in a sex-by-race pattern and distorts
+# Table 1. Dividing by the mean leaves the weighted score equations unchanged.
+fit_retention_glm <- function(formula, data, weight = "GSWGT1") {
+  w <- as.numeric(data[[weight]])
+  if (length(w) != nrow(data) || any(!is.finite(w) | w <= 0)) {
+    stop("Retention weights must be positive and finite")
+  }
+  data$.ret_w <- w / mean(w)
+  fit <- stats::glm(
+    formula = formula,
+    data = data,
+    family = quasibinomial(),
+    weights = .ret_w,
+    control = stats::glm.control(maxit = 100, epsilon = 1e-8)
+  )
+  if (!isTRUE(fit$converged)) {
+    stop("Retention glm did not converge after scaling ", weight, " to mean 1")
+  }
+  fit
+}
+
 build_design <- function(dat, weight_var = "analysis_weight") {
   # Guidelines: ids = CLUSTER2; no strata in public use; nest = TRUE.
   # Prefer building on the full file then subset(); this helper remains for
@@ -1323,15 +1346,15 @@ ret_dat <- cov_w1 |>
   ) |>
   assert_unique_aid("ret_dat")
 
-# Fit retention model on cases with GSWGT1 (complete-ish covariates)
+# Fit retention model on cases with GSWGT1 (complete-ish covariates).
+# Weights are scaled inside fit_retention_glm(); raw GSWGT1 does not converge.
 ret_fit_dat <- ret_dat |>
   filter(!is.na(GSWGT1), GSWGT1 > 0, !is.na(retained_adult), !is.na(sex))
-ret_fit <- glm(
+ret_fit <- fit_retention_glm(
   retained_adult ~ sex + ret_race + ret_ped + ret_fam + ret_nat + ret_ssa +
     ret_si + ret_cesd + ret_cesd_miss,
   data = ret_fit_dat,
-  family = quasibinomial(),
-  weights = GSWGT1
+  weight = "GSWGT1"
 )
 ret_dat$p_ret <- as.numeric(predict(ret_fit, newdata = ret_dat, type = "response"))
 ret_dat$p_ret <- pmin(pmax(ret_dat$p_ret, 0.05), 0.95)
@@ -1351,6 +1374,13 @@ ret_wt_summary <- ret_dat |>
     final_wt_max_over_median = max(GSWGT1 * ret_ipw, na.rm = TRUE) / median(GSWGT1 * ret_ipw, na.rm = TRUE)
   )
 write_csv(ret_wt_summary, file.path(OUT_DIR, "tables", "etable_retention_weight_summary.csv"))
+message(
+  "Retention IPW: n=", ret_wt_summary$n_persons,
+  " | p<0.05 truncated=", ret_wt_summary$n_p_truncated_low,
+  " | p>0.95 truncated=", ret_wt_summary$n_p_truncated_high,
+  " | IPW median=", round(ret_wt_summary$ipw_p50, 3),
+  " max=", round(ret_wt_summary$ipw_max, 3)
+)
 
 stacked <- stacked |>
   left_join(ret_dat |> select(AID, ret_ipw, retained_adult), by = "AID") |>
@@ -2764,12 +2794,11 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
     # Richer retention model (matches complete-case audit #8 predictors).
     # ssa_w1_f includes a missing level so glm()/predict() keep those persons.
     ret_fit_i <- tryCatch(
-      glm(
+      fit_retention_glm(
         retained_adult_num ~ sex + race_eth + parent_ed_cat + family_structure +
           nativity_us + ssa_w1_f + sui_ideation_w1 + cesd_w1,
         data = pers_i |> filter(!is.na(GSWGT1), GSWGT1 > 0, !is.na(retained_adult_num)),
-        family = quasibinomial(),
-        weights = GSWGT1
+        weight = "GSWGT1"
       ),
       error = function(e) {
         warning("MI draw ", i, " retention glm failed: ", e$message); NULL
