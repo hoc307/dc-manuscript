@@ -1,5 +1,7 @@
 # Code audit: paper1-psychiatric-disparities.R (2,983 lines), 12 Dec 2026
 
+**Status (12 Dec 2026, later the same day).** Items below are the original findings. Current primary Wave IV drug use is past-30-day marijuana or favorite other drug (H4TO71 / H4TO99). The lifetime checklist (H4TO65B–E) is a sensitivity only (`drug_ever_w4`; incomplete checklists stay missing). See `docs/decisions_log.md`.
+
 How the audit was done: I read the script and checked item codes and wording against the ICPSR 21600 v27 codebooks. Raw value distributions were checked against `r0_reserved_code_audit.csv`. Outputs were checked from `Restricted_data/Results/paper1_smoke/tables`. No data files were opened. Line numbers refer to the 12 Dec 02:24 version.
 
 ## Errors that change results (fix before the final run)

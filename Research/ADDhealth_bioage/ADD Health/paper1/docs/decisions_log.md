@@ -54,3 +54,12 @@
 3. **Person-averaged binary gaps (audit #9):** sensitivity for ideation, binge, and drug using one analytic row per AID.
 
 **Reason.** Close the remaining audit code gaps after the full M=20 re-run; keep primary analysis unchanged.
+
+## 2026-12-12 — Sourcery follow-up on the remaining-audit pass
+
+**Decision.** Primary estimands unchanged.
+
+1. **`drug_ever_w4`:** a yes on any H4TO65 item is ever-used; all four observed and none yes is never; any incomplete checklist with no yes stays missing. The lifetime sensitivity sets Wave IV `drug_bin` to missing when `drug_ever_w4` is missing (no fallback to past-30-day). `any_yes()` itself is unchanged, so primary drug and diagnosis composites are unchanged.
+2. **Person-averaged gaps:** standardization rows are the fitted model-frame rows (that sex and outcome-complete sample), then one row per AID.
+3. **MI retention:** `ssa_w1` is not imputed. Missing attraction is a modeled level (`ssa_w1_f`), matching the complete-case missing-indicator retention model, so those persons still receive a weight.
+4. **Output lock:** exclusive create (`open = "wx"`) so two runs cannot both pass a non-atomic existence check.

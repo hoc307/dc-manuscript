@@ -61,7 +61,7 @@
 #   #6 Drug contents differ by wave; see table0_drug_window_by_wave.csv.
 #   #7 Sensitivity: full PSU design then subset() (export_sens_cesd).
 #   #8 Retention IPW: + family, CES-D, ideation; missing indicators; weight eTable.
-#   #9 Binary gaps averaged over person-wave covariate mix (Methods note).
+#   #9 Primary binary gaps: person-wave mix. Sensitivity: one row per AID.
 #   #10 W6 age = mid-year (no IMONTH6).
 #   #11 so_group_tv discordance uses that wave's attraction/partners.
 #   #12 W3 CES-D positive item = "enjoyed life" (H3SP11), not "happy".
@@ -119,15 +119,22 @@ message(
   " RUN_SENSITIVITY=", RUN_SENSITIVITY
 )
 
-# Prevent concurrent writers to the same ADDHEALTH_OUT (Sourcery #10)
+# Prevent concurrent writers to the same ADDHEALTH_OUT.
+# Exclusive create ("wx") is atomic: the loser errors instead of both passing
+# a file.exists() check and then mixing outputs.
 LOCK_FILE <- file.path(OUT_DIR, ".paper1_run.lock")
-if (file.exists(LOCK_FILE)) {
+lock_con <- tryCatch(
+  file(LOCK_FILE, open = "wx"),
+  error = function(e) NULL
+)
+if (is.null(lock_con)) {
   stop(
     "Another Paper 1 run appears active (lock: ", LOCK_FILE, "). ",
     "Delete the lock if stale, or set ADDHEALTH_OUT to a different folder."
   )
 }
-writeLines(c(as.character(Sys.getpid()), format(Sys.time(), tz = "UTC")), LOCK_FILE)
+writeLines(c(as.character(Sys.getpid()), format(Sys.time(), tz = "UTC")), lock_con)
+close(lock_con)
 on.exit({
   unlink(LOCK_FILE, force = TRUE)
 }, add = TRUE)
@@ -852,8 +859,16 @@ w4 <- load_icpsr_rda("0022") |> upper_names() |>
     drug_bin = as.integer(
       (!is.na(mj_30_w4) & mj_30_w4 > 0) | (!is.na(favdrug_30_w4) & favdrug_30_w4 > 0)
     ),
-    # Lifetime ever-used checklist retained for optional sensitivity only
-    drug_ever_w4 = any_yes(mj, cocaine, meth, other_illicit),
+    # Lifetime ever-used checklist for sensitivity only. A yes on any item is
+    # ever-used; all four observed and none yes is never; any gap with no yes
+    # stays missing (do not treat an incomplete checklist as nonuse).
+    drug_ever_w4 = {
+      M <- cbind(mj, cocaine, meth, other_illicit)
+      ever <- as.integer(rowSums(M == 1, na.rm = TRUE) > 0)
+      ever[rowSums(!is.na(M)) < ncol(M) & ever == 0L] <- NA_integer_
+      ever[rowSums(!is.na(M)) == 0L] <- NA_integer_
+      ever
+    },
     binge_4 = NA_real_,
     binge_5 = NA_real_,
     dx_dep_bin = as.integer(dx_dep == 1),
@@ -1875,34 +1890,33 @@ binary_change <- function(fit, g) {
 }
 
 # Audit #9 sensitivity: average over persons (one row per AID), not person-waves.
-# Take the first complete analytic row per AID from the survey design frame so
-# repeatedly observed respondents are not over-weighted in standardization.
+# Restrict to the fitted estimation sample (model-frame rows), then keep the
+# first row per AID so other sexes and outcome-incomplete rows are excluded.
 cf_at_ages_person <- function(fit, ages_vec) {
-  des <- fit$survey.design
-  v <- des$variables
-  need <- c(
-    "AID", "so_group", "race_eth", "parent_ed_cat", "family_structure",
-    "nativity_us", "mode_cov", "analysis_weight",
-    "age_ns1", "age_ns2", "age_ns3", "age_ns4"
-  )
-  miss <- setdiff(need, names(v))
-  if (length(miss)) {
-    stop("cf_at_ages_person missing columns: ", paste(miss, collapse = ", "))
-  }
-  # Keep estimation-sample rows (complete on outcome + covariates in model frame)
+  v <- fit$survey.design$variables
   mf <- model.frame(fit)
-  # Align by row order of design after subset used for fit
-  # Prefer AID join when available on both
-  v$.row_id <- seq_len(nrow(v))
-  # One row per person: first wave with non-missing key covariates
-  one <- v |>
-    dplyr::filter(
-      !is.na(so_group), !is.na(race_eth), !is.na(parent_ed_cat),
-      !is.na(family_structure), !is.na(nativity_us), !is.na(mode_cov),
-      !is.na(analysis_weight), analysis_weight > 0
-    ) |>
+  if (!"AID" %in% names(v)) {
+    stop("cf_at_ages_person: AID missing from the survey design")
+  }
+  # Row names survive survey::subset(); they are not positions in the
+  # subsetted data frame, so match by name rather than as.integer().
+  rn <- rownames(mf)
+  if (is.null(rn) || !length(rn) || !all(rn %in% rownames(v))) {
+    stop("cf_at_ages_person: model-frame rows do not index the survey design")
+  }
+  est <- v[rn, , drop = FALSE]
+  est$.row_id <- match(rn, rownames(v))
+  one <- est |>
+    dplyr::filter(!is.na(analysis_weight), analysis_weight > 0) |>
     dplyr::arrange(AID, .row_id) |>
     dplyr::distinct(AID, .keep_all = TRUE)
+  if (nrow(one) < 2L) stop("cf_at_ages_person: fewer than 2 persons in the estimation sample")
+  for (nm in intersect(
+    c("so_group", "race_eth", "parent_ed_cat", "family_structure", "mode_cov"),
+    names(mf)
+  )) {
+    one[[nm]] <- factor(as.character(one[[nm]]), levels = levels(mf[[nm]]))
+  }
   one$w <- one$analysis_weight
   B <- make_age_ns_grid(ages_vec)
   dplyr::bind_rows(lapply(seq_along(ages_vec), function(i) {
@@ -2587,8 +2601,13 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
       family_structure = factor(family_structure),
       sex = factor(sex),
       cesd_w1 = cesd,
-      # Align with complete-case IPW (audit #8): Wave I mental health predictors
-      sui_ideation_w1 = factor(sui_ideation_bin, levels = c(0, 1))
+      # Align with complete-case IPW (audit #8): Wave I mental health predictors.
+      # ssa_w1 is not imputed (exposure-adjacent); missing is its own level, as
+      # in the complete-case retention model, so those persons still get a weight.
+      sui_ideation_w1 = factor(sui_ideation_bin, levels = c(0, 1)),
+      ssa_w1_f = forcats::fct_na_value_to_level(
+        factor(ssa_w1, levels = c(0, 1)), "missing"
+      )
     )
   stopifnot(dplyr::n_distinct(pers$retained_adult) == 2L)
 
@@ -2653,11 +2672,11 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
   imp_person_sex <- function(dsex, seed_i) {
     keep <- c(
       "AID", "retained_adult", "race_eth", "parent_ed_cat", "family_structure",
-      "nativity_us", "CLUSTER2_f", "log_wt", "ssa_w1", "cesd_w1", "sui_ideation_w1"
+      "nativity_us", "CLUSTER2_f", "log_wt", "ssa_w1_f", "cesd_w1", "sui_ideation_w1"
     )
     d <- dsex[, keep, drop = FALSE]
     meth <- mice::make.method(d)
-    meth[c("AID", "retained_adult", "CLUSTER2_f", "log_wt", "ssa_w1")] <- ""
+    meth[c("AID", "retained_adult", "CLUSTER2_f", "log_wt", "ssa_w1_f")] <- ""
     if (anyNA(d$race_eth)) meth["race_eth"] <- "polyreg"
     if (anyNA(d$parent_ed_cat)) meth["parent_ed_cat"] <- "polyreg"
     if (anyNA(d$family_structure)) meth["family_structure"] <- "polyreg"
@@ -2737,17 +2756,17 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
 
     # Retention IPW on retained + non-retained Wave I persons (each draw)
     pers_i <- pers |>
-      select(AID, sex, ssa_w1, GSWGT1, retained_adult, CLUSTER2) |>
+      select(AID, sex, ssa_w1_f, GSWGT1, retained_adult, CLUSTER2) |>
       left_join(completed_p, by = "AID") |>
       mutate(
-        retained_adult_num = as.integer(as.character(retained_adult)),
-        ssa_w1 = as.integer(ssa_w1)
+        retained_adult_num = as.integer(as.character(retained_adult))
       )
-    # Richer retention model (matches complete-case audit #8 predictors)
+    # Richer retention model (matches complete-case audit #8 predictors).
+    # ssa_w1_f includes a missing level so glm()/predict() keep those persons.
     ret_fit_i <- tryCatch(
       glm(
         retained_adult_num ~ sex + race_eth + parent_ed_cat + family_structure +
-          nativity_us + ssa_w1 + sui_ideation_w1 + cesd_w1,
+          nativity_us + ssa_w1_f + sui_ideation_w1 + cesd_w1,
         data = pers_i |> filter(!is.na(GSWGT1), GSWGT1 > 0, !is.na(retained_adult_num)),
         family = quasibinomial(),
         weights = GSWGT1
@@ -3263,10 +3282,12 @@ if (isTRUE(RUN_SENSITIVITY)) {
   message("Sensitivity: Wave IV lifetime drug checklist (drug_ever_w4)...")
   stacked_drug_ever <- des_all$variables |>
     mutate(
-      drug_bin = dplyr::if_else(
-        wave == 4L & !is.na(drug_ever_w4),
-        as.integer(drug_ever_w4),
-        as.integer(drug_bin)
+      # Wave IV uses the lifetime checklist only. Missing lifetime stays missing
+      # (do not fall back to the past-30-day item).
+      drug_bin = dplyr::case_when(
+        wave == 4L & !is.na(drug_ever_w4) ~ as.integer(drug_ever_w4),
+        wave == 4L ~ NA_integer_,
+        TRUE ~ as.integer(drug_bin)
       ),
       # Placeholder weight so svydesign accepts the full PSU frame (NA weights fail)
       .des_w = dplyr::if_else(
