@@ -679,6 +679,7 @@ w1 <- w1_full |>
     dx_both = NA_real_,
     dx_cat = NA_character_,
     dx_dep_anx = NA_real_,   # adult waves only
+    drug_ever_w4 = NA_real_, # W4 lifetime checklist only
     antidep = NA_real_       # W5/W6 medication files
   )
 
@@ -719,6 +720,7 @@ w2 <- load_icpsr_rda("0005") |> upper_names() |>
     dx_both = NA_real_,
     dx_cat = NA_character_,
     dx_dep_anx = NA_real_,
+    drug_ever_w4 = NA_real_,
     antidep = NA_real_
   )
 
@@ -787,6 +789,7 @@ w3 <- load_icpsr_rda("0008") |> upper_names() |>
     dx_both = NA_real_,
     dx_cat = NA_character_,
     dx_dep_anx = NA_real_,
+    drug_ever_w4 = NA_real_,
     antidep = NA_real_
   )
 
@@ -913,6 +916,7 @@ w5 <- load_icpsr_rda("0032") |> upper_names() |>
       as.integer(!is.na(mj_30) & mj_30 > 0),
       rx_sed, rx_trq, rx_stm, rx_pain, coc_30, meth_30, her_30, oth_30
     ),
+    drug_ever_w4 = NA_real_,
     binge_4 = NA_real_,
     binge_5 = NA_real_,
     dx_dep_bin = as.integer(dx_dep == 1),
@@ -981,6 +985,7 @@ w6 <- load_icpsr_rda("0043") |> upper_names() |>
       as.integer(!is.na(mj_30) & mj_30 > 0),
       rx_sed, rx_trq, rx_stm, rx_pain, coc_30, meth_30, her_30, oth_30
     ),
+    drug_ever_w4 = NA_real_,
     dx_dep_bin = as.integer(dx_dep == 1),
     dx_anx_bin = as.integer(dx_anx == 1),
     dx_both = as.integer(dx_dep == 1 & dx_anx == 1),
@@ -1199,7 +1204,7 @@ cov_w1 <- w1 |>
 long_vars <- c(
   "AID", "wave", "age", "mode", "cesd",
   "sui_ideation_bin", "sui_attempt_bin", "binge_bin", "binge_4", "binge_5",
-  "drug_bin", "dx_dep", "dx_anx", "dx_dep_bin", "dx_anx_bin", "dx_both",
+  "drug_bin", "drug_ever_w4", "dx_dep", "dx_anx", "dx_dep_bin", "dx_anx_bin", "dx_both",
   "dx_cat", "dx_dep_anx", "antidep"
 )
 
@@ -1869,6 +1874,62 @@ binary_change <- function(fit, g) {
     )
 }
 
+# Audit #9 sensitivity: average over persons (one row per AID), not person-waves.
+# Take the first complete analytic row per AID from the survey design frame so
+# repeatedly observed respondents are not over-weighted in standardization.
+cf_at_ages_person <- function(fit, ages_vec) {
+  des <- fit$survey.design
+  v <- des$variables
+  need <- c(
+    "AID", "so_group", "race_eth", "parent_ed_cat", "family_structure",
+    "nativity_us", "mode_cov", "analysis_weight",
+    "age_ns1", "age_ns2", "age_ns3", "age_ns4"
+  )
+  miss <- setdiff(need, names(v))
+  if (length(miss)) {
+    stop("cf_at_ages_person missing columns: ", paste(miss, collapse = ", "))
+  }
+  # Keep estimation-sample rows (complete on outcome + covariates in model frame)
+  mf <- model.frame(fit)
+  # Align by row order of design after subset used for fit
+  # Prefer AID join when available on both
+  v$.row_id <- seq_len(nrow(v))
+  # One row per person: first wave with non-missing key covariates
+  one <- v |>
+    dplyr::filter(
+      !is.na(so_group), !is.na(race_eth), !is.na(parent_ed_cat),
+      !is.na(family_structure), !is.na(nativity_us), !is.na(mode_cov),
+      !is.na(analysis_weight), analysis_weight > 0
+    ) |>
+    dplyr::arrange(AID, .row_id) |>
+    dplyr::distinct(AID, .keep_all = TRUE)
+  one$w <- one$analysis_weight
+  B <- make_age_ns_grid(ages_vec)
+  dplyr::bind_rows(lapply(seq_along(ages_vec), function(i) {
+    d <- one
+    d[paste0("age_ns", 1:4)] <- B[rep(i, nrow(d)), ]
+    d$age_t <- ages_vec[i]
+    d
+  }))
+}
+
+binary_gap_person <- function(fit, g, ages_vec = ages) {
+  dplyr::bind_rows(lapply(ages_vec, function(a) {
+    marginaleffects::avg_comparisons(
+      fit,
+      newdata = cf_at_ages_person(fit, a),
+      variables = list(so_group = c("het", g)),
+      wts = "w"
+    ) |>
+      as_tibble() |>
+      mutate(
+        age = a,
+        contrast_so = g,
+        contrast_label = label_so(g)
+      )
+  }))
+}
+
 finalize_preds <- function(pred_df) {
   pred_df |> mutate(so_label = label_so(so_group))
 }
@@ -2525,7 +2586,9 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
       parent_ed_cat = factor(parent_ed_cat),
       family_structure = factor(family_structure),
       sex = factor(sex),
-      cesd_w1 = cesd
+      cesd_w1 = cesd,
+      # Align with complete-case IPW (audit #8): Wave I mental health predictors
+      sui_ideation_w1 = factor(sui_ideation_bin, levels = c(0, 1))
     )
   stopifnot(dplyr::n_distinct(pers$retained_adult) == 2L)
 
@@ -2564,6 +2627,8 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
     n_miss_parent_ed_cat = miss_person$parent_ed_cat,
     n_miss_family_structure = miss_person$family_structure,
     n_miss_nativity_us = miss_person$nativity_us,
+    n_miss_cesd_w1 = sum(is.na(pers$cesd_w1)),
+    n_miss_sui_ideation_w1 = sum(is.na(pers$sui_ideation_w1)),
     n_miss_mode_cov_waves = miss_wave$mode_cov
   )
   message(
@@ -2588,7 +2653,7 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
   imp_person_sex <- function(dsex, seed_i) {
     keep <- c(
       "AID", "retained_adult", "race_eth", "parent_ed_cat", "family_structure",
-      "nativity_us", "CLUSTER2_f", "log_wt", "ssa_w1", "cesd_w1"
+      "nativity_us", "CLUSTER2_f", "log_wt", "ssa_w1", "cesd_w1", "sui_ideation_w1"
     )
     d <- dsex[, keep, drop = FALSE]
     meth <- mice::make.method(d)
@@ -2598,6 +2663,7 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
     if (anyNA(d$family_structure)) meth["family_structure"] <- "polyreg"
     if (anyNA(d$nativity_us)) meth["nativity_us"] <- "logreg"
     if (anyNA(d$cesd_w1)) meth["cesd_w1"] <- "pmm"
+    if (anyNA(d$sui_ideation_w1)) meth["sui_ideation_w1"] <- "logreg"
     pred <- mice::make.predictorMatrix(d)
     pred[, "AID"] <- 0
     pred["AID", ] <- 0
@@ -2642,12 +2708,13 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
       mice::complete(imp_pers$male, i),
       mice::complete(imp_pers$female, i)
     ) |>
-      select(AID, race_eth, parent_ed_cat, family_structure, nativity_us) |>
+      select(AID, race_eth, parent_ed_cat, family_structure, nativity_us, cesd_w1, sui_ideation_w1) |>
       mutate(
         nativity_us = as.integer(as.character(nativity_us)),
         parent_ed_cat = factor(parent_ed_cat, levels = levels(droplevels(pers$parent_ed_cat))),
         family_structure = factor(family_structure, levels = levels(droplevels(pers$family_structure))),
-        race_eth = factor(race_eth, levels = levels(droplevels(pers$race_eth)))
+        race_eth = factor(race_eth, levels = levels(droplevels(pers$race_eth))),
+        sui_ideation_w1 = factor(sui_ideation_w1, levels = c(0, 1))
       )
 
     if (!is.null(imp_mode$male) || !is.null(imp_mode$female)) {
@@ -2676,9 +2743,11 @@ run_covariate_mi <- function(stacked_full, m = MI_M) {
         retained_adult_num = as.integer(as.character(retained_adult)),
         ssa_w1 = as.integer(ssa_w1)
       )
+    # Richer retention model (matches complete-case audit #8 predictors)
     ret_fit_i <- tryCatch(
       glm(
-        retained_adult_num ~ sex + race_eth + parent_ed_cat + nativity_us + ssa_w1,
+        retained_adult_num ~ sex + race_eth + parent_ed_cat + family_structure +
+          nativity_us + ssa_w1 + sui_ideation_w1 + cesd_w1,
         data = pers_i |> filter(!is.na(GSWGT1), GSWGT1 > 0, !is.na(retained_adult_num)),
         family = quasibinomial(),
         weights = GSWGT1
@@ -3187,6 +3256,118 @@ if (isTRUE(RUN_SENSITIVITY)) {
   } else {
     warning("Time-varying SO sensitivity: too few person-waves")
   }
+
+  # (g) Wave IV lifetime drug checklist as sensitivity (audit #4)
+  # Primary drug_bin uses past-30-day W4 items; this restores H4TO65B–E ever-used
+  # on Wave IV rows only and re-runs the drug age-trajectory pipeline.
+  message("Sensitivity: Wave IV lifetime drug checklist (drug_ever_w4)...")
+  stacked_drug_ever <- des_all$variables |>
+    mutate(
+      drug_bin = dplyr::if_else(
+        wave == 4L & !is.na(drug_ever_w4),
+        as.integer(drug_ever_w4),
+        as.integer(drug_bin)
+      ),
+      # Placeholder weight so svydesign accepts the full PSU frame (NA weights fail)
+      .des_w = dplyr::if_else(
+        !is.na(analysis_weight) & analysis_weight > 0, analysis_weight, 1
+      ),
+      .sens_keep = as.integer(
+        analytic == 1L & !is.na(drug_bin) & !is.na(analysis_weight) &
+          analysis_weight > 0
+      )
+    )
+  if (sum(stacked_drug_ever$.sens_keep, na.rm = TRUE) > 100L) {
+    des_drug_ever_all <- survey::svydesign(
+      ids = ~CLUSTER2, nest = TRUE, weights = ~.des_w,
+      data = stacked_drug_ever
+    )
+    des_drug_ever <- subset(des_drug_ever_all, .sens_keep == 1L)
+    des_drug_ever_m <- droplevels_design(subset(des_drug_ever, sex == "male"))
+    des_drug_ever_f <- droplevels_design(subset(des_drug_ever, sex == "female"))
+    fit_de_m <- tryCatch(
+      fit_outcome_sex(des_drug_ever_m, "drug_bin", binary = TRUE),
+      error = function(e) {
+        warning("drug_ever_w4 male fit: ", e$message); NULL
+      }
+    )
+    fit_de_f <- tryCatch(
+      fit_outcome_sex(des_drug_ever_f, "drug_bin", binary = TRUE),
+      error = function(e) {
+        warning("drug_ever_w4 female fit: ", e$message); NULL
+      }
+    )
+    if (!is.null(fit_de_m) && !is.null(fit_de_f)) {
+      res_de <- run_age_trajectory(
+        fit_de_m, fit_de_f, "drug_ever_w4", family_label = "quasipoisson"
+      )
+      export_outcome_results(
+        "sens_drug_ever_w4",
+        res_de$preds, res_de$gaps, res_de$cmp_all, res_de$cmp_change, res_de$gap_change,
+        "Drug use sensitivity: W4 lifetime ever-used checklist",
+        "Predicted prevalence",
+        "Orientation gap vs exclusively heterosexual (W4 lifetime drug)",
+        "Prevalence difference"
+      )
+    }
+  } else {
+    warning("drug_ever_w4 sensitivity: too few person-waves")
+  }
+
+  # (h) Person-averaged binary gaps (audit #9) for ideation / binge / drug
+  # Primary binary_gap() averages over person-wave rows; this sensitivity uses
+  # one row per AID so frequently observed persons are not over-weighted.
+  message("Sensitivity: person-averaged binary gaps (audit #9)...")
+  run_binary_person_sens <- function(outcome, prefix, title_stem) {
+    ok_m <- !is.na(des_m$variables[[outcome]])
+    ok_f <- !is.na(des_f$variables[[outcome]])
+    if (sum(ok_m) < 50L || sum(ok_f) < 50L) {
+      warning(outcome, " person-avg sens: too few rows; skipping")
+      return(invisible(NULL))
+    }
+    fit_m_o <- fit_outcome_sex(droplevels_design(subset(des_m, ok_m)), outcome, TRUE)
+    fit_f_o <- fit_outcome_sex(droplevels_design(subset(des_f, ok_f)), outcome, TRUE)
+    cmp <- bind_rows(
+      lapply(contrast_so_main, function(g) {
+        bind_rows(
+          tryCatch(
+            binary_gap_person(fit_f_o, g) |> mutate(sex = "female"),
+            error = function(e) {
+              warning(outcome, " female person-gap (", g, "): ", e$message)
+              tibble()
+            }
+          ),
+          tryCatch(
+            binary_gap_person(fit_m_o, g) |> mutate(sex = "male"),
+            error = function(e) {
+              warning(outcome, " male person-gap (", g, "): ", e$message)
+              tibble()
+            }
+          )
+        )
+      })
+    )
+    if (nrow(cmp) == 0L) return(invisible(NULL))
+    cmp <- cmp |>
+      transmute(
+        sex, age, contrast_so, contrast_label,
+        estimate, std.error, conf.low, conf.high
+      )
+    write_csv(
+      cmp,
+      file.path(OUT_DIR, "tables", paste0("sens_personavg_", prefix, "_gaps_by_age.csv"))
+    )
+    plot_gap_linetype(
+      cmp,
+      paste0("Orientation gap (person-averaged; ", title_stem, ")"),
+      "Prevalence difference",
+      file.path(OUT_DIR, "figures", paste0("fig_sens_personavg_", prefix, "_gaps.pdf"))
+    )
+    invisible(cmp)
+  }
+  run_binary_person_sens("sui_ideation_bin", "sui_ideation", "suicidal ideation")
+  run_binary_person_sens("binge_bin", "binge", "heavy episodic drinking")
+  run_binary_person_sens("drug_bin", "drug", "illicit / nonmedical drug use")
 
 } else {
   message("Skipping sensitivity suite (PAPER1_RUN_SENS=0).")
